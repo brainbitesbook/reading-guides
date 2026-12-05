@@ -1,0 +1,16 @@
+# 阿嚼的共讀備料櫃｜BrainBites Pantry (@brainbites.book)
+
+> 免費親子英文繪本與科普共讀備料單（繁體中文＋英文），包含原創中文劇情導讀、英文單字點擊發音、自然科普圖解、音韻自然拼讀與 A4 實寸親子互動教具。不含原書全文與逐句翻譯，鼓勵搭配正版實體書共讀。
+
+## License & Attribution
+- License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+- Usage: Free for parents, teachers, classrooms, and non-commercial sharing.
+- Attribution: Please credit 阿嚼的共讀備料櫃 (@brainbites.book) and link to https://brainbitesbook.github.io/reading-guides/ or https://www.instagram.com/brainbites.book/
+
+## Reading Guides (5 books, updated 2026-12-05)
+- [全站總書櫃（阿嚼的共讀備料櫃）](https://brainbitesbook.github.io/reading-guides/): 搜尋書目、建立「我的書架」並一鍵用 LINE 分享專屬書單。
+- [The Ugly Five《醜醜動物團》](https://brainbitesbook.github.io/reading-guides/jd-the-ugly-five.html): 繪本｜作者 Julia Donaldson｜7 單元、64 組可發音詞彙。清晨的非洲大草原上，獅子、花豹與紅鶴看起來光鮮亮麗，唯獨外型怪異的牛羚自覺奇醜無比，一邊漫步一邊唱著自嘲歌。一路上，牠陸續遇見斑點鬣狗、肉垂禿鷲、疣豬與非洲禿鸛，五隻動物互相比較誰更醜，索性組成「醜陋五霸」同行。直到傍晚回家，牠們的寶寶紛紛跑出來熱情迎接，告訴爸媽：你們餵我們吃飯、幫我們清潔理毛，又勇敢保護我們，在寶寶眼中，你們其實是世界上最美麗的「可愛五霸」（The Lovely Five）。
+- [Stick Man《樹枝人》](https://brainbitesbook.github.io/reading-guides/jd-stick-man.html): 繪本｜作者 Julia Donaldson｜5 單元、54 組可發音詞彙、附 2 頁 A4 教具。樹枝人爸爸（Stick Man）與樹枝太太、三個樹枝寶寶幸福地住在「家樹（Family Tree）」的樹洞裡。某天清晨他出門慢跑，卻被一隻貪玩的狗狗當成撿樹枝遊戲的木棍叼走，從此展開一場橫跨春、夏、秋、冬四季的流浪歷險：在河邊被小女孩當成維尼丟樹枝比賽的「Pooh-stick」拋進河裡；順流而下又被白天鵝當成築巢的細枝（twig）編進鳥巢；一路漂流到大海沖上沙灘，被海邊的爸爸插在沙堡上當旗桿（mast），還接連被孩子們拿來當騎士寶劍、掛包包的鉤子、寫沙字的筆、弓箭、球棒與迴力鏢！直到寒冬降雪，他又被小男孩插在雪人身上當手臂，最後凍僵覆滿白霜，被不知情的人撿進屋裡放在壁爐鐵架（grate）上準備點火燒掉！千鈞一髮之際，壁爐煙囪上方傳來「我卡住了（I'm stuck）！」的求救聲——樹枝人勇敢救出卡在煙囪裡的聖誕老公公，並搭乘聖誕雪橇飛越夜空，終於在平安夜回到思念已久的家樹與家人團圓。
+- [The Cat and the Rat and the Hat《貓、老鼠和帽子》](https://brainbitesbook.github.io/reading-guides/the-cat-and-the-rat-and-the-hat.html): 繪本｜作者 Em Lynas｜5 單元、17 組可發音詞彙、附 2 頁 A4 教具。一隻大黑貓原本安逸地坐在地墊（mat）上玩耍、睡覺與做夢；這時，一隻戴著漂亮大紅帽（hat）的老鼠（rat）走過，貓咪一見鍾情大喊「我想要那頂帽子！」，於是在地墊上展開瘋狂追逐與你爭我奪，直到雙雙精疲力竭。沒想到此時飛來一隻繫著華麗領巾（fancy cravat）的蝙蝠（bat），蝙蝠也看上了那頂大紅帽！蝙蝠像特技演員（acrobat）般在空中旋轉並故意甩動華麗領巾引誘牠們，貓咪與老鼠立刻見異思遷，把帽子丟在一旁改搶領巾、甚至一屁股把對方坐扁（splat）。當貓鼠為了領巾搶成一團時，聰明的蝙蝠早已舒舒服服地窩進大紅帽裡玩耍、睡覺與做夢——等貓咪和老鼠回過神來，帽子早就被蝙蝠獨佔，真是名副其實的「貓鼠相爭，蝙蝠得利」！
+- [How Does Santa Go Down the Chimney?《聖誕老公公是怎麼鑽進煙囪的？》](https://brainbitesbook.github.io/reading-guides/how-does-santa-go-down-the-chimney.html): 繪本｜作者 Mac Barnett｜5 單元、34 組可發音詞彙。平安夜裡，聖誕老公公降落在雪白屋頂上，但他究竟是怎麼鑽進窄小的煙囪裡？這本由凱迪克大獎黃金拍檔麥克・巴奈特與雍・卡拉森聯手創作的冷面笑匠繪本，完全站在孩子的邏輯視角連發提問：他是把皮帶勒緊變瘦、縮小成老鼠，還是像太妃糖一樣拉長？萬一卡在半路需要馴鹿踢一腳嗎？被煙灰弄髒的紅衣要不要先丟洗衣機？如果家裡根本沒有煙囪，他知道花盆下的備用鑰匙嗎？還是會像紙片滑過門縫、像水流進水管從水龍頭鑽出來？從應對看門狗、戴夜視鏡或熱像儀，到該準備胡蘿蔔還是餅乾，全書充滿荒謬又認真的科學推演，最後溫馨收尾：雖然完全不知道他是怎麼辦到的，但真高興他辦得到！
+- [Sportopedia: Football《運動大百科：足球》](https://brainbitesbook.github.io/reading-guides/sportopedia-football.html): 百科科普｜作者 Adam Skinner｜4 單元、50 組可發音詞彙、附 5 頁 A4 教具。本單元出自圖文運動百科《Sportopedia》，系統性介紹全球最受歡迎的運動——足球（Football）。內容從西元前 2 世紀的古老起源與 1863 年英國現代規則確立出發，依序解析標準草地球場與球門尺寸、11 人制核心規則、越位與紅黃牌判罰、四大場上位置分工與裝備演進，最後以世界盃、英超聯賽及足壇傳奇紀錄收尾，幫助孩子與大人一次建立完整的足球知識框架。
