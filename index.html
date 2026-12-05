@@ -1159,35 +1159,23 @@
         return;
       }
       var url = getShareUrl(ids);
-      var msg = '分享我的親子英文繪本共讀書單（共 ' + ids.length + ' 本）｜阿嚼的共讀備料櫃 @brainbites.book';
+      var msg = '分享我們的親子共讀書單（共 ' + ids.length + ' 本）！免費導讀與單字發音，來自 @brainbites.book';
       var lineUrl = 'https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(msg);
       window.open(lineUrl, '_blank', 'noopener,noreferrer');
     }
 
-    function shareShelfSocial() {
+    function copyShelfForIG() {
       var ids = readShelf();
       if (!ids.length) {
         showToast('請先加入至少一本書到我的書架喔！');
         return;
       }
       var url = getShareUrl(ids);
-      var text = '分享我們的親子英文共讀書單（共 ' + ids.length + ' 本）！免費原創導讀與單字發音，來自 @brainbites.book';
-      if (navigator.share) {
-        navigator.share({
-          title: '阿嚼的共讀備料櫃｜專屬共讀書單',
-          text: text,
-          url: url
-        }).catch(function(err) {
-          if (err && err.name === 'AbortError') return;
-          copyTextWithToast(text + ' ' + url);
-        });
-      } else {
-        copyTextWithToast(text + ' ' + url);
-      }
+      copyTextWithToast(url);
     }
 
     function copyTextWithToast(payload) {
-      var doneMsg = '已複製書單文案與連結！可貼到 IG 限動、私訊或 Threads（歡迎標記 @brainbites.book）';
+      var doneMsg = '已複製書單連結！可直接貼到 IG 限動連結貼紙或私訊，歡迎標記 @brainbites.book';
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(payload).then(function() {
           showToast(doneMsg);
@@ -1210,7 +1198,7 @@
         document.execCommand('copy');
         showToast(doneMsg || '已複製專屬書單連結！');
       } catch (e) {
-        window.prompt('請複製這段專屬書單文案與連結：', text);
+        window.prompt('請複製這串專屬書單連結：', text);
       }
       document.body.removeChild(ta);
     }
@@ -1303,12 +1291,12 @@
             '<div><strong>我的書架（' + list.length + ' 本）</strong>｜把家裡有的書或想共讀的清單分享給親友或老師：</div>' +
             '<div class="shelf-actions">' +
               '<button type="button" class="btn-line-share" onclick="shareShelfLine()">LINE 分享書單</button>' +
-              '<button type="button" class="btn-ig-share" onclick="shareShelfSocial()">分享到 IG / Threads</button>' +
+              '<button type="button" class="btn-ig-share" onclick="copyShelfForIG()">複製連結（貼 IG）</button>' +
               '<button type="button" class="btn-shelf-clear" onclick="clearShelf()">清空</button>' +
             '</div>';
         } else {
           bar.innerHTML =
-            '<div><strong>我的書架還是空的喔！</strong>點擊任何書卡右上角的「☆ 收進書架」，就能建立專屬共讀清單並分享到 LINE、IG 或 Threads。</div>';
+            '<div><strong>我的書架還是空的喔！</strong>點擊任何書卡右上角的「☆ 收進書架」，就能建立專屬共讀清單並分享到 LINE 或 IG。</div>';
         }
       } else {
         bar.className = 'shelf-bar';
