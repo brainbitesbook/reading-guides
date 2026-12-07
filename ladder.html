@@ -759,7 +759,7 @@
     .modal-bg.show { display: flex; }
     .modal { background: #fff; border-radius: 12px; max-width: 400px; width: 100%; padding: 20px; border: 1px solid var(--border); }
     .toast {
-      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      position: fixed; bottom: 20px; } body.is-demo .toast { bottom: 72px; } .toast-dummy { --noop: 0; left: 50%; transform: translateX(-50%);
       background: var(--navy); color: #fff; padding: 8px 18px; border-radius: 99px;
       font-size: 13px; font-weight: 600; display: none; z-index: 200;
     }
@@ -1111,6 +1111,7 @@
       .top-tools { align-items: flex-start; width: 100%; }
       .backup-subrow { justify-content: flex-start; }
       .tri-desk { grid-template-columns: 1fr; }
+      .tri-desk .col-both { order: -1; }
       .usage-grid { grid-template-columns: 1fr; }
       .fridge-card { grid-template-columns: 1fr; }
       .fridge-photo { height: 130px; }
@@ -1166,6 +1167,83 @@
       color: #6B4423;
     }
     .demo-banner.show { display: flex; }
+    body.is-demo { padding-bottom: 84px; }
+    .demo-wm {
+      display: none;
+      position: fixed;
+      inset: -20vh -20vw;
+      z-index: 90;
+      pointer-events: none;
+      user-select: none;
+      overflow: hidden;
+      transform: rotate(-22deg);
+      align-content: center;
+      justify-content: center;
+      gap: 64px 56px;
+      flex-wrap: wrap;
+    }
+    .demo-wm.show { display: flex; }
+    .demo-wm span {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: rgba(180, 83, 9, 0.085);
+      white-space: nowrap;
+    }
+    .demo-float-bar {
+      display: none;
+      position: fixed;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      z-index: 260;
+      background: rgba(20, 47, 86, 0.96);
+      color: #FFFFFF;
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      padding: 8px 10px 8px 16px;
+      box-shadow: 0 10px 28px rgba(20, 47, 86, 0.28);
+      align-items: center;
+      gap: 12px;
+      max-width: calc(100vw - 20px);
+      font-size: 13px;
+      backdrop-filter: blur(6px);
+    }
+    .demo-float-bar.show { display: flex; }
+    .demo-float-badge {
+      background: var(--amber);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 99px;
+      white-space: nowrap;
+    }
+    .demo-float-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .demo-float-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 6px 13px;
+      border-radius: 99px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.14s;
+    }
+    .demo-float-btn:hover { background: var(--amber-soft); }
+    @media (max-width: 640px) {
+      .demo-float-bar { width: calc(100vw - 20px); justify-content: space-between; border-radius: 14px; padding: 9px 12px; gap: 8px; }
+      .demo-float-text { font-size: 12px; }
+      .demo-wm span { font-size: 16px; }
+    }
     .empty-demo-hint {
       margin-top: 12px;
       padding: 12px 15px;
@@ -1204,9 +1282,15 @@
       <a class="back-home-link" href="./index.html">&larr; 回導讀總目錄（阿嚼的共讀備料櫃）</a>
       <span style="color:var(--muted);">Updated: 2026-12-07</span>
     </div>
+    <div class="demo-wm" id="demoWm" aria-hidden="true"></div>
+    <div class="demo-float-bar" id="demoFloatBar" role="region" aria-label="範本模式提示">
+      <span class="demo-float-badge">範本模式</span>
+      <span class="demo-float-text">示範用，不會儲存</span>
+      <a class="demo-float-btn" href="./ladder.html#footprint">回到我的打卡紀錄 &rarr;</a>
+    </div>
     <div class="demo-banner" id="demoBanner">
-      <span><strong>互動範例模式</strong>｜目前載入的是 2 年模擬足跡供瀏覽參考，不會動到你自己的本機紀錄。</span>
-      <a class="btn btn-sm btn-navy" style="text-decoration:none;" href="./ladder.html">開始記錄我家的共讀 &rarr;</a>
+      <span><strong>範本示範模式</strong>｜目前載入的是 2 年模擬足跡供瀏覽參考，不會動到你自己的本機紀錄。</span>
+      <a class="btn btn-sm btn-navy" style="text-decoration:none;" href="./ladder.html#footprint">回到我的打卡紀錄 &rarr;</a>
     </div>
     <header class="topbar">
       <div class="topbar-head">
@@ -1218,6 +1302,7 @@
           <div class="top-actions">
             <button type="button" class="usage-toggle" id="btnUsageGuide" onclick="toggleUsageGuide()">＋ 打卡紀錄怎麼存？加到桌面、換手機與還原教學</button>
             <button class="btn btn-sm" onclick="openBday()">生日設定</button>
+            <a class="btn btn-sm" id="btnDemoEntry" style="text-decoration:none;color:var(--amber);border-color:#E2C49A;background:#FFFBF5;" href="./ladder.html?demo=1#footprint">看範本（2 年足跡）</a>
           </div>
           <div class="backup-subrow">
             <span class="backup-hint" id="backupHint"></span>
@@ -4990,21 +5075,37 @@
     }
 
     if (IS_DEMO) {
+      document.body.classList.add('is-demo');
       const b = document.getElementById('demoBanner');
       if (b) b.classList.add('show');
+      const fb = document.getElementById('demoFloatBar');
+      if (fb) fb.classList.add('show');
+      const wm = document.getElementById('demoWm');
+      if (wm) {
+        wm.innerHTML = Array.from({length: 36}, () => '<span>範本示範・非本人紀錄</span>').join('');
+        wm.classList.add('show');
+      }
+      const de = document.getElementById('btnDemoEntry');
+      if (de) de.style.display = 'none';
     }
+    const _origRenderPeriod = renderPeriod;
+    renderPeriod = function() {
+      _origRenderPeriod();
+      if (!IS_DEMO && state.logs.length === 0) {
+        const host = document.getElementById('periodContent');
+        if (host) {
+          const hint = document.createElement('div');
+          hint.className = 'empty-demo-hint';
+          hint.style.marginTop = '0';
+          hint.style.marginBottom = '12px';
+          hint.innerHTML = '<span>還沒有任何共讀紀錄，從上方隨手記下第一筆吧！想先看看累積兩年的足跡範本長什麼樣子？</span><a class="btn btn-sm" style="text-decoration:none;color:var(--amber);border-color:#E2C49A;background:#FFFBF5;" href="./ladder.html?demo=1#footprint">開啟 2 年範本預覽 &rarr;</a>';
+          host.prepend(hint);
+        }
+      }
+    };
     document.getElementById('fDate').value = _initDateStr;
     if (window.location.hash === '#footprint') switchTab('footprint');
     renderAll();
-    if (!IS_DEMO && state.logs.length === 0) {
-      const host = document.getElementById('periodContent');
-      if (host) {
-        const hint = document.createElement('div');
-        hint.className = 'empty-demo-hint';
-        hint.innerHTML = '<span>還沒有任何共讀紀錄，從上方隨手記下第一筆吧！想先看看累積兩年的足跡範例長什麼樣子？</span><a class="btn btn-sm" style="text-decoration:none;" href="./ladder.html?demo=1#footprint">開啟範例模式預覽 &rarr;</a>';
-        host.appendChild(hint);
-      }
-    }
   </script>
 </body>
 </html>
