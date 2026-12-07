@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>分階說明與日常做法｜阿嚼的共讀備料櫃 (@brainbites.book)</title>
+  <meta name="description" content="因為沒有舉世皆同的標準，所以自己幫孩子準備了這套聽力閱讀雙階梯，和大家分享。（有些有研究支持，有些是個人經驗，分開註明）">
+  <link rel="canonical" href="https://brainbitesbook.github.io/reading-guides/guide.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <style>
+    :root {
+      --navy: #142F56;
+      --navy-soft: #EEF3F8;
+      --forest: #1B4D3E;
+      --forest-soft: #EDF5F0;
+      --amber: #B45309;
+      --amber-soft: #FAF3E6;
+      --paper: #FAF8F4;
+      --linen: #F3EFE7;
+      --wood: #D9CCB8;
+      --card: #FFFFFF;
+      --border: #E2DBD0;
+      --text: #22262A;
+      --slate: #525B66;
+      --muted: #7C848E;
+      --font-zh: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-zh);
+      background: var(--paper);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 14.5px;
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 22px 16px 80px;
+    }
+
+    /* Consistent Editorial Topbar */
+    .topbar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(34, 38, 42, 0.04);
+    }
+    .topbar-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-left img { height: 26px; width: auto; display: block; }
+    .quiet-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--forest);
+      background: var(--forest-soft);
+      border: 1px solid #C8DFD1;
+      padding: 2px 10px;
+      border-radius: 99px;
+      letter-spacing: 0.03em;
+    }
+    h1 {
+      margin: 0 0 5px;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate);
+    }
+
+    /* 3-Column Primary Navigation (Identical to Ladder Page) */
+    .main-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .main-tab {
+      display: block;
+      text-decoration: none;
+      padding: 13px 16px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--font-zh);
+      transition: all 0.15s;
+    }
+    .main-tab:hover { border-color: var(--wood); }
+    .main-tab.active {
+      border-color: var(--navy);
+      background: var(--navy-soft);
+    }
+    .main-tab .t-title { font-size: 15.5px; font-weight: 700; color: var(--navy); display: block; }
+    .main-tab .t-sub { font-size: 12px; color: var(--slate); }
+
+    /* Quick Jump TOC */
+    .toc-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 20px;
+      padding: 11px 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .toc-lbl {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .toc-pill {
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--paper);
+      border: 1px solid var(--border);
+      padding: 3px 11px;
+      border-radius: 99px;
+      transition: all 0.14s;
+    }
+    .toc-pill:hover { background: var(--navy-soft); border-color: var(--navy); }
+
+    /* Editorial Sections */
+    .sec {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(34, 38, 42, 0.03);
+    }
+    .sec-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--amber);
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+    .sec h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--linen);
+    }
+    .sec h3 {
+      margin: 18px 0 8px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    /* Principles & Terms */
+    .tri-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .p-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 9px;
+      padding: 13px 15px;
+    }
+    .p-card.c-forest { border-top-color: var(--forest); }
+    .p-card.c-amber { border-top-color: var(--amber); }
+    .p-card strong {
+      display: block;
+      font-size: 14px;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .p-card p { margin: 0; font-size: 13px; color: var(--slate); }
+
+    .terms-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .term-box {
+      background: #FFFDF9;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .term-k {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+    .term-v {
+      font-size: 12.5px;
+      color: var(--slate);
+      line-height: 1.55;
+    }
+
+    /* Clean Editorial Tables */
+    .tbl-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      background: #fff;
+    }
+    th {
+      background: var(--linen);
+      color: var(--navy);
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--wood);
+      white-space: nowrap;
+    }
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--linen);
+      vertical-align: top;
+      color: var(--text);
+    }
+    tr:last-child td { border-bottom: none; }
+    .muted-cell { color: var(--slate); font-size: 13px; }
+    .pill-ear {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 5px;
+      margin-right: 4px;
+    }
+    .pill-eye {
+      display: inline-block;
+      background: var(--forest);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 5px;
+      margin-right: 4px;
+    }
+
+    /* Stage Visual Progression Cards (Show, don't tell!) */
+    .stage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 13px;
+      margin-top: 12px;
+    }
+    .st-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .st-card.ear { border-top: 3px solid var(--navy); }
+    .st-card.eye { border-top: 3px solid var(--forest); }
+    .st-photo {
+      position: relative;
+      height: 118px;
+      overflow: hidden;
+      border-bottom: 1.5px solid var(--wood);
+      background: var(--linen);
+    }
+    .st-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .st-photo-ov {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,25,30,0) 35%, rgba(20,25,30,0.62) 100%);
+      display: flex;
+      align-items: flex-end;
+      padding: 8px 12px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 14.5px;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.45);
+    }
+    .st-body {
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+    .st-desc { font-size: 13px; color: var(--text); margin: 0; }
+    .st-books {
+      font-size: 12px;
+      color: var(--slate);
+      background: var(--paper);
+      border: 1px solid var(--linen);
+      border-radius: 6px;
+      padding: 6px 9px;
+      margin-top: auto;
+    }
+    .st-books strong { color: var(--navy); font-weight: 700; }
+
+    .note-box {
+      margin-top: 14px;
+      padding: 12px 15px;
+      background: var(--amber-soft);
+      border-left: 3.5px solid var(--amber);
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .note-box p { margin: 0 0 6px; }
+    .note-box p:last-child { margin-bottom: 0; }
+
+    /* Routine & Signal Table */
+    .routine-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .r-item {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: 13px;
+      color: var(--slate);
+    }
+    .r-item strong { color: var(--navy); display: block; margin-bottom: 2px; font-size: 13.5px; }
+
+    /* Evidence vs. Empirical Limits */
+    .ev-cols {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+    .ev-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--forest);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .ev-card strong { color: var(--forest); font-size: 13.5px; display: block; margin-bottom: 3px; }
+    .ev-card p { margin: 0 0 6px; font-size: 13px; color: var(--text); }
+    .cite {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-top: 4px;
+    }
+    .cite a {
+      color: var(--navy);
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+    .limit-panel {
+      background: var(--paper);
+      border: 1px dashed var(--wood);
+      border-radius: 10px;
+      padding: 15px 16px;
+    }
+    .limit-panel h3 {
+      margin: 0 0 10px;
+      color: var(--amber);
+      font-size: 14.5px;
+    }
+    .limit-item {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--slate);
+    }
+    .limit-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .limit-item strong { color: var(--text); display: block; margin-bottom: 2px; }
+
+    /* Demo / Usage CTA Footer Card */
+    .cta-box {
+      background: linear-gradient(135deg, var(--navy-soft) 0%, var(--paper) 100%);
+      border: 1px solid #C8D7E8;
+      border-radius: 12px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .cta-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-family: var(--font-zh);
+      font-size: 13px;
+      font-weight: 700;
+      border-radius: 8px;
+      padding: 8px 16px;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--navy);
+      transition: all 0.15s;
+    }
+    .btn:hover { background: var(--linen); }
+    .btn-navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .btn-navy:hover { opacity: 0.92; background: var(--navy); }
+    .btn-forest { background: var(--forest); color: #fff; border-color: var(--forest); }
+    .btn-forest:hover { opacity: 0.92; background: var(--forest); }
+
+    .gif-slot {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: #fff;
+      border: 1px dashed var(--wood);
+      border-radius: 9px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 840px) {
+      .wrap { padding: 14px 10px 64px; }
+      .topbar, .sec { padding: 15px; }
+      .main-tabs, .tri-cards, .terms-grid, .routine-list, .ev-cols { grid-template-columns: 1fr; }
+      .stage-grid { grid-template-columns: 1fr; }
+    }
+    .back-home-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+    }
+    .back-home-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 99px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      transition: all 0.14s;
+    }
+    .back-home-link:hover { background: var(--navy-soft); border-color: var(--navy); }
+    .brand-logo-link { display: inline-flex; align-items: center; text-decoration: none; transition: opacity 0.15s; }
+    .brand-logo-link:hover { opacity: 0.82; }
+    .site-footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .site-footer a { color: var(--navy); font-weight: 700; text-decoration: none; }
+    .site-footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="back-home-row">
+      <a class="back-home-link" href="./index.html">&larr; 回導讀總目錄（阿嚼的共讀備料櫃）</a>
+      <span style="color:var(--muted);">可獨立分享之說明頁</span>
+    </div>
+    <header class="topbar">
+      <div class="topbar-head">
+        <div class="brand-left">
+          <a class="brand-logo-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
+          <span class="quiet-tag">分階理念・家長手記</span>
+        </div>
+        <span style="font-size:12px;color:var(--muted);">Updated: 2026-12-07</span>
+      </div>
+      <h1>雙語聽力 × 閱讀備料櫃：分階說明與日常做法</h1>
+      <p class="subtitle">因為沒有舉世皆同的標準，所以自己幫孩子準備了這套聽力閱讀雙階梯，和大家分享。（有些有研究支持，有些是個人經驗，分開註明）</p>
+    </header>
+
+    <nav class="main-tabs" aria-label="主導覽">
+      <a class="main-tab" href="./ladder.html">
+        <span class="t-title">聽讀分階備料箱</span>
+        <span class="t-sub">左聽力・中交集・右閱讀，單純瀏覽挑書</span>
+      </a>
+      <a class="main-tab active" href="./guide.html" aria-current="page">
+        <span class="t-title">分階說明與日常做法</span>
+        <span class="t-sub">設定 Ear × Eye 分階的依據</span>
+      </a>
+      <a class="main-tab" href="./ladder.html#footprint">
+        <span class="t-title">共讀日常與足跡</span>
+        <span class="t-sub">You are what you read — 近 7 天、月、年與歷年累積</span>
+      </a>
+    </nav>
+
+    <div class="toc-bar">
+      <span class="toc-lbl">快速跳轉</span>
+      <a class="toc-pill" href="#sec-overview">雙軌總覽</a>
+      <a class="toc-pill" href="#sec-principles">原則與名詞</a>
+      <a class="toc-pill" href="#sec-ear">聽力 Ear 1–5</a>
+      <a class="toc-pill" href="#sec-eye">閱讀 Eye 1–6B</a>
+      <a class="toc-pill" href="#sec-daily">不同年紀起跑與日常做法</a>
+      <a class="toc-pill" href="#sec-evidence">研究依據與限制</a>
+    </div>
+
+    <!-- 0. 總覽 -->
+    <section class="sec" id="sec-overview">
+      <div class="sec-eyebrow">Overview</div>
+      <h2>雙軌總覽：聽力（Ear）與閱讀（Eye）分開計階</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:12%;">階段</th>
+              <th style="width:32%;">聽力 Ear（共食餐盤）</th>
+              <th style="width:32%;">閱讀 Eye（自主進食）</th>
+              <th style="width:24%;">參考書目</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>啟蒙基礎</strong></td>
+              <td><span class="pill-ear">Ear 1</span><strong>押韻童謠</strong>：韻律、童謠、實物與動作，不用懂字也能聽。</td>
+              <td><span class="pill-eye">Eye 1</span><strong>只聽不讀</strong>：大人唸，孩子看圖，還沒自己讀。</td>
+              <td class="muted-cell">Sing Along、Dear Zoo、Brown Bear</td>
+            </tr>
+            <tr>
+              <td><strong>拼讀起步</strong></td>
+              <td class="muted-cell">不另設聽力階段，聽力繼續往 Ear 2、Ear 3 前進。</td>
+              <td><span class="pill-eye">Eye 2</span><strong>拼讀練習</strong>：受控發音，單頁一兩句，練習把字拼出聲音。</td>
+              <td class="muted-cell">Julia Donaldson's Songbirds（36 本，Read with Oxford 版）</td>
+            </tr>
+            <tr>
+              <td><strong>日常微故事</strong></td>
+              <td><span class="pill-ear">Ear 2</span><strong>生活對話</strong>：日常短句與對話。前：極短句與強互動音效；中：大量生活對話與誇張表情；後：有起承轉合的日常小故事。陪讀一兩次後可自己聽。</td>
+              <td><span class="pill-eye">Eye 3</span><strong>對話短書</strong>：150–350 字，全對話或重複句型，能自己讀完一本。</td>
+              <td class="muted-cell">古力小超人、Q-Play、Pigeon、小象與小豬、Elephant &amp; Piggie</td>
+            </tr>
+            <tr>
+              <td><strong>完整段落</strong></td>
+              <td><span class="pill-ear">Ear 3</span><strong>大繪本與科普</strong>：詞彙較難，先陪讀或用中文講背景，抓到大意再自己聽。</td>
+              <td><span class="pill-eye">Eye 4</span><strong>短篇故事</strong>：300–1,000 字，有完整段落與分章。</td>
+              <td class="muted-cell">Julia Donaldson 大繪本、Fly Guy、Nate the Great、百科繪本</td>
+            </tr>
+            <tr>
+              <td><strong>插圖長篇</strong></td>
+              <td><span class="pill-ear">Ear 4</span><strong>插圖橋樑書</strong>：字多圖少，同系列前幾本陪讀，之後可半自己聽。</td>
+              <td><span class="pill-eye">Eye 5</span><strong>插圖長篇與回讀繪本</strong>：1,500–6,000 字，靠插圖支撐；回頭自己讀小時候聽過的大繪本。</td>
+              <td class="muted-cell">Magic Tree House、Dragon Masters、Dog Man、Press Start!</td>
+            </tr>
+            <tr>
+              <td><strong>純文字短章</strong></td>
+              <td><span class="pill-ear">Ear 5</span><strong>長篇有聲書</strong>：純聲音的長篇故事與科普 Podcast。</td>
+              <td><span class="pill-eye">Eye 6A</span><strong>純文字短章</strong>：5,000–15,000 字，不靠圖片。</td>
+              <td class="muted-cell">My Weird School、Stone Fox</td>
+            </tr>
+            <tr>
+              <td><strong>深度閱讀</strong></td>
+              <td class="muted-cell">延續 Ear 5。</td>
+              <td><span class="pill-eye">Eye 6B</span><strong>長篇與深度科普</strong>：20,000–80,000 字以上，可以自由閱讀。</td>
+              <td class="muted-cell">The Wild Robot、Narnia、Harry Potter</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 1 & 2. 目的、原則與名詞 -->
+    <section class="sec" id="sec-principles">
+      <div class="sec-eyebrow">Principles &amp; Terms</div>
+      <h2>一、目的與原則＆常用名詞</h2>
+      <div class="tri-cards">
+        <div class="p-card">
+          <strong>兩軌獨立，先聽再讀</strong>
+          <p>聽力與閱讀各自分階，數字互不對應（Ear 3 與 Eye 3 難度不同）。聽力超前閱讀，孩子完全可以耳朵聽大繪本、眼睛還在拼讀或只聽不讀。</p>
+        </div>
+        <div class="p-card c-forest">
+          <strong>習慣固定，做法彈性</strong>
+          <p>每天固定共讀一段時間，錯過一天或生病跳過不算失敗。不追打卡連續天數，安靜累積就好。</p>
+        </div>
+        <div class="p-card c-amber">
+          <strong>孩子主導節奏</strong>
+          <p>孩子靠近什麼就多給一點；孩子退開或累了，就退回只聽，不催促、不逼讀完。保護孩子的學習慾望，永遠都是 top priority 最重要的事！</p>
+        </div>
+      </div>
+
+      <div class="terms-grid">
+        <div class="term-box">
+          <div class="term-k">Ear（聽力階段）</div>
+          <div class="term-v">共食餐盤——大人陪伴、聽故事與背景累積。</div>
+        </div>
+        <div class="term-box">
+          <div class="term-k">Eye（閱讀階段）</div>
+          <div class="term-v">自主進食——從看圖、拼讀一步步走向獨立閱讀。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 聽力階段 Ear 1-5 -->
+    <section class="sec" id="sec-ear">
+      <div class="sec-eyebrow">Listening Track</div>
+      <h2>二、聽力階段 Ear 1–5（共食餐盤）</h2>
+      <div class="stage-grid">
+        <article class="st-card ear">
+          <div class="st-photo"><img src="./assets/ladder/ear1_milk.webp" alt="Ear 1"><div class="st-photo-ov">Ear 1・押韻童謠</div></div>
+          <div class="st-body">
+            <p class="st-desc">韻律、童謠、實物與動作，不用懂字也能聽。</p>
+            <div class="st-books"><strong>參考書：</strong>Sing Along、Dear Zoo、Brown Bear</div>
+          </div>
+        </article>
+        <article class="st-card ear">
+          <div class="st-photo"><img src="./assets/ladder/ear2_juice.webp" alt="Ear 2"><div class="st-photo-ov">Ear 2・生活對話（前／中／後）</div></div>
+          <div class="st-body">
+            <p class="st-desc">日常短句與對話。<strong>前</strong>：極短句與強互動音效；<strong>中</strong>：大量生活對話與誇張表情；<strong>後</strong>：有起承轉合的日常小故事。陪讀一兩次後可自己聽。</p>
+            <div class="st-books"><strong>參考書：</strong>古力小超人、Q-Play、Pigeon、小象與小豬</div>
+          </div>
+        </article>
+        <article class="st-card ear">
+          <div class="st-photo"><img src="./assets/ladder/ear3_hot_cocoa.webp" alt="Ear 3"><div class="st-photo-ov">Ear 3・大繪本與科普</div></div>
+          <div class="st-body">
+            <p class="st-desc">詞彙較難。先陪讀，或用中文講背景，抓到大意再自己聽。</p>
+            <div class="st-books"><strong>參考書：</strong>Julia Donaldson 大繪本、Fly Guy、百科繪本</div>
+          </div>
+        </article>
+        <article class="st-card ear">
+          <div class="st-photo"><img src="./assets/ladder/ear4_tea.webp" alt="Ear 4"><div class="st-photo-ov">Ear 4・插圖橋樑書</div></div>
+          <div class="st-body">
+            <p class="st-desc">字多圖少。同系列前幾本陪讀，之後可半自己聽。</p>
+            <div class="st-books"><strong>參考書：</strong>Magic Tree House、Dragon Masters</div>
+          </div>
+        </article>
+        <article class="st-card ear">
+          <div class="st-photo"><img src="./assets/ladder/ear5_coffee.webp" alt="Ear 5"><div class="st-photo-ov">Ear 5・長篇有聲書</div></div>
+          <div class="st-body">
+            <p class="st-desc">純聲音的長篇故事與科普 Podcast。</p>
+            <div class="st-books"><strong>參考書：</strong>有聲版長篇小說、Brains On!</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. 閱讀階段 Eye 1-6B -->
+    <section class="sec" id="sec-eye">
+      <div class="sec-eyebrow">Reading Track</div>
+      <h2>三、閱讀階段 Eye 1–6B（自主進食）</h2>
+      <div class="stage-grid">
+        <article class="st-card eye">
+          <div class="st-photo"><img src="./assets/ladder/eye1_sweet_potato.webp" alt="Eye 1"><div class="st-photo-ov">Eye 1・只聽不讀</div></div>
+          <div class="st-body">
+            <p class="st-desc">大人唸，孩子看圖，還沒自己讀。</p>
+            <div class="st-books"><strong>參考書：</strong>所有聽過的書</div>
+          </div>
+        </article>
+        <article class="st-card eye">
+          <div class="st-photo"><img src="./assets/ladder/eye2_rice_cracker.webp" alt="Eye 2"><div class="st-photo-ov">Eye 2・拼讀練習</div></div>
+          <div class="st-body">
+            <p class="st-desc">受控發音，單頁一兩句，練習把字拼出聲音。</p>
+            <div class="st-books"><strong>參考書：</strong>Julia Donaldson's Songbirds（36 本，Read with Oxford 版）</div>
+          </div>
+        </article>
+        <article class="st-card eye">
+          <div class="st-photo"><img src="./assets/ladder/eye3_plain_congee.webp" alt="Eye 3"><div class="st-photo-ov">Eye 3・對話短書</div></div>
+          <div class="st-body">
+            <p class="st-desc">150–350 字，全對話或重複句型，能自己讀完一本。</p>
+            <div class="st-books"><strong>參考書：</strong>Elephant &amp; Piggie、部分 Pigeon</div>
+          </div>
+        </article>
+        <article class="st-card eye">
+          <div class="st-photo"><img src="./assets/ladder/eye4_luroufan.webp" alt="Eye 4"><div class="st-photo-ov">Eye 4・短篇故事</div></div>
+          <div class="st-body">
+            <p class="st-desc">300–1,000 字，有完整段落與分章。</p>
+            <div class="st-books"><strong>參考書：</strong>Fly Guy、Nate the Great</div>
+          </div>
+        </article>
+        <article class="st-card eye">
+          <div class="st-photo"><img src="./assets/ladder/eye5_chicken_steak.webp" alt="Eye 5"><div class="st-photo-ov">Eye 5・插圖長篇與回讀繪本</div></div>
+          <div class="st-body">
+            <p class="st-desc">1,500–6,000 字，靠插圖支撐。回頭自己讀小時候聽過的大繪本。</p>
+            <div class="st-books"><strong>參考書：</strong>Dog Man、Press Start!、Julia Donaldson 大繪本</div>
+          </div>
+        </article>
+        <article class="st-card eye">
+          <div class="st-photo"><img src="./assets/ladder/eye6_sashimi_steak.webp" alt="Eye 6A/6B"><div class="st-photo-ov">Eye 6A &amp; 6B・純文字短章至深度閱讀</div></div>
+          <div class="st-body">
+            <p class="st-desc"><strong>Eye 6A</strong>：5,000–15,000 字，不靠圖片。<br><strong>Eye 6B</strong>：20,000–80,000 字以上，可以自由閱讀。</p>
+            <div class="st-books"><strong>參考書：</strong>My Weird School、Stone Fox ／ The Wild Robot、Narnia、Harry Potter</div>
+          </div>
+        </article>
+      </div>
+      <div class="note-box">
+        <p><strong>關於 Eye 2 常見字：</strong>Eye 2 前期只需要拼讀。後期遇到不能拼讀的常見字，大人先唸，孩子跟著指讀。</p>
+        <p><strong>關於藍思值、AR 分級：</strong>藍思值、AR 等數字只供參考。同一本書在不同系統可能差很多，本計畫不以它們分級。同一系列的不同版本等級也可能不同，以手上那一本為準。</p>
+      </div>
+    </section>
+
+    <!-- 5. 不同年紀起跑、日常做法與孩子訊號 -->
+    <section class="sec" id="sec-daily">
+      <div class="sec-eyebrow">Starting Ages &amp; Daily Practice</div>
+      <h2>四、不同年紀起跑差異、日常做法與訊號回應</h2>
+      <h3 style="margin-top:4px;">0+ ／ 3+ ／ 6+ 開始的差異（對應書單上的適齡標籤）</h3>
+      <div class="tri-cards" style="margin-bottom:18px;">
+        <div class="p-card">
+          <strong>0+ 起跑（純聽與聲音安全感）</strong>
+          <p>從純 Ear 1（押韻童謠、節奏、洞洞操作書、真人唱念互動）搭配 Eye 1 開始，不急著追字彙量，重點是建立對英文韻律的熟悉感與溫馨共讀習慣。</p>
+        </div>
+        <div class="p-card c-forest">
+          <strong>3+ 起跑（聽力加速進故事）</strong>
+          <p>認知與生活經驗已成熟，Ear 1 童謠短暫破冰後，就能快速進到 Ear 2 生活對話與幽默微故事（如 Pigeon、古力、小象與小豬）；Eye 仍從 Eye 1 開始，等孩子對字母聲音感興趣再接 Eye 2。</p>
+        </div>
+        <div class="p-card c-amber">
+          <strong>6+ 起跑（直接挑不幼稚的破冰書）</strong>
+          <p>心智與中文背景遠超低幼書，硬聽太幼稚的 Ear 1 反而容易抗拒。聽力直接從「高趣味、不幼稚」的 3+ / 6+ 破冰書（Pigeon、搞笑押韻、科普、橋樑書）搭配中文講背景快速拉起 Ear 2–3，閱讀也可直接從 Eye 2 拼讀切入。</p>
+        </div>
+      </div>
+
+      <h3>日常做法</h3>
+      <div class="routine-list">
+        <div class="r-item"><strong>共讀時間</strong>每天固定一段，不定量。</div>
+        <div class="r-item"><strong>聲音遊戲（非正式教學）</strong>韻腳接龍、「開頭是 /s/」、學校教到哪個字母就順便說它的聲音。</div>
+        <div class="r-item"><strong>仿說原則</strong>孩子想模仿，大人示範，不糾正，只自然重述正確說法。不要求「再說一次」。</div>
+        <div class="r-item"><strong>聲音工具</strong>傾聽者、牛聽聽或其他可調速的播放器，裝整理好的音檔即可。</div>
+      </div>
+
+      <h3>配合孩子訊號的回應</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:42%;">孩子的訊號</th>
+              <th>家長回應</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>想模仿說話</td><td>大人示範，錄音回放</td></tr>
+            <tr><td>愛韻文、愛唱</td><td>放 Sing Along，唸到押韻處停下讓孩子接</td></tr>
+            <tr><td>注意開頭音、對字母有興趣</td><td>玩開頭音遊戲，一次一兩個音</td></tr>
+            <tr><td>認得一批字母聲音，願意拼合</td><td>開始 Eye 2</td></tr>
+            <tr><td>聽熟某本書，自己翻著說</td><td>讓他指字，不能拼的字大人先唸</td></tr>
+            <tr><td>抗拒、累</td><td>退回只聽，或停幾週再看</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 6. 依據與限制 -->
+    <section class="sec" id="sec-evidence">
+      <div class="sec-eyebrow">Evidence &amp; Boundaries</div>
+      <h2>五、依據與限制：誠實劃清研究與經驗的界線</h2>
+      <div class="ev-cols">
+        <div>
+          <h3 style="margin-top:0;">有研究支持的方向</h3>
+          <div class="ev-card">
+            <strong>1. Simple View of Reading（聽力與閱讀分軌的核心依據）</strong>
+            <p>閱讀理解大致是解碼與語言理解的乘積，兩者可以分開發展。這是聽力與閱讀分軌的主要理由。</p>
+            <div class="cite">
+              Gough, P. B., &amp; Tunmer, W. E. (1986). Decoding, reading, and reading disability. <em>Remedial and Special Education, 7</em>(1), 6–10. <a href="https://doi.org/10.1177/074193258600700104" target="_blank" rel="noopener">DOI ↗</a><br>
+              後續檢驗：Florit, E., &amp; Cain, K. (2011). <em>Educational Psychology Review, 23</em>(4), 553–576. <a href="https://doi.org/10.1007/s10648-011-9175-6" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+          <div class="ev-card">
+            <strong>2. 語音意識與拼讀</strong>
+            <p>押韻、音節、音素的覺察，能支持之後的解碼。本計畫的 Eye 1 聲音遊戲以此為依據。</p>
+            <div class="cite">
+              Castles, A., Rastle, K., &amp; Nation, K. (2018). Ending the reading wars: Reading acquisition from novice to expert. <em>Psychological Science in the Public Interest, 19</em>(1), 5–51. <a href="https://doi.org/10.1177/1529100618772271" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+          <div class="ev-card">
+            <strong>3. 互動式共讀</strong>
+            <p>大人與孩子互動（提問、重述、延伸）比單純播放更有效。</p>
+            <div class="cite">
+              Whitehurst, G. J., et al. (1988). Accelerating language development through picture book reading. <em>Developmental Psychology, 24</em>(4), 552–559. <a href="https://doi.org/10.1037/0012-1649.24.4.552" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+          <div class="ev-card">
+            <strong>4. 真人互動</strong>
+            <p>9 個月大的嬰兒從真人互動學到中文的音，聽錄音或看影片則沒有同樣效果。研究對象是嬰兒，套用到三歲半要保守。</p>
+            <div class="cite">
+              Kuhl, P. K., Tsao, F.-M., &amp; Liu, H.-M. (2003). <em>PNAS, 100</em>(15), 9096–9101. <a href="https://doi.org/10.1073/pnas.1532872100" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </div>
+          <div class="ev-card">
+            <strong>5. 可理解輸入</strong>
+            <p>方向被廣泛引用，但「+1」難以精確量測，是理論框架，不是計算公式。</p>
+            <div class="cite">
+              Krashen, S. (1985). <em>The input hypothesis: Issues and implications</em>. Longman.
+            </div>
+          </div>
+        </div>
+
+        <aside class="limit-panel">
+          <h3>經驗設定，沒有實證</h3>
+          <div class="limit-item">
+            <strong>各階段的字數區間、「70% 大意」、「30% 猜測」</strong>
+            本計畫為經驗性設定。
+          </div>
+          <div class="limit-item">
+            <strong>95–98% 詞彙覆蓋率門檻</strong>
+            常見於成人二語閱讀研究，但那是成人文本，不能直接套用到幼兒。
+            <div class="cite">
+              Hu, M. H.-C., &amp; Nation, P. (2000). <em>Reading in a Foreign Language, 13</em>(1). <a href="https://nflrc.hawaii.edu/rfl/item/43" target="_blank" rel="noopener">連結 ↗</a><br>
+              複製研究：Kremmel, B., et al. (2023). <em>Language Learning</em>. <a href="https://doi.org/10.1111/lang.12622" target="_blank" rel="noopener">DOI ↗</a>（原研究結果未能完全重現）
+            </div>
+          </div>
+          <div class="limit-item">
+            <strong>「只排除字數太多的書」與計次做法</strong>
+            本計畫的實作方式，尚未有研究檢驗。
+          </div>
+          <div class="limit-item">
+            <strong>書單中的藍思值與書名對應</strong>
+            本計畫尚未逐一查證。
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 7. 工具使用導引與未來範例／GIF 區塊 -->
+    <section class="cta-box">
+      <div style="flex:1;min-width:240px;">
+        <strong style="display:block;font-size:16px;color:var(--navy);margin-bottom:4px;">看完分階原則，開始搭配工具使用</strong>
+        <span style="font-size:13px;color:var(--slate);">先到「聽讀分階備料箱」選出孩子目前的 Ear × Eye 位置看書單，讀完再到「共讀日常與足跡」隨手記下即可。</span>
+        
+      </div>
+      <div class="cta-btns">
+        <a class="btn btn-navy" href="./ladder.html">前往聽讀分階備料箱 →</a>
+        <a class="btn btn-forest" href="./ladder.html#footprint">前往共讀日常與足跡 &rarr;</a>
+        <a class="btn" href="./ladder.html?demo=1#footprint">看互動範例（含 2 年模擬足跡）&rarr;</a>
+      </div>
+    </section>
+      <footer class="site-footer">
+      <span>免費親子英文共讀理念與工具｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a></span>
+      <span>歡迎非商業分享並保留出處（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="license noopener noreferrer">CC BY-NC</a>）</span>
+    </footer>
+  </div>
+</body>
+</html>

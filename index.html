@@ -33,7 +33,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-07",
   "author": {
     "@type": "Organization",
     "name": "阿嚼的共讀備料櫃 (@brainbites.book)",
@@ -324,12 +324,91 @@
       font-weight: 700;
       font-family: var(--font-zh);
       cursor: pointer;
-      transition: background 0.15s, border-color 0.15s;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
     }
     .hero-pwa-btn:hover, .hero-pwa-btn.active {
       background: var(--brand-sage);
       border-color: var(--brand-sage);
       color: #FFFFFF;
+    }
+    .hero-pwa-btn.hero-shelf-guide-btn {
+      background: #FFFBF5;
+      color: var(--brand-amber);
+      border-color: #E2C49A;
+    }
+    .hero-pwa-btn.hero-shelf-guide-btn:hover, .hero-pwa-btn.hero-shelf-guide-btn.active {
+      background: var(--brand-amber);
+      border-color: var(--brand-amber);
+      color: #FFFFFF;
+    }
+    .hero-ladder-strip {
+      margin-top: 12px;
+      padding: 13px 16px;
+      background: linear-gradient(135deg, var(--bg-lang) 0%, #FAF7F0 100%);
+      border: 1px solid #C8D7E4;
+      border-left: 4px solid var(--color-lang);
+      border-radius: 9px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .hero-ladder-copy {
+      flex: 1 1 280px;
+      min-width: 0;
+    }
+    .hero-ladder-copy strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--color-lang);
+      margin-bottom: 2px;
+    }
+    .hero-ladder-copy span {
+      display: block;
+      font-size: 13px;
+      color: var(--color-muted);
+      line-height: 1.55;
+    }
+    .hero-ladder-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn-ladder-primary {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: var(--color-lang);
+      color: #FFFFFF;
+      border: 1px solid var(--color-lang);
+      border-radius: 7px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: var(--font-zh);
+      white-space: nowrap;
+      transition: opacity 0.15s;
+    }
+    .btn-ladder-primary:hover { opacity: 0.9; }
+    .btn-ladder-outline {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      color: var(--color-lang);
+      border: 1px solid #B7CADB;
+      border-radius: 7px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: var(--font-zh);
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-ladder-outline:hover {
+      background: var(--bg-lang);
+      border-color: var(--color-lang);
     }
 
     .toolbar {
@@ -521,6 +600,8 @@
       color: var(--color-muted);
       cursor: pointer;
       font-family: var(--font-zh);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .pwa-cols {
       display: grid;
@@ -552,6 +633,107 @@
       background: var(--brand-amber-soft);
       padding: 7px 10px;
       border-radius: 6px;
+    }
+
+    .shelf-guide {
+      display: none;
+      margin-top: 12px;
+      padding: 15px 16px;
+      background: #FFFDF8;
+      border: 1px solid #E5C89E;
+      border-left: 4px solid var(--brand-amber);
+      border-radius: 10px;
+      font-size: 13.5px;
+    }
+    .shelf-guide.open {
+      display: block;
+    }
+    .shelf-guide-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .shelf-guide-head strong {
+      font-size: 14.5px;
+      color: var(--brand-amber);
+    }
+    .shelf-guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .shelf-guide-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 11px 13px;
+    }
+    .shelf-guide-card h4 {
+      margin: 0 0 5px;
+      font-size: 13.5px;
+      color: var(--brand-sage);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .shelf-guide-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--brand-amber);
+      color: #FFFFFF;
+      font-size: 11.5px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .shelf-guide-card p {
+      margin: 0;
+      font-size: 12.8px;
+      color: var(--color-text);
+      line-height: 1.65;
+    }
+    .shelf-guide-card ol {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.8px;
+      color: var(--color-text);
+      line-height: 1.65;
+    }
+    .shelf-guide-tip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #6B4423;
+      background: var(--brand-amber-soft);
+      padding: 8px 11px;
+      border-radius: 6px;
+      line-height: 1.6;
+    }
+    .btn-shelf-guide-inline {
+      background: #FFFFFF;
+      color: var(--brand-amber);
+      border: 1px solid #DFBE90;
+      border-radius: 6px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      font-weight: 700;
+      font-family: var(--font-zh);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-shelf-guide-inline:hover {
+      background: var(--brand-amber);
+      border-color: var(--brand-amber);
+      color: #FFFFFF;
     }
 
     .cards-grid {
@@ -821,7 +1003,7 @@
     }
 
     @media (max-width: 640px) {
-      .cards-grid { grid-template-columns: 1fr; }
+      .cards-grid, .shelf-guide-grid { grid-template-columns: 1fr; }
       .hero { padding: 20px 16px; }
       .hero-with-mascot { margin-top: 48px; }
       .hero-mascot-link { top: -57px; right: 12px; }
@@ -845,7 +1027,7 @@
       <div class="hero-top-bar">
         <div class="hero-eyebrow">BRAINBITES PANTRY｜阿嚼的共讀備料櫃</div>
         <div class="hero-brand-right">
-          <span class="last-updated-badge">Last Updated: 2026-12-05</span>
+          <span class="last-updated-badge">Last Updated: 2026-12-07</span>
         </div>
       </div>
       <h1>Reading Guides｜雙語繪本備料與知識營養庫</h1>
@@ -855,8 +1037,16 @@
       <p class="hero-copyright">
         共讀小提醒：備料櫃僅收錄原創導讀大綱、英文語彙、自然科普、音韻帶讀與自製 A4 教具，不含原書全文與翻譯，請搭配正版實體書一起開動！
       </p>
+      <div class="hero-ladder-strip" aria-label="雙語聽力與閱讀階梯專區">
+        <div class="hero-ladder-copy">
+          <strong>備料櫃與閱讀足跡（Ear &times; Eye 聽讀雙階梯）</strong>
+          <span>放鬆心情和孩子溫馨共讀，順便感受學習英文的樂趣——依聽力與閱讀雙軌選書、隨手留存跨年足跡。</span>
+        </div>
+        <div class="hero-ladder-actions"><a class="btn-ladder-primary" href="./ladder.html">備料櫃與閱讀足跡 &rarr;</a><a class="btn-ladder-outline" href="./guide.html">分階說明與日常做法 &rarr;</a></div>
+      </div>
       <div class="hero-pwa-row">
         <button type="button" class="hero-pwa-btn" id="btn-pwa-toggle" onclick="togglePwaGuide()">＋ 把備料櫃放上手機桌面（像 App 一樣隨時打開）</button>
+        <button type="button" class="hero-pwa-btn hero-shelf-guide-btn" id="btn-shelf-guide-toggle" onclick="toggleShelfGuide()">＋ 「我的書架」怎麼存？備份、換手機與分享教學</button>
       </div>
       <div class="pwa-guide" id="pwa-guide" aria-label="把備料櫃放上手機桌面教學">
         <div class="pwa-guide-head">
@@ -881,7 +1071,43 @@
             </ol>
           </div>
         </div>
-        <p class="pwa-line-note">小提醒：若是從 LINE 裡點開連結，請先點右下角「使用預設瀏覽器開啟（Safari / Chrome）」，就能順利加到手機桌面囉！</p>
+        <p class="pwa-line-note">小提醒：若是從 LINE 或 IG 裡點開連結，請先點右下角「使用預設瀏覽器開啟（Safari / Chrome）」，就能順利加到手機桌面囉！</p>
+      </div>
+      <div class="shelf-guide" id="shelf-guide" aria-label="我的書架備份與換手機教學">
+        <div class="shelf-guide-head">
+          <strong>花 1 分鐘看懂「★ 我的書架」存在哪裡、怎麼 5 秒備份與換手機：</strong>
+          <button type="button" class="pwa-guide-close" onclick="toggleShelfGuide()">收合</button>
+        </div>
+        <div class="shelf-guide-grid">
+          <div class="shelf-guide-card">
+            <h4><span class="shelf-guide-num">1</span>「我的書架」存在哪裡？會被別人看到嗎？</h4>
+            <p>你點「☆ 收進書架」收藏的書單，<strong>只存在你目前這支手機／電腦的瀏覽器裡</strong>，免註冊帳號、不會上傳雲端，網站作者與其他人都看不到。日後備料櫃上架新導讀頁時，也不會蓋掉你的書架。</p>
+          </div>
+          <div class="shelf-guide-card">
+            <h4><span class="shelf-guide-num">2</span>太久沒開會不見嗎？（必看！）</h4>
+            <p>如果只用 iPhone Safari 一般分頁開著、且<strong>超過 7 天沒點開</strong>，系統有可能自動清掉本機資料。<strong>建議先把備料櫃「加到手機主畫面」</strong>（點旁邊的桌面教學），從桌面圖示開啟就能長久保留。</p>
+          </div>
+          <div class="shelf-guide-card">
+            <h4><span class="shelf-guide-num">3</span>不用下載檔案！5 秒備份書架（LINE 一人群組）</h4>
+            <ol>
+              <li>點下方篩選列最右邊的<strong>「★ 我的書架」</strong>。</li>
+              <li>點綠色<strong>「LINE 分享書單」</strong>（或橘色<strong>「複製連結」</strong>）。</li>
+              <li>傳到<strong>自己的 LINE 一人群組</strong>存著即可——你的整份書單就藏在這串網址裡，不佔手機空間！</li>
+            </ol>
+          </div>
+          <div class="shelf-guide-card">
+            <h4><span class="shelf-guide-num">4</span>換手機或書架被清空，怎麼一鍵還原？</h4>
+            <ol>
+              <li>去 LINE 一人群組點開之前存的那串書單連結。</li>
+              <li>改用 Safari / Chrome 開啟後，畫面上方會出現綠色的<strong>「全部存入我的書架」</strong>。</li>
+              <li>點一下就瞬間把整份書架全數恢復！（把連結傳給另一半或老師，對方也能直接看到同一份書單。）</li>
+            </ol>
+          </div>
+        </div>
+        <div class="shelf-guide-tip">
+          <span><strong>小提醒：</strong>若是從 LINE 或 IG 裡點開連結，請先點右下角「使用預設瀏覽器開啟（Safari / Chrome）」再收藏書本或按「全部存入我的書架」，避免內建視窗關掉後資料被清空。</span>
+          <button type="button" class="btn-shelf-guide-inline" onclick="openShelfFromGuide()">打開「★ 我的書架」&rarr;</button>
+        </div>
       </div>
     </header>
 
@@ -1079,7 +1305,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・阿嚼的共讀備料櫃</span>
       </div>
-      <div>Last Updated: 2026-12-05 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
+      <div>Last Updated: 2026-12-07 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>
@@ -1143,6 +1369,37 @@
       var willOpen = !panel.classList.contains('open');
       panel.classList.toggle('open', willOpen);
       if (btn) btn.classList.toggle('active', willOpen);
+      if (willOpen) {
+        var sg = document.getElementById('shelf-guide');
+        var sb = document.getElementById('btn-shelf-guide-toggle');
+        if (sg) sg.classList.remove('open');
+        if (sb) sb.classList.remove('active');
+      }
+    }
+
+    function toggleShelfGuide(forceOpen) {
+      var panel = document.getElementById('shelf-guide');
+      var btn = document.getElementById('btn-shelf-guide-toggle');
+      if (!panel) return;
+      var willOpen = (typeof forceOpen === 'boolean') ? forceOpen : !panel.classList.contains('open');
+      panel.classList.toggle('open', willOpen);
+      if (btn) btn.classList.toggle('active', willOpen);
+      if (willOpen) {
+        var pg = document.getElementById('pwa-guide');
+        var pb = document.getElementById('btn-pwa-toggle');
+        if (pg) pg.classList.remove('open');
+        if (pb) pb.classList.remove('active');
+        panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    function openShelfFromGuide() {
+      toggleShelfGuide(false);
+      var btn = document.getElementById('btn-filter-shelf');
+      if (btn) {
+        setFilter('shelf', btn);
+        btn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
     }
 
     function getShareUrl(ids) {
@@ -1279,7 +1536,7 @@
       if (sharedShelfIds && sharedShelfIds.length) {
         bar.className = 'shelf-bar visible shared-mode';
         bar.innerHTML =
-          '<div><strong>朋友分享的精選書單（共 ' + sharedShelfIds.length + ' 本）</strong>｜點按鈕就能存進你自己的書架</div>' +
+          '<div><strong>開啟了一份專屬書單（共 ' + sharedShelfIds.length + ' 本）</strong>｜若是你之前備份的連結或朋友分享的清單，點按鈕就能一鍵存進這支手機的書架</div>' +
           '<div class="shelf-actions">' +
             '<button type="button" class="btn-shelf-primary" onclick="importSharedShelf()">全部存入我的書架</button>' +
             '<button type="button" class="btn-shelf-secondary" onclick="exitSharedMode(false)">看備料櫃全部書目</button>' +
@@ -1288,15 +1545,19 @@
         bar.className = 'shelf-bar visible';
         if (list.length > 0) {
           bar.innerHTML =
-            '<div><strong>我的書架（' + list.length + ' 本）</strong>｜把家裡有的書或想共讀的清單分享給親友或老師：</div>' +
+            '<div><strong>我的書架（' + list.length + ' 本）</strong>｜可傳到自己的 LINE 一人群組 5 秒備份，或分享給親友與老師：</div>' +
             '<div class="shelf-actions">' +
               '<button type="button" class="btn-line-share" onclick="shareShelfLine()">LINE 分享書單</button>' +
               '<button type="button" class="btn-ig-share" onclick="copyShelfForIG()">複製連結（貼 IG）</button>' +
+              '<button type="button" class="btn-shelf-secondary" onclick="toggleShelfGuide(true)">備份／換手機教學</button>' +
               '<button type="button" class="btn-shelf-clear" onclick="clearShelf()">清空</button>' +
             '</div>';
         } else {
           bar.innerHTML =
-            '<div><strong>我的書架還是空的喔！</strong>點擊任何書卡右上角的「☆ 收進書架」，就能建立專屬共讀清單並分享到 LINE 或 IG。</div>';
+            '<div><strong>我的書架還是空的喔！</strong>點擊任何書卡右上角的「☆ 收進書架」，就能建立專屬共讀清單，也能傳到 LINE 備份或分享給親友。</div>' +
+            '<div class="shelf-actions">' +
+              '<button type="button" class="btn-shelf-secondary" onclick="toggleShelfGuide(true)">看備份與換手機教學</button>' +
+            '</div>';
         }
       } else {
         bar.className = 'shelf-bar';

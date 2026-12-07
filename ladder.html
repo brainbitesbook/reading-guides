@@ -1,0 +1,5010 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>備料櫃與閱讀足跡｜阿嚼的共讀備料櫃 (@brainbites.book)</title>
+  <meta name="description" content="放鬆心情和孩子溫馨共讀，順便感受學習英文的樂趣：雙語聽力（Ear 1–5）與閱讀（Eye 1–6B）分階備料箱，搭配本機私密共讀日常與跨年足跡。">
+  <meta name="apple-mobile-web-app-title" content="備料櫃足跡">
+  <link rel="canonical" href="https://brainbitesbook.github.io/reading-guides/ladder.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <style>
+    :root {
+      /* brainbites.book core palette harmonized with Japanese zakka / Kinfolk paper warmth */
+      --navy: #142F56;
+      --navy-soft: #EEF3F8;
+      --forest: #1B4D3E;
+      --forest-soft: #EDF5F0;
+      --amber: #B45309;
+      --amber-soft: #FAF3E6;
+      --brick: #8C2D19;
+      --paper: #FAF8F4;
+      --linen: #F3EFE7;
+      --wood: #D9CCB8;
+      --card: #FFFFFF;
+      --border: #E2DBD0;
+      --text: #22262A;
+      --slate: #525B66;
+      --muted: #7C848E;
+      --font-zh: 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-zh);
+      background: var(--paper);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 14.5px;
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 22px 16px 76px;
+    }
+
+    /* Quiet Editorial Topbar */
+    .topbar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(34, 38, 42, 0.04);
+    }
+    .topbar-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-left img { height: 26px; width: auto; display: block; }
+    .quiet-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--forest);
+      background: var(--forest-soft);
+      border: 1px solid #C8DFD1;
+      padding: 2px 10px;
+      border-radius: 99px;
+      letter-spacing: 0.03em;
+    }
+    .top-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .btn {
+      font-family: var(--font-zh);
+      font-size: 12.5px;
+      font-weight: 600;
+      border-radius: 7px;
+      padding: 6px 12px;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--text);
+      transition: all 0.15s;
+    }
+    .btn:hover { background: var(--linen); border-color: var(--wood); }
+    .btn-navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .btn-navy:hover { opacity: 0.92; background: var(--navy); }
+    .btn-forest { background: var(--forest); color: #fff; border-color: var(--forest); }
+    .btn-forest:hover { opacity: 0.92; background: var(--forest); }
+    .btn-sm { padding: 4px 10px; font-size: 12px; }
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--muted);
+      padding: 3px 7px;
+      font-size: 11.5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-family: var(--font-zh);
+      transition: all 0.14s;
+    }
+    .btn-ghost:hover { color: var(--brick); background: #FDF2F0; border-color: #F2D2CC; }
+
+    h1 {
+      margin: 0 0 4px;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate);
+    }
+
+    /* Quiet Cumulative Counters (No daily pressure) */
+    .cum-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--linen);
+    }
+    .cum-box {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 16px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .cum-lbl { font-size: 12.5px; color: var(--slate); font-weight: 600; }
+    .cum-val { font-size: 22px; font-weight: 800; color: var(--navy); }
+    .cum-val small { font-size: 12px; font-weight: 600; color: var(--muted); margin-left: 3px; }
+
+    /* Primary Section Switcher (3-column: 備料箱 | 分階說明獨立頁 | 共讀日常與足跡) */
+    .main-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .main-tab {
+      display: block;
+      text-decoration: none;
+      padding: 13px 16px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--font-zh);
+      transition: all 0.15s;
+    }
+    .main-tab:hover { border-color: var(--wood); }
+    .main-tab.active {
+      border-color: var(--navy);
+      background: var(--navy-soft);
+    }
+    .main-tab .t-title { font-size: 15.5px; font-weight: 700; color: var(--navy); display: block; }
+    .main-tab .t-sub { font-size: 12px; color: var(--slate); }
+
+    /* Dual-Track Coordinate Bar */
+    .tracks-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 15px 18px;
+      margin-bottom: 16px;
+    }
+    .track-row { margin-bottom: 11px; }
+    .track-row:last-child { margin-bottom: 0; }
+    .track-lbl {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--slate);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .step-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .step-pill {
+      padding: 5px 12px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--slate);
+      font-family: var(--font-zh);
+      transition: all 0.14s;
+    }
+    .step-pill:hover { border-color: var(--navy); color: var(--navy); }
+    .step-pill.cur-ear { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .step-pill.cur-eye { background: var(--forest); color: #fff; border-color: var(--forest); }
+
+    /* 冰箱深處的書 (Pure serene reminder, zero clickable log buttons) */
+    .fridge-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(34, 38, 42, 0.04);
+    }
+    .fridge-photo {
+      width: 100%;
+      height: 100%;
+      min-height: 118px;
+      object-fit: cover;
+      display: block;
+    }
+    .fridge-body {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 9px;
+      background: linear-gradient(90deg, #F6F8F9 0%, #FFFFFF 35%);
+    }
+    .fridge-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .fridge-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .f-tag {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 11px;
+      font-size: 12.5px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    /* 3-COLUMN EDITORIAL KITCHEN DESK */
+    .tri-desk {
+      display: grid;
+      grid-template-columns: 1fr 1.12fr 1fr;
+      gap: 14px;
+      margin-bottom: 22px;
+      align-items: start;
+    }
+    .tri-col {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(34, 38, 42, 0.04);
+    }
+    .tri-col.col-ear { border-top: 3px solid var(--navy); }
+    .tri-col.col-both { border-top: 3px solid var(--amber); }
+    .tri-col.col-eye { border-top: 3px solid var(--forest); }
+
+    .tri-photo-wrap {
+      position: relative;
+      height: 148px;
+      overflow: hidden;
+      border-bottom: 2px solid var(--wood);
+      background: var(--linen);
+    }
+    .tri-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity 0.25s ease;
+    }
+    .tri-photo-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,25,30,0.0) 40%, rgba(20,25,30,0.62) 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 10px 14px;
+      color: #fff;
+    }
+    .tri-photo-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.45);
+    }
+    .tri-photo-cnt {
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(255,255,255,0.92);
+      color: var(--text);
+      padding: 2px 8px;
+      border-radius: 99px;
+    }
+
+    .tri-inner {
+      padding: 12px 13px 15px;
+    }
+    .col-ear .tri-inner { background: linear-gradient(180deg, #F6F9FC 0%, #FFFFFF 36%); }
+    .col-both .tri-inner { background: linear-gradient(180deg, #FBF8F1 0%, #FFFFFF 36%); }
+    .col-eye .tri-inner { background: linear-gradient(180deg, #F5F9F6 0%, #FFFFFF 36%); }
+
+    .tri-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    /* Clean Text-Only Book Strips (Pure whitespace, only subtle remove action) */
+    .book-chips { display: flex; flex-direction: column; gap: 6px; }
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+      gap: 9px;
+    }
+    .b-strip {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-left: 3.5px solid #CBD5E1;
+      border-radius: 7px;
+      padding: 8px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      transition: background 0.12s;
+    }
+    .b-strip:hover { background: var(--paper); }
+    .b-strip.has-read { border-left-color: var(--forest); }
+    .b-strip.unread { border-left-color: var(--wood); }
+
+    .b-info { min-width: 0; flex: 1; }
+    .b-name {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.4;
+    }
+    .b-sub {
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .b-guide-link {
+      color: var(--forest);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px dashed #8BB89F;
+      padding-bottom: 1px;
+      transition: all 0.14s;
+    }
+    .b-guide-link:hover {
+      color: var(--navy);
+      border-bottom-color: var(--navy);
+    }
+    .b-custom { color: var(--navy); font-weight: 600; }
+    .b-rm {
+      opacity: 0.45;
+      flex-shrink: 0;
+    }
+    .b-strip:hover .b-rm { opacity: 1; }
+
+    /* Shelf Big Boxes */
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 20px 0 10px;
+    }
+    .sec-head h2 { margin: 0; font-size: 16px; color: var(--navy); }
+    .seg {
+      display: inline-flex;
+      background: var(--linen);
+      border: 1px solid var(--border);
+      padding: 3px;
+      border-radius: 8px;
+    }
+    .seg button {
+      border: none;
+      background: transparent;
+      padding: 5px 13px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--slate);
+      cursor: pointer;
+      font-family: var(--font-zh);
+    }
+    .seg button.active {
+      background: #fff;
+      color: var(--navy);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    }
+
+    .big-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-bottom: 3px solid var(--wood);
+      border-radius: 10px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .big-box.is-cur { border-color: var(--navy); }
+    .box-head {
+      padding: 12px 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      user-select: none;
+    }
+    .box-head:hover { background: var(--paper); }
+    .stage-badge {
+      background: var(--navy);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 5px;
+    }
+    .stage-badge.eye { background: var(--forest); }
+    .box-floor {
+      display: none;
+      background: var(--paper);
+      border-top: 1px dashed var(--wood);
+      padding: 14px 16px;
+    }
+    .big-box.open .box-floor { display: block; }
+
+    /* Removed / Hidden Books Restore Drawer */
+    .removed-drawer {
+      margin-top: 20px;
+      background: var(--card);
+      border: 1px dashed var(--wood);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .removed-head {
+      padding: 11px 16px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--slate);
+      user-select: none;
+    }
+    .removed-head:hover { background: var(--paper); }
+    .removed-body {
+      display: none;
+      padding: 12px 16px 14px;
+      background: var(--paper);
+      border-top: 1px dashed var(--border);
+    }
+    .removed-drawer.open .removed-body { display: block; }
+    .rm-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .rm-pill {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--slate);
+    }
+
+    /* TAB 2: MULTI-YEAR FOOTPRINT */
+    .checkin-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+    .mode-checks { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 10px; align-items: center; }
+    .mode-chip {
+      padding: 4px 12px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--slate);
+      cursor: pointer;
+      user-select: none;
+    }
+    .mode-chip.on {
+      background: var(--forest-soft);
+      border-color: var(--forest);
+      color: var(--forest);
+    }
+    .form-row-1 { display: grid; grid-template-columns: 150px 1fr; gap: 8px; margin-bottom: 8px; }
+    .form-row-2 { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    .inp {
+      width: 100%;
+      font-family: var(--font-zh);
+      font-size: 13.5px;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: var(--paper);
+      color: var(--text);
+    }
+    .inp:focus { outline: none; border-color: var(--navy); background: #fff; }
+
+    .period-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .panel-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    /* Multi-Year Growth Bars */
+    .years-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 20px;
+      height: 155px;
+      padding: 14px 10px 4px;
+      border-bottom: 1px solid var(--border);
+    }
+    .y-col {
+      flex: 1;
+      max-width: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      height: 100%;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .y-bar {
+      width: 44px;
+      background: var(--forest);
+      border-radius: 6px 6px 2px 2px;
+      min-height: 8px;
+      opacity: 0.85;
+      transition: opacity 0.15s;
+    }
+    .y-col:hover .y-bar { opacity: 1; }
+    .y-num { font-size: 13px; font-weight: 800; color: var(--navy); }
+    .y-lbl { font-size: 12.5px; font-weight: 700; color: var(--slate); }
+    .y-sub { font-size: 11px; color: var(--muted); text-align: center; }
+
+    /* 365-Day Heatmap */
+    .hm-scroll { overflow-x: auto; padding-bottom: 6px; }
+    .hm-grid {
+      display: grid;
+      grid-template-rows: repeat(7, 13px);
+      grid-auto-flow: column;
+      grid-auto-columns: 13px;
+      gap: 3px;
+      width: max-content;
+    }
+    .hm-c { width: 13px; height: 13px; border-radius: 3px; background: #EFECE6; cursor: pointer; }
+    .hm-1 { background: #CBE3D4; }
+    .hm-2 { background: #74B894; }
+    .hm-3 { background: #2F7D59; }
+    .hm-4 { background: #1B4D3E; }
+    .hm-note { background: #E3C39B; }
+    .hm-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .hm-leg-dot { display: inline-block; width: 11px; height: 11px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+
+    .m-bars {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 6px;
+      align-items: end;
+      height: 100px;
+      margin-top: 14px;
+    }
+    .mb-col {
+      display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+      height: 100%; gap: 3px; cursor: pointer;
+    }
+    .mb-bar { width: 100%; max-width: 32px; background: #74B894; border-radius: 4px 4px 2px 2px; min-height: 4px; }
+    .mb-col:hover .mb-bar { background: var(--forest); }
+
+    /* Month Calendar */
+    .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .cal-wk, .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+    .cal-wk div { text-align: center; font-size: 12px; font-weight: 700; color: var(--muted); padding-bottom: 4px; }
+    .cal-day {
+      min-height: 76px; border: 1px solid var(--border); border-radius: 8px;
+      padding: 6px; background: var(--paper); cursor: pointer;
+      display: flex; flex-direction: column; gap: 3px; min-width: 0;
+    }
+    .cal-day.has-log { background: var(--forest-soft); border-color: #B4D7C4; }
+    .cal-day.has-note-only { background: var(--amber-soft); border-color: #E3CCA8; }
+    .cal-day.sel { border: 2px solid var(--navy); }
+    .cal-day.empty { background: transparent; border: none; cursor: default; }
+    .cal-num { font-size: 12px; font-weight: 700; color: var(--slate); display: flex; justify-content: space-between; }
+    .cal-cnt { background: var(--forest); color: #fff; font-size: 10.5px; padding: 0 5px; border-radius: 99px; }
+    .cal-cnt.note-cnt { background: var(--amber); }
+    .cal-bk {
+      font-size: 10.5px; background: rgba(255,255,255,0.88); padding: 1px 5px; border-radius: 3px;
+      display: flex; align-items: center; justify-content: space-between; gap: 3px;
+    }
+    .cal-bk-t { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .cal-bk.is-note { background: #FFF8EC; color: var(--amber); border-left: 2px solid var(--amber); }
+    .cal-bk.has-note { cursor: help; }
+    .cal-bk.has-note:hover { background: #FFFBF2; }
+
+    /* Week Rhythm */
+    .wk-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+    .wk-card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 9px;
+      padding: 10px 8px; min-height: 145px; display: flex; flex-direction: column; gap: 6px; min-width: 0;
+    }
+    .wk-card.has-log { background: var(--forest-soft); border-color: #B4D7C4; }
+    .wk-card.has-note-only { background: var(--amber-soft); border-color: #E3CCA8; }
+    .wk-day { font-size: 12px; font-weight: 700; color: var(--navy); border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+    .wk-e { background: #fff; border: 1px solid #D5E4DC; border-radius: 6px; padding: 5px 6px; font-size: 11.5px; word-break: break-word; transition: border-color 0.14s, background 0.14s; }
+    .wk-e.has-note { cursor: help; }
+    .wk-e.has-note:hover { border-color: var(--amber); background: #FFFDF8; }
+    .wk-e.is-note { background: #FFFDF8; border-color: #E5CFAF; border-left: 3px solid var(--amber); }
+    .wk-e-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 4px; }
+    .wk-e-icons { display: inline-flex; align-items: center; gap: 3px; flex-shrink: 0; margin-top: 1px; }
+    .note-ic {
+      width: 12px; height: 12px; color: var(--amber); flex-shrink: 0; opacity: 0.9;
+    }
+    .cal-bk .note-ic { width: 10.5px; height: 10.5px; }
+    .wk-edit-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 17px; height: 17px; padding: 0; border-radius: 4px;
+      border: none; background: transparent; color: var(--muted);
+      cursor: pointer; opacity: 0.35; transition: all 0.14s;
+    }
+    .wk-e:hover .wk-edit-btn { opacity: 0.9; }
+    .wk-edit-btn:hover { background: var(--navy-soft); color: var(--navy); opacity: 1 !important; }
+    .pencil-ic { width: 11px; height: 11px; display: block; }
+    .btn-ic-row { display: inline-flex; align-items: center; gap: 4px; }
+
+    /* Ultra-lightweight floating hover note card (zero file bloat) */
+    .note-tip {
+      position: fixed;
+      z-index: 260;
+      display: none;
+      max-width: 270px;
+      background: #FFFDF8;
+      border: 1px solid var(--wood);
+      border-left: 3px solid var(--amber);
+      border-radius: 8px;
+      padding: 9px 12px;
+      box-shadow: 0 6px 20px rgba(20, 47, 86, 0.14);
+      pointer-events: none;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    .note-tip-hd {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 3px;
+    }
+
+    /* Diary Notes, Inline Edit & Favorites */
+    .diary-card {
+      background: #FFFDF9;
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--forest);
+      border-radius: 9px;
+      padding: 12px 15px;
+      margin-bottom: 9px;
+    }
+    .diary-card.is-note {
+      border-left-color: var(--amber);
+      background: #FFFBF4;
+    }
+    .diary-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+    .diary-btns { display: flex; gap: 5px; flex-shrink: 0; }
+    .date-btn {
+      font-family: monospace; font-size: 12.5px; font-weight: 700;
+      background: var(--navy-soft); color: var(--navy);
+      border: 1px dashed #9DB8D8; border-radius: 5px; padding: 3px 8px; cursor: pointer;
+    }
+    .age-pill {
+      margin-left: 6px; background: var(--amber-soft); color: var(--amber);
+      font-family: var(--font-zh); font-size: 11.5px; padding: 1px 6px; border-radius: 99px;
+    }
+    .tag-m {
+      font-size: 11px; font-weight: 600; background: var(--forest-soft); color: var(--forest);
+      padding: 2px 8px; border-radius: 99px;
+    }
+    .tag-note {
+      font-size: 11px; font-weight: 700; background: var(--amber-soft); color: var(--amber);
+      border: 1px solid #E8CFA8; padding: 2px 8px; border-radius: 99px;
+    }
+    .edit-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #fff;
+      padding: 4px 0;
+    }
+    .fav-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .fav-item {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 8px;
+      padding: 6px 12px; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; gap: 7px;
+    }
+    .fav-cnt { background: var(--amber); color: #fff; font-size: 11px; padding: 1px 6px; border-radius: 99px; }
+
+    .modal-bg {
+      display: none; position: fixed; inset: 0; background: rgba(20, 47, 86, 0.35);
+      align-items: center; justify-content: center; z-index: 100; padding: 16px;
+    }
+    .modal-bg.show { display: flex; }
+    .modal { background: #fff; border-radius: 12px; max-width: 400px; width: 100%; padding: 20px; border: 1px solid var(--border); }
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      background: var(--navy); color: #fff; padding: 8px 18px; border-radius: 99px;
+      font-size: 13px; font-weight: 600; display: none; z-index: 200;
+    }
+
+    /* Parent Usage & Backup Guide (matches brainbites.book home-screen guide style) */
+    .top-tools {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+    .usage-toggle {
+      font-family: var(--font-zh);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--navy-soft);
+      border: 1px solid #C8D7E8;
+      border-radius: 99px;
+      padding: 4px 12px;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+    .usage-toggle:hover { background: #E1ECF6; border-color: var(--navy); }
+    .backup-subrow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .italic-act {
+      font-family: var(--font-zh);
+      font-style: italic;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--slate);
+      background: transparent;
+      border: none;
+      padding: 1px 2px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 3px;
+      transition: color 0.14s;
+    }
+    .italic-act:hover { color: var(--navy); }
+    .backup-hint {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .backup-hint.due {
+      color: var(--amber);
+      font-weight: 600;
+    }
+    .usage-guide {
+      display: none;
+      margin-top: 12px;
+      background: var(--paper);
+      border: 1px solid var(--wood);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .usage-guide.open { display: block; }
+    .usage-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--wood);
+    }
+    .usage-head strong { color: var(--navy); font-size: 14.5px; }
+    .usage-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .usage-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .usage-card h4 {
+      margin: 0 0 6px;
+      font-size: 13.5px;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .usage-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 99px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .usage-card p, .usage-card ol {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--slate);
+      line-height: 1.65;
+    }
+    .usage-card ol { padding-left: 18px; }
+    .usage-card li { margin-bottom: 3px; }
+    .usage-tip {
+      margin-top: 12px;
+      padding: 9px 12px;
+      background: var(--amber-soft);
+      border-left: 3px solid var(--amber);
+      border-radius: 5px;
+      font-size: 12.5px;
+      color: var(--text);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+
+    /* Real-library Search + Sub-Stage Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 200px;
+      max-width: 360px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .sub-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+    .sub-pill {
+      padding: 3px 11px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate);
+      cursor: pointer;
+      font-family: var(--font-zh);
+      transition: all 0.14s;
+    }
+    .sub-pill:hover { border-color: var(--navy); color: var(--navy); }
+    .sub-pill.on { background: var(--navy-soft); border-color: var(--navy); color: var(--navy); }
+
+    /* Collapsible Box-Sets (套書預設折疊) */
+    .b-strip { flex-direction: column; align-items: stretch; gap: 0; }
+    .b-row-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .set-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--navy-soft);
+      border: 1px solid #D1DFEE;
+      border-radius: 99px;
+      padding: 0 7px;
+      line-height: 1.65;
+    }
+    .set-toggle {
+      cursor: pointer;
+      font-family: var(--font-zh);
+      transition: all 0.14s;
+    }
+    .set-toggle:hover { background: #DEEAF6; border-color: var(--navy); }
+    .assist-tag {
+      color: var(--amber);
+      font-weight: 600;
+    }
+    .b-children {
+      display: none;
+      margin-top: 7px;
+      padding: 7px 9px;
+      background: var(--paper);
+      border-top: 1px dashed var(--border);
+      border-radius: 5px;
+    }
+    .b-strip.set-open .b-children { display: block; }
+    .b-ch-list {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 12px;
+      color: var(--slate);
+      line-height: 1.6;
+    }
+    .b-ch-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .fridge-more {
+      font-family: var(--font-zh);
+      font-style: italic;
+      font-size: 12px;
+      color: var(--navy);
+      background: transparent;
+      border: none;
+      padding: 4px 6px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 3px;
+    }
+
+    /* Two-level Stage-First Book Picker for Tab 2 Check-in */
+    .book-pick-wrap {
+      position: relative;
+      width: 100%;
+    }
+    .book-picker {
+      display: none;
+      position: absolute;
+      top: calc(100% + 5px);
+      left: 0;
+      right: 0;
+      z-index: 140;
+      background: #fff;
+      border: 1px solid var(--wood);
+      border-radius: 10px;
+      box-shadow: 0 10px 28px rgba(20, 47, 86, 0.14);
+      overflow: hidden;
+    }
+    .book-picker.open { display: block; }
+    .bp-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 8px 10px;
+      background: var(--paper);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .bp-tabs { display: inline-flex; gap: 4px; flex-wrap: wrap; }
+    .bp-tab {
+      font-family: var(--font-zh);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--slate);
+      cursor: pointer;
+    }
+    .bp-tab.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .bp-back {
+      font-family: var(--font-zh);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--navy-soft);
+      border: 1px solid #C8D7E8;
+      border-radius: 6px;
+      padding: 3px 9px;
+      cursor: pointer;
+    }
+    .bp-back:hover { background: #DFECF8; }
+    .bp-list {
+      max-height: 270px;
+      overflow-y: auto;
+      padding: 4px;
+    }
+    .bp-item {
+      width: 100%;
+      text-align: left;
+      font-family: var(--font-zh);
+      background: transparent;
+      border: none;
+      border-radius: 6px;
+      padding: 7px 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .bp-item:hover { background: var(--paper); }
+    .bp-item.bp-whole {
+      background: var(--navy-soft);
+      color: var(--navy);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .bp-item.bp-whole:hover { background: #E1ECF6; }
+    .bp-meta {
+      font-size: 11px;
+      color: var(--muted);
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .bp-drill {
+      color: var(--navy);
+      background: var(--navy-soft);
+      border: 1px solid #D1DFEE;
+      border-radius: 99px;
+      padding: 1px 7px;
+      font-weight: 700;
+      font-size: 11px;
+    }
+    .bp-empty {
+      padding: 12px 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+
+    @media (max-width: 840px) {
+      .wrap { padding: 14px 10px 64px; }
+      .topbar, .panel-box, .checkin-card, .tracks-panel { padding: 14px; }
+      .top-tools { align-items: flex-start; width: 100%; }
+      .backup-subrow { justify-content: flex-start; }
+      .tri-desk { grid-template-columns: 1fr; }
+      .usage-grid { grid-template-columns: 1fr; }
+      .fridge-card { grid-template-columns: 1fr; }
+      .fridge-photo { height: 130px; }
+      .cum-strip { grid-template-columns: 1fr; gap: 8px; }
+      .main-tabs { grid-template-columns: 1fr; }
+      .form-row-1, .form-row-2 { grid-template-columns: 1fr; }
+      .wk-grid { grid-template-columns: 1fr; }
+      .cal-wk, .cal-grid { gap: 3px; }
+      .cal-day { min-height: 48px; padding: 3px; }
+      .cal-bk { display: none; }
+      .m-bars { gap: 3px; }
+      .seg { flex-wrap: wrap; }
+      .seg button { padding: 5px 9px; font-size: 12px; }
+      .book-grid { grid-template-columns: 1fr; }
+      .panel-box, .hm-scroll { max-width: 100%; }
+    }
+    .back-home-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+    }
+    .back-home-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 99px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      transition: all 0.14s;
+    }
+    .back-home-link:hover { background: var(--navy-soft); border-color: var(--navy); }
+    .demo-banner {
+      display: none;
+      margin-bottom: 14px;
+      padding: 11px 16px;
+      background: var(--amber-soft);
+      border: 1px solid #E5C89E;
+      border-left: 4px solid var(--amber);
+      border-radius: 10px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+      color: #6B4423;
+    }
+    .demo-banner.show { display: flex; }
+    .empty-demo-hint {
+      margin-top: 12px;
+      padding: 12px 15px;
+      background: var(--paper);
+      border: 1px dashed var(--wood);
+      border-radius: 9px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--slate);
+    }
+    .site-footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .site-footer a { color: var(--navy); font-weight: 700; text-decoration: none; }
+    .site-footer a:hover { text-decoration: underline; }
+    .brand-logo-link { display: inline-flex; align-items: center; text-decoration: none; transition: opacity 0.15s; }
+    .brand-logo-link:hover { opacity: 0.82; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="back-home-row">
+      <a class="back-home-link" href="./index.html">&larr; 回導讀總目錄（阿嚼的共讀備料櫃）</a>
+      <span style="color:var(--muted);">Updated: 2026-12-07</span>
+    </div>
+    <div class="demo-banner" id="demoBanner">
+      <span><strong>互動範例模式</strong>｜目前載入的是 2 年模擬足跡供瀏覽參考，不會動到你自己的本機紀錄。</span>
+      <a class="btn btn-sm btn-navy" style="text-decoration:none;" href="./ladder.html">開始記錄我家的共讀 &rarr;</a>
+    </div>
+    <header class="topbar">
+      <div class="topbar-head">
+        <div class="brand-left">
+          <a class="brand-logo-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
+          <span class="quiet-tag">家長專用・本機私密紀錄</span>
+        </div>
+        <div class="top-tools">
+          <div class="top-actions">
+            <button type="button" class="usage-toggle" id="btnUsageGuide" onclick="toggleUsageGuide()">＋ 打卡紀錄怎麼存？加到桌面、換手機與還原教學</button>
+            <button class="btn btn-sm" onclick="openBday()">生日設定</button>
+          </div>
+          <div class="backup-subrow">
+            <span class="backup-hint" id="backupHint"></span>
+            <button type="button" class="italic-act" onclick="exportJson()">下載備份</button>
+            <span style="color:var(--wood);">／</span>
+            <button type="button" class="italic-act" onclick="document.getElementById('impFile').click()">還原備份</button>
+            <input type="file" id="impFile" accept=".json" style="display:none" onchange="importJson(event)">
+          </div>
+        </div>
+      </div>
+      <h1>備料櫃與閱讀足跡</h1>
+      <p class="subtitle">放鬆心情和孩子溫馨共讀，順便感受學習英文的樂趣</p>
+
+      <div class="usage-guide" id="usageGuide" aria-label="打卡紀錄使用與備份教學">
+        <div class="usage-head">
+          <strong>開始記錄前，花 1 分鐘看懂紀錄存哪裡、怎麼備份與還原：</strong>
+          <button type="button" class="btn btn-sm" onclick="toggleUsageGuide()">收合</button>
+        </div>
+        <div class="usage-grid">
+          <div class="usage-card">
+            <h4><span class="usage-num">1</span>紀錄存在哪裡？會被別人看到嗎？</h4>
+            <p>所有打卡、生活筆記、孩子生日與移出書單，都<strong>只存在你目前打開這個網頁的手機／電腦瀏覽器裡</strong>，不會上傳雲端、免註冊帳號，網站作者也看不到。日後網站上架新導讀頁時，只會更新書單與講義連結，不會蓋掉你的舊紀錄。</p>
+          </div>
+          <div class="usage-card">
+            <h4><span class="usage-num">2</span>太久沒開會不見嗎？（必看！）</h4>
+            <p>如果只用 iPhone Safari 一般分頁開著、且<strong>超過 7 天沒點開</strong>，系統有可能自動清掉本機資料。<strong>建議先「加到手機主畫面」</strong>（iPhone Safari 點底部「分享 → 加入主畫面」；Android Chrome 點右上角「⋮ → 加到主畫面」），從桌面圖示開啟就能長久保留。</p>
+          </div>
+          <div class="usage-card">
+            <h4><span class="usage-num">3</span>怎麼下載備份？（建議每月底一次）</h4>
+            <ol>
+              <li>點本頁右上角斜體字<strong>「下載備份」</strong>（檔名會是 brainbites_footprint_日期.json）。</li>
+              <li><strong>iPhone</strong>：點「下載」後，檔案會存在內建的<strong>「檔案」App →「下載項目」</strong>（或點 Safari 網址列旁的向下箭頭即可看到）。</li>
+              <li><strong>Android／電腦</strong>：檔案會自動存進<strong>「下載（Downloads）」</strong>資料夾。</li>
+              <li>把這個小檔分享傳到<strong>自己的 LINE 一人群組</strong>或雲端硬碟，全程只要 5 秒。</li>
+            </ol>
+          </div>
+          <div class="usage-card">
+            <h4><span class="usage-num">4</span>換手機或紀錄不見，怎麼「還原備份」？</h4>
+            <ol>
+              <li><strong>先把備份檔存回這支新手機</strong>：去 LINE 一人群組點開之前的 .json 檔 → iPhone 點右上角「分享 → <strong>儲存到檔案</strong>」；Android 點「下載」。</li>
+              <li>用 Safari / Chrome 打開本頁（建議先加到桌面），點本頁右上角斜體字<strong>「還原備份」</strong>（不用按右鍵，也不用到瀏覽器設定裡找）。</li>
+              <li>畫面會自動跳出選檔視窗：iPhone 點<strong>「選擇檔案」</strong>、Android／電腦進<strong>「下載項目」</strong>，點一下那個 .json 檔。</li>
+              <li>完成！系統會把檔案內容<strong>讀回這支手機的網頁裡</strong>，歷年足跡與書單瞬間全數恢復。</li>
+            </ol>
+          </div>
+        </div>
+        <div class="usage-tip">
+          <span><strong>小提醒：</strong>若是從 LINE 或 IG 裡點開連結，請先點右下角「使用預設瀏覽器開啟（Safari / Chrome）」再開始記錄，避免內建視窗關掉後紀錄被清空。</span>
+          <button type="button" class="btn btn-sm btn-forest" onclick="exportJson()">立刻下載備份</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="main-tabs">
+      <button class="main-tab active" id="tLadder" onclick="switchTab('ladder')">
+        <span class="t-title">聽讀分階備料箱</span>
+        <span class="t-sub">左聽力・中交集・右閱讀，單純瀏覽挑書</span>
+      </button>
+      <a class="main-tab" id="tGuide" href="./guide.html">
+        <span class="t-title">分階說明與日常做法</span>
+        <span class="t-sub">設定 Ear × Eye 分階的依據</span>
+      </a>
+      <button class="main-tab" id="tFootprint" onclick="switchTab('footprint')">
+        <span class="t-title">共讀日常與足跡</span>
+        <span class="t-sub">You are what you read — 近 7 天、月、年與歷年累積</span>
+      </button>
+    </div>
+
+    <!-- =================================================== -->
+    <!-- TAB 1: 3-COL EDITORIAL DESK + FRIDGE + BIG BOXES    -->
+    <!-- =================================================== -->
+    <main id="viewLadder">
+      <section class="tracks-panel">
+        <div class="track-row">
+          <div class="track-lbl">
+            <span>目前聽力階段（Ear 1–5）</span>
+            <span style="font-weight:400; color:var(--muted);">切換任一階，左欄畫面與三欄書單同步更新</span>
+          </div>
+          <div class="step-pills" id="earPills"></div>
+        </div>
+                <div class="track-row">
+          <div class="track-lbl">
+            <span>目前閱讀階段（Eye 1–6B）</span>
+            <span style="font-weight:400; color:var(--muted);">切換任一階，右欄畫面與中間交集欄同步更新</span>
+          </div>
+          <div class="step-pills" id="eyePills"></div>
+        </div>
+        <div class="filter-bar">
+          <div class="search-wrap">
+            <input type="text" id="qSearch" class="inp" style="padding:5px 10px;font-size:13px;" placeholder="搜尋書名、套書或子書目..." oninput="setSearch(this.value)">
+            <button type="button" class="btn btn-sm" id="btnClearQ" style="display:none;" onclick="clearSearch()">清除</button>
+          </div>
+          <div class="sub-pills" id="subPills"></div>
+        </div>
+      </section>
+
+      <!-- 冰箱深處的書 (Pure serene reminder, ZERO clickable log buttons) -->
+      <section class="fridge-card">
+        <img class="fridge-photo" src="./assets/ladder/fridge_deep.webp" alt="冰箱深處的書">
+        <div class="fridge-body">
+          <div class="fridge-title">冰箱深處的書</div>
+          <div style="font-size:12.5px; color:var(--slate);" id="fridgeDesc"></div>
+          <div class="fridge-chips" id="fridgeChips"></div>
+        </div>
+      </section>
+
+      <!-- 3-COLUMN DESK WITH STAGE-SPECIFIC EDITORIAL PHOTOS -->
+      <section class="tri-desk">
+        <div class="tri-col col-ear">
+          <div class="tri-photo-wrap">
+            <img id="colEarImg" src="./assets/ladder/ear2_juice.webp" alt="聽力階段畫面">
+            <div class="tri-photo-overlay">
+              <span class="tri-photo-title" id="colEarTitle">聽力（Ear 2）</span>
+              <span class="tri-photo-cnt" id="colEarCnt">0 本</span>
+            </div>
+          </div>
+          <div class="tri-inner">
+            <div class="tri-sub">僅符合目前聽力階段（親子共讀或薰聽）</div>
+            <div class="book-chips" id="colEarList"></div>
+          </div>
+        </div>
+
+        <div class="tri-col col-both">
+          <div class="tri-photo-wrap">
+            <img src="./assets/ladder/both_table.webp" alt="聽讀交集畫面">
+            <div class="tri-photo-overlay">
+              <span class="tri-photo-title">聽讀皆符合</span>
+              <span class="tri-photo-cnt" id="colBothCnt">0 本</span>
+            </div>
+          </div>
+          <div class="tri-inner">
+            <div class="tri-sub">同時符合目前 Ear 與 Eye，聽完也能嘗試自己翻讀</div>
+            <div class="book-chips" id="colBothList"></div>
+          </div>
+        </div>
+
+        <div class="tri-col col-eye">
+          <div class="tri-photo-wrap">
+            <img id="colEyeImg" src="./assets/ladder/eye1_sweet_potato.webp" alt="閱讀階段畫面">
+            <div class="tri-photo-overlay">
+              <span class="tri-photo-title" id="colEyeTitle">閱讀（Eye 2）</span>
+              <span class="tri-photo-cnt" id="colEyeCnt">0 本</span>
+            </div>
+          </div>
+          <div class="tri-inner">
+            <div class="tri-sub">僅符合目前閱讀階段（解碼／自主閱讀練習）</div>
+            <div class="book-chips" id="colEyeList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ALL STAGE BIG BOXES -->
+      <div class="sec-head">
+        <h2>全部階梯備料箱（點選展開書名列表）</h2>
+        <div class="seg">
+          <button class="active" id="boxModeEar" onclick="setBoxMode('ear')">依聽力（Ear 1–5）</button>
+          <button id="boxModeEye" onclick="setBoxMode('eye')">依閱讀（Eye 1–6B）</button>
+        </div>
+      </div>
+      <div id="allBoxes"></div>
+
+      <!-- RESTORE REMOVED BOOKS DRAWER -->
+      <section class="removed-drawer" id="removedDrawer">
+        <div class="removed-head" onclick="toggleRemovedDrawer()">
+          <span id="removedSummary">已移出家中書單的書（0 本）</span>
+          <span style="font-size:12px; color:var(--navy); font-weight:700;" id="removedArrow">展開查看</span>
+        </div>
+        <div class="removed-body" id="removedBody"></div>
+      </section>
+    </main>
+
+    <!-- =================================================== -->
+    <!-- TAB 2: MULTI-YEAR FOOTPRINT (ALL / YEAR / MONTH / WK)-->
+    <!-- =================================================== -->
+    <main id="viewFootprint" style="display:none;">
+      <section class="checkin-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+          <strong style="color:var(--navy); font-size:15px;">隨性紀錄（讀書或純記生活備註都可以）</strong>
+          <button class="btn btn-sm" id="btnAllAges" onclick="toggleAllAges()">顯示全部月齡</button>
+        </div>
+        <div class="mode-checks" id="modeChecks">
+          <span class="mode-chip on" data-m="親子共讀" onclick="toggleModeChip(this)">親子共讀</span>
+          <span class="mode-chip" data-m="薰聽" onclick="toggleModeChip(this)">薰聽</span>
+          <span style="font-size:11.5px; color:var(--muted); margin-left:4px;">（若未填書名只寫備註，會自動存為生活／跳過筆記）</span>
+        </div>
+        <div class="form-row-1">
+          <input type="date" id="fDate" class="inp">
+          <div class="book-pick-wrap" id="bookPickWrap" onclick="event.stopPropagation()">
+            <input type="text" id="fBook" class="inp" autocomplete="off"
+              onfocus="openBookPicker()" oninput="onBookInput()"
+              placeholder="點選目前階段書單（套書可點進選單本），或直接打字；純記生病跳過可留空">
+            <div class="book-picker" id="bookPicker"></div>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <input type="text" id="fNote" class="inp" placeholder="記一句共讀反應，或直接寫「今天生病跳過」、「出門玩休息一天」...">
+          <button class="btn btn-forest" onclick="addLog()">記下紀錄</button>
+        </div>
+        <datalist id="dlBooks"></datalist>
+      </section>
+
+      <div class="period-bar">
+        <div class="seg">
+          <button class="active" id="pWeek" onclick="setPeriod('week')">近 7 天</button>
+          <button id="pMonth" onclick="setPeriod('month')">月曆視角</button>
+          <button id="pYear" onclick="setPeriod('year')">單年足跡</button>
+          <button id="pAll" onclick="setPeriod('all')">歷年總覽</button>
+        </div>
+        <span style="font-size:12px; color:var(--muted);">點擊日期標籤可展開當天月齡・每筆皆可編輯或移除</span>
+      </div>
+
+      <div id="periodContent"></div>
+    </main>
+  </div>
+
+  <!-- Birthday Modal -->
+  <div class="modal-bg" id="bdayModal">
+    <div class="modal">
+      <h3 style="margin:0 0 8px; color:var(--navy);">孩子生日設定（僅存本機）</h3>
+      <p style="font-size:13px; color:var(--slate); margin:0 0 12px;">僅存於本機瀏覽器 localStorage，絕不上傳；點紀錄日期時自動換算月齡。</p>
+      <input type="date" id="bdayInp" class="inp" style="margin-bottom:14px;">
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button class="btn" onclick="closeBday()">取消</button>
+        <button class="btn btn-navy" onclick="saveBday()">儲存</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="note-tip" id="noteTip" role="tooltip"></div>
+
+  <script>
+    const IS_DEMO = new URLSearchParams(window.location.search).get('demo') === '1';
+    const KEY = 'brainbites_ladder_v1';
+    function todayISO() {
+      const d = new Date();
+      return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    }
+
+    const EAR_PHOTOS = {"Ear 1": "./assets/ladder/ear1_milk.webp", "Ear 2": "./assets/ladder/ear2_juice.webp", "Ear 3": "./assets/ladder/ear3_hot_cocoa.webp", "Ear 4": "./assets/ladder/ear4_tea.webp", "Ear 5": "./assets/ladder/ear5_coffee.webp"};
+    const EYE_PHOTOS = {"Eye 1": "./assets/ladder/eye1_sweet_potato.webp", "Eye 2": "./assets/ladder/eye2_rice_cracker.webp", "Eye 3": "./assets/ladder/eye3_plain_congee.webp", "Eye 4": "./assets/ladder/eye4_luroufan.webp", "Eye 5": "./assets/ladder/eye5_chicken_steak.webp", "Eye 6A": "./assets/ladder/eye6_sashimi_steak.webp", "Eye 6B": "./assets/ladder/eye6_sashimi_steak.webp"};
+
+    const EAR_STAGES = [
+      { id: 'Ear 1', name: '押韻童謠', desc: '韻律、童謠、實物與動作，以玩過一次為原則，不愛即跳過。' },
+      { id: 'Ear 2', name: '生活對話（前／中／後）', desc: '日常短句與對話，陪讀一兩次後可自己聽。' },
+      { id: 'Ear 3', name: '大繪本與科普（前／中／後）', desc: '詞彙較難，先陪讀或中文講背景，放空即退回中文共讀。' },
+      { id: 'Ear 4', name: '插圖橋樑書', desc: '字多圖少，前幾本陪讀熟悉世界觀後可半自己聽。' },
+      { id: 'Ear 5', name: '長篇有聲書', desc: '純聲音長篇故事與深度科普 Podcast。' }
+    ];
+
+    const EYE_STAGES = [
+      { id: 'Eye 1', name: '只聽不讀', desc: '大人唸、孩子看圖，尚未自己讀。' },
+      { id: 'Eye 2', name: '拼讀練習（支線）', desc: '受控發音練拼讀，耳朵照常往 Ear 2–3 走。' },
+      { id: 'Eye 3', name: '對話短書', desc: '150–350 字對話或重複句，靠圖片與聽力記憶讀完。' },
+      { id: 'Eye 4', name: '短篇故事', desc: '300–1,000 字完整段落與分章雛形。' },
+      { id: 'Eye 5', name: '插圖長篇＆回頭讀繪本', desc: '1,500–6,000 字，並回頭自讀 Ear 3 大繪本。' },
+      { id: 'Eye 6A', name: '純文字短章', desc: '5,000–15,000 字，撤除圖片支架。' },
+      { id: 'Eye 6B', name: '長篇與深度科普', desc: '20,000–80,000 字以上自由閱讀。' }
+    ];
+
+    const SITE_BASE = 'https://brainbitesbook.github.io/reading-guides/';
+
+    // Built-in curated catalog (always loaded fresh from HTML, never cached in localStorage so updates never affect user logs)
+    const CATALOG_BOOKS = [
+  {
+    "title": "Baby All 數科學系列（蓋世合包）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 1,
+    "id": "c1"
+  },
+  {
+    "title": "Babybug 低幼英文雜誌（2022-10）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 1,
+    "id": "c2"
+  },
+  {
+    "title": "Brown Bear, Brown Bear, What Do You See?",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "id": "c3"
+  },
+  {
+    "title": "Busy Busy Boxed 忙碌交通與場景",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 4,
+    "children": [
+      "Airport",
+      "Cars",
+      "Farm",
+      "Site"
+    ],
+    "id": "c4"
+  },
+  {
+    "title": "Campbell Books: Sing and Play 唱玩韻謠",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 4,
+    "children": [
+      "Action",
+      "Animal",
+      "Bedtime",
+      "Playtime Rhymes"
+    ],
+    "id": "c5"
+  },
+  {
+    "title": "Child's Play 經典童謠洞洞書系列",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 11,
+    "id": "c6"
+  },
+  {
+    "title": "Dinosaur Rap",
+    "ear": "Ear 1",
+    "sub": "3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c7"
+  },
+  {
+    "title": "DK 1000 Useful Words",
+    "ear": "Ear 1",
+    "sub": "3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c8"
+  },
+  {
+    "title": "Eric Carle 棕熊四冊盒裝",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 4,
+    "children": [
+      "Brown Bear, Brown Bear, What Do You See?",
+      "Polar Bear, Polar Bear, What Do You Hear?",
+      "Panda Bear, Panda Bear, What Do You See?",
+      "Baby Bear, Baby Bear, What Do You See?"
+    ],
+    "id": "c9"
+  },
+  {
+    "title": "Eric Carle 經典昆蟲與身體律動系列",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 8,
+    "children": [
+      "The Very Hungry Caterpillar",
+      "The Very Busy Spider",
+      "The Very Quiet Cricket",
+      "The Very Lonely Firefly",
+      "From Head to Toe"
+    ],
+    "id": "c10"
+  },
+  {
+    "title": "Eric Carle 經典點讀繪本",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 2,
+    "children": [
+      "Today Is Monday",
+      "Does a Kangaroo Have a Mother, Too?"
+    ],
+    "id": "c11"
+  },
+  {
+    "title": "Forward Phonics (30冊 + CVC Cards)",
+    "ear": "Ear 1",
+    "sub": "3+ / 6+",
+    "eye": [
+      "Eye 2"
+    ],
+    "id": "c12"
+  },
+  {
+    "title": "Jane Foster's 互動硬頁操作書 第二輯",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "id": "c13"
+  },
+  {
+    "title": "JY Books 經典唱謠繪本",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 3,
+    "children": [
+      "Cows in the Kitchen",
+      "Up, Up, Up",
+      "A Hole in the Bottom of the Sea"
+    ],
+    "id": "c14"
+  },
+  {
+    "title": "KidsRead 經典英文認知與韻文",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 4,
+    "children": [
+      "A Parade of Elephants",
+      "Color Zoo",
+      "Splish, Splash, Ducky!",
+      "10 Button Book"
+    ],
+    "id": "c15"
+  },
+  {
+    "title": "Linda Bleck 交通翻翻書",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "children": [
+      "What's in My Train",
+      "Truck"
+    ],
+    "id": "c16"
+  },
+  {
+    "title": "Listen, Read and Learn (Grade K)",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 17,
+    "id": "c17"
+  },
+  {
+    "title": "Little Tiger 擬聲詞低幼",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 4,
+    "children": [
+      "Cheep Cheep",
+      "Snip Snap",
+      "Splish Splash",
+      "Twit Twoo"
+    ],
+    "id": "c18"
+  },
+  {
+    "title": "Llama Llama 低幼生活厚紙板",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 4,
+    "children": [
+      "Nighty-Night",
+      "Wakey-Wake"
+    ],
+    "id": "c19"
+  },
+  {
+    "title": "Maisy's Christmas Tree",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c20"
+  },
+  {
+    "title": "Math Songs 數學兒歌繪本 2 冊",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "id": "c21"
+  },
+  {
+    "title": "My First Toolbox",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c22"
+  },
+  {
+    "title": "My First Word Book",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c23"
+  },
+  {
+    "title": "Peek-A-Boo 低幼詞彙與生活 2 冊",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "id": "c24"
+  },
+  {
+    "title": "Petr Horáček 低幼概念繪本",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 6,
+    "children": [
+      "Beep Beep",
+      "Choo Choo"
+    ],
+    "id": "c25"
+  },
+  {
+    "title": "Phonics (Reading Roots UK)",
+    "ear": "Ear 1",
+    "sub": "3+ / 6+",
+    "eye": [
+      "Eye 2"
+    ],
+    "id": "c26"
+  },
+  {
+    "title": "Q-Play Songs & Keyboard Book（主題兒歌／琴鍵書）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "Q-Play 兒歌書",
+    "id": "c27"
+  },
+  {
+    "title": "Richard Scarry's Best Counting Book Ever",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c28"
+  },
+  {
+    "title": "Sing With Me 01",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 1,
+    "id": "c29"
+  },
+  {
+    "title": "Sing With Me 02",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 1,
+    "id": "c30"
+  },
+  {
+    "title": "Songbirds Phonics（Stage 1–2）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 2"
+    ],
+    "setCount": 12,
+    "children": [
+      "Bob Bug",
+      "Dig, Dig, Dig!",
+      "Doctor Duck",
+      "Fish and Chips",
+      "Miss! Miss!",
+      "Mum Bug's Bag",
+      "Sam's Pot",
+      "Singing Dad",
+      "The Odd Pet",
+      "This and That",
+      "Top Cat",
+      "Zak and the Vet"
+    ],
+    "id": "c31"
+  },
+  {
+    "title": "Talking Alphabet Blocks",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 2"
+    ],
+    "id": "c32"
+  },
+  {
+    "title": "The Gruffalo Song and Other Songs",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 18,
+    "id": "c33"
+  },
+  {
+    "title": "The Kiboomers 英文童謠唱學專輯",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 6,
+    "id": "c34"
+  },
+  {
+    "title": "The Lion King",
+    "ear": "Ear 1",
+    "sub": "3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c35"
+  },
+  {
+    "title": "The Napping House",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "id": "c36"
+  },
+  {
+    "title": "The Very Busy Spider",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "id": "c37"
+  },
+  {
+    "title": "The Very Hungry Caterpillar",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "id": "c38"
+  },
+  {
+    "title": "Waterford Early Reading Program",
+    "ear": "Ear 1",
+    "sub": "3+",
+    "eye": [
+      "Eye 2"
+    ],
+    "setCount": 2,
+    "id": "c39"
+  },
+  {
+    "title": "WWTL 低幼互動認知",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 3,
+    "children": [
+      "Peekaboo",
+      "What Do You Wear",
+      "Wiggle"
+    ],
+    "id": "c40"
+  },
+  {
+    "title": "Yoga Adventure",
+    "ear": "Ear 1",
+    "sub": "3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c41"
+  },
+  {
+    "title": "中英雙語 A-Z 字母單字饒舌兒歌（全輯＋26 字母單軌）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 27,
+    "id": "c42"
+  },
+  {
+    "title": "單曲精選 (點讀小卡)",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "children": [
+      "One More Time",
+      "Out for a Walk"
+    ],
+    "id": "c43"
+  },
+  {
+    "title": "彩虹兔 Sing Along 歡唱童謠第一輯",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 12,
+    "id": "c44"
+  },
+  {
+    "title": "彩虹兔 Sing Along 歡唱童謠第二輯（含琴鍵卡／貼紙／異形書）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 18,
+    "id": "c45"
+  },
+  {
+    "title": "毛毛蟲點讀互動教具（餐墊／熱狗攤／動物拼圖／童謠卡）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 4,
+    "children": [
+      "餐墊",
+      "熱狗攤",
+      "動物拼圖",
+      "童謠卡"
+    ],
+    "id": "c46"
+  },
+  {
+    "title": "經典低幼互動翻翻與韻文繪本",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 4,
+    "children": [
+      "Dear Zoo",
+      "Spot",
+      "Red Light, Green Light",
+      "Ten in the Bed"
+    ],
+    "id": "c47"
+  },
+  {
+    "title": "英文兒歌單曲 2 首（Happy Birthday / Sleeping Bunnies）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "children": [
+      "Happy Birthday",
+      "Sleeping Bunnies"
+    ],
+    "id": "c48"
+  },
+  {
+    "title": "蓋世小怪獸內建英文互動兒歌（3 首）",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 3,
+    "id": "c49"
+  },
+  {
+    "title": "All Aboard Reading 分級讀本",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 2",
+      "Eye 3"
+    ],
+    "setCount": 12,
+    "children": [
+      "Benny's Big Bubble",
+      "Otto the Cat"
+    ],
+    "id": "c50"
+  },
+  {
+    "title": "Baby All 物理與藝術系列（蓋世合包）",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 1,
+    "id": "c51"
+  },
+  {
+    "title": "Baby University: Newtonian Physics",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c52"
+  },
+  {
+    "title": "Baby University: Quantum Physics",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c53"
+  },
+  {
+    "title": "Betty Goes Bananas",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c54"
+  },
+  {
+    "title": "Diggersaurs 恐龍工程車系列 3 冊",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 3,
+    "id": "c55"
+  },
+  {
+    "title": "Don't Do That!",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c56"
+  },
+  {
+    "title": "Dusty the Digger",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c57"
+  },
+  {
+    "title": "Giggle",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c58"
+  },
+  {
+    "title": "Go Fish",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c59"
+  },
+  {
+    "title": "Highlights Hidden Pictures Playscenes 2",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 3,
+    "id": "c60"
+  },
+  {
+    "title": "Little Tiger 情緒安撫",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 4,
+    "children": [
+      "Angry Bear",
+      "Calmer Llama",
+      "Happy Bunny",
+      "Scaredy Pup"
+    ],
+    "id": "c61"
+  },
+  {
+    "title": "Maisy 小鼠波波奇妙旅行家 黃盒",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 6,
+    "children": [
+      "Maisy Likes Driving（黃盒第6冊待核對）",
+      "Maisy's Boat",
+      "Maisy's Bus",
+      "Maisy's Plane",
+      "Maisy's Racing Car",
+      "Maisy's Train"
+    ],
+    "zh": "波波愛開車 波波的船 波波的公車 波波的飛機 波波的賽車 波波的火車",
+    "id": "c62"
+  },
+  {
+    "title": "Maisy 小鼠波波趣味交通工具 綠盒",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 6,
+    "children": [
+      "Maisy's Ambulance",
+      "Maisy's Digger",
+      "Maisy's Fire Engine",
+      "Maisy's Recycling Truck",
+      "Maisy's Rocket",
+      "Maisy's Tractor"
+    ],
+    "zh": "波波的救護車 波波的挖土機 波波的消防車 波波的資源回收車 波波的火箭 波波的拖拉機",
+    "id": "c63"
+  },
+  {
+    "title": "Monsters Come Out Tonight!: A Halloween Lift-the-Flap Book",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c64"
+  },
+  {
+    "title": "My Grandma is Wonderful",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "zh": "我的奶奶真棒",
+    "id": "c65"
+  },
+  {
+    "title": "National Geographic Kids 硬頁科普 第二輯",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 5,
+    "children": [
+      "5冊：Animals On the Go",
+      "Insects",
+      "Dinosaurs"
+    ],
+    "id": "c66"
+  },
+  {
+    "title": "Nee Naw and Friends 消防車唱遊系列",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 3,
+    "children": [
+      "The Little Fire Engine",
+      "Granny's Cow Ploppy",
+      "School Picnic"
+    ],
+    "id": "c67"
+  },
+  {
+    "title": "Old Hat",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c68"
+  },
+  {
+    "title": "Search and Find: Christmas",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c69"
+  },
+  {
+    "title": "Songbirds Phonics（Stage 3–4）",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 2"
+    ],
+    "setCount": 12,
+    "children": [
+      "Gran is Cross",
+      "Moan, Moan, Moan!",
+      "Queen Anneena's Feast",
+      "Spike Says",
+      "Splash and Squelch",
+      "Tadpoles",
+      "The Big Match",
+      "The Scrap Rocket",
+      "The Shopping List",
+      "The Snake and the Drake",
+      "The Trunk and the Skunk",
+      "The Wrong Kind of Knight"
+    ],
+    "id": "c70"
+  },
+  {
+    "title": "Ten Things I Can Do to Help My World",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "zh": "10件我能為世界做的事情",
+    "id": "c71"
+  },
+  {
+    "title": "The Cat and the Rat and the Hat",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 2"
+    ],
+    "guideSlug": "the-cat-and-the-rat-and-the-hat.html",
+    "id": "c72"
+  },
+  {
+    "title": "The Duck Never Blinks",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c73"
+  },
+  {
+    "title": "They All Saw a Cat",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+ / 6+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c74"
+  },
+  {
+    "title": "What's in the Witch's Kitchen?",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c75"
+  },
+  {
+    "title": "彩虹兔 Q-Play 奇問妙想國",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 11,
+    "children": [
+      "Are we there yet?",
+      "Can I have it?",
+      "Can I take my ball?",
+      "Did you wash your hands?",
+      "Is it yummy?",
+      "Q-Play Question Book（問答互動書）",
+      "What did you build?",
+      "What's in your bag?",
+      "What's that sound?",
+      "Whose turn is it?",
+      "Why is her name Monster?"
+    ],
+    "zh": "我們到了嗎？ 我可以要這個嗎？ 我可以帶我的球嗎？ 你洗手了嗎？ 這個好吃嗎？ Q-Play 問答書 你搭了什麼？ 你的包包裡有什麼？ 那是什麼聲音？ 輪到誰了？ 為什麼她的名字叫小怪物？",
+    "id": "c76"
+  },
+  {
+    "title": "彩虹兔・W-Play 詞彙妙趣國",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 29,
+    "id": "c77"
+  },
+  {
+    "title": "彩虹兔・古力小超人",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 11,
+    "id": "c78"
+  },
+  {
+    "title": "心智麥田",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+ / 3+",
+    "eye": [
+      "Eye 1",
+      "Eye 3"
+    ],
+    "setCount": 18,
+    "children": [
+      "A Smell",
+      "A Touch",
+      "Albie on His Way",
+      "All Bodies Are Good Bodies",
+      "Baby's Journey",
+      "Boys & Girls（2 冊合檔）",
+      "Dim Sum for Everyone!",
+      "GALA Vehicles & Pets（交通與寵物 6 冊）",
+      "I Pick",
+      "It's Time for Bed",
+      "One More Little Toy",
+      "See Hear",
+      "Siblings",
+      "Tuntun",
+      "We're Complete Together",
+      "Which Bum's Mum's?",
+      "Which Is the Right Ball?",
+      "You Are Too Much"
+    ],
+    "zh": "一種氣味 一種觸覺 每個人都很棒 寶寶的旅行 我要選 再要一個新玩具 大象屯屯 我們在一起才完整 哪個球更好? 大象，你太大了",
+    "id": "c79"
+  },
+  {
+    "title": "我的小馬桶_男生",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c80"
+  },
+  {
+    "title": "A Color of His Own",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c81"
+  },
+  {
+    "title": "Bored Bill",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c82"
+  },
+  {
+    "title": "Campbell Books: First Stories 推拉硬頁童話",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 5,
+    "children": [
+      "Hansel & Gretel",
+      "Peter Pan",
+      "Pinocchio",
+      "Puss in Boots",
+      "Ugly Duckling"
+    ],
+    "id": "c83"
+  },
+  {
+    "title": "Goodnight Already!",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c84"
+  },
+  {
+    "title": "Guess How Much I Love You",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c85"
+  },
+  {
+    "title": "Hey You! & Colin the Chameleon",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 2,
+    "children": [
+      "Hey You!",
+      "Colin the Chameleon"
+    ],
+    "id": "c86"
+  },
+  {
+    "title": "I Really Want to Shout",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c87"
+  },
+  {
+    "title": "I Want My Hat Back",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+ / 6+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c88"
+  },
+  {
+    "title": "Little Tiger 英國小老虎系列",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 9,
+    "children": [
+      "Set1",
+      "12",
+      "17",
+      "39",
+      "59 共 9 冊"
+    ],
+    "id": "c89"
+  },
+  {
+    "title": "MINI POPS 立體童話劇場",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 8,
+    "id": "c90"
+  },
+  {
+    "title": "Owl Babies",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c91"
+  },
+  {
+    "title": "Peppa Pig: Birthday Book",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 2,
+    "children": [
+      "Birthday Book",
+      "Peppa Goes to Hospital"
+    ],
+    "id": "c92"
+  },
+  {
+    "title": "Peppa Pig: Peppa Goes to Hospital",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 2,
+    "children": [
+      "Birthday Book",
+      "Peppa Goes to Hospital"
+    ],
+    "id": "c93"
+  },
+  {
+    "title": "Pigeon 鴿子系列",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+ / 6+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 7,
+    "children": [
+      "Don't Let the Pigeon Drive the Bus",
+      "The Pigeon Finds a Hot Dog",
+      "Don't Let the Pigeon Stay Up Late",
+      "The Pigeon Wants a Puppy",
+      "The Duckling Gets a Cookie",
+      "The Pigeon Needs a Bath",
+      "The Pigeon Has to Go to School"
+    ],
+    "id": "c94"
+  },
+  {
+    "title": "Piss Piss Poop Poop",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 40,
+    "children": [
+      "Ouch My Tummy",
+      "Where Can the King Pee",
+      "The Fart Contest",
+      "Beware of the Finger Monster",
+      "Keep Away Tooth Decay",
+      "Who Spit on Me",
+      "Scab King to the Rescue",
+      "Hi and Bye Skin Cells",
+      "Let's Swap Butts",
+      "Welcome to the Mouse Hair Salon",
+      "What's in My Eyes",
+      "Please Help Me",
+      "T-Rex's Running Nose",
+      "Hi Ho It's Off to Sweat We Go",
+      "Little Bear Gets the Hiccups",
+      "The Best Dumpling Chef",
+      "A Button in My Belly",
+      "Little Fox Gets a Big Surprise",
+      "The Hide and Seek Queen",
+      "The Germ Family Finds a New Home"
+    ],
+    "id": "c95"
+  },
+  {
+    "title": "Ross Burach 幽默繪本",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 3,
+    "children": [
+      "The Little Butterfly That Could",
+      "The Very Impatient Caterpillar",
+      "Truck Full of Ducks"
+    ],
+    "zh": "永不放棄的小蝴蝶 沒耐心的毛毛蟲 滿載鴨子的卡車",
+    "id": "c96"
+  },
+  {
+    "title": "Songbirds Phonics（Stage 5）",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 2",
+      "Eye 3"
+    ],
+    "setCount": 6,
+    "children": [
+      "Leroy",
+      "No Milk Today",
+      "Sue Kangaroo",
+      "The Cinderella Play",
+      "The Upside-down Browns",
+      "Usman's Books"
+    ],
+    "id": "c97"
+  },
+  {
+    "title": "Songbirds Phonics（Stage 6）",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 6,
+    "children": [
+      "Clare and the Fair",
+      "Jack and the Giants",
+      "Paula the Vet",
+      "Tara's Party",
+      "The Deer and the Earwig",
+      "Where Were You, Bert?"
+    ],
+    "id": "c98"
+  },
+  {
+    "title": "The Wall in the Middle of the Book",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+ / 6+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c99"
+  },
+  {
+    "title": "This Is Not My Hat",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+ / 6+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c100"
+  },
+  {
+    "title": "Tuck Me In!",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c101"
+  },
+  {
+    "title": "Where Are You, Eddie?",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c102"
+  },
+  {
+    "title": "地球寶寶晚安",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c103"
+  },
+  {
+    "title": "心智麥田",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "setCount": 27,
+    "children": [
+      "A Big Tasty Earthworm",
+      "A House Full of Friends",
+      "A Warm Snowy Hug",
+      "AdoraBULL",
+      "Calm Down, Cooper!",
+      "Diego's House",
+      "Does a Bear Poo in the Woods?",
+      "Fair Shares",
+      "Got to Dance!",
+      "Herman Crab",
+      "Inkredible Little Octopus",
+      "It's a Jungle Out There!",
+      "It's My Sausage",
+      "Just Being Ted",
+      "Know It Owl",
+      "Little Pea",
+      "Little Pea's Drawing School",
+      "Little Pea's Grand Journey",
+      "Pip Finds a Home",
+      "Road Trip",
+      "Sitting Down to Eat",
+      "Slow Down, Monkey!",
+      "Teaching Eddie to Fly",
+      "Teddy and the Great Flood",
+      "The House of 12 Bunnies",
+      "Which Nose for Witch?",
+      "Yippeezoo"
+    ],
+    "zh": "美味蟲蟲 雪人的溫暖擁抱 放輕鬆，庫珀 熊會在樹林裡大便嗎? 這樣公平嗎 跳舞吧！ 被打擾的寄居蟹 叢林魔髮師 別動我的香腸 我就是我 無所不知的貓頭鷹 小豌豆 小豌豆畫畫學校 小豌豆大冒險 一小時有多長？ 擠不下啦 慢慢來，小猴子 鴕鳥艾迪的飛行課 泰迪的新花園 小兔之家 女巫格麗滋的鼻子 開心動物園",
+    "id": "c104"
+  },
+  {
+    "title": "晚安故事盒（澳洲三本）",
+    "ear": "Ear 2",
+    "sub": "Ear 2-中｜0+ / 3+",
+    "eye": [
+      "Eye 3"
+    ],
+    "id": "c105"
+  },
+  {
+    "title": "All About Diversity",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c106"
+  },
+  {
+    "title": "All About Feelings",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c107"
+  },
+  {
+    "title": "Amazing Machines",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 10,
+    "children": [
+      "Amazing Aeroplanes",
+      "Brilliant Boats",
+      "Cool Cars",
+      "Dazzling Diggers",
+      "Flashing Fire Engines",
+      "Roaring Rockets",
+      "Super Submarines",
+      "Terrific Trains",
+      "Tough Trucks",
+      "Tremendous Tractors"
+    ],
+    "id": "c108"
+  },
+  {
+    "title": "Craig Smith 搞笑押韻系列",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 7,
+    "children": [
+      "The Wonky Donkey",
+      "Dinky Donkey"
+    ],
+    "id": "c109"
+  },
+  {
+    "title": "Cranky Bear and Friends 系列",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 3",
+      "Eye 4"
+    ],
+    "setCount": 4,
+    "children": [
+      "4冊：Brave",
+      "Cranky",
+      "Hungry",
+      "Noisy Bear"
+    ],
+    "id": "c110"
+  },
+  {
+    "title": "DK 1000 Words: Nature",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c111"
+  },
+  {
+    "title": "DK 1000 Words: Science",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c112"
+  },
+  {
+    "title": "Do Not Open This Book Series",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 3",
+      "Eye 4"
+    ],
+    "setCount": 8,
+    "id": "c113"
+  },
+  {
+    "title": "Experiences Matter",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 12,
+    "children": [
+      "Cheetah Gets Lost",
+      "Croc Goes to the Dentist",
+      "Elephant Has a Brother",
+      "Giraffe Goes to the Doctor",
+      "Hippo Rides a Bike",
+      "Koala Goes on Holiday",
+      "Little Leopard Learns to Swim",
+      "Little Lion Goes to a Party",
+      "Little Tiger Starts School",
+      "Monkey Goes to Hospital",
+      "Rhino Makes a Friend",
+      "Turtle Moves House"
+    ],
+    "id": "c114"
+  },
+  {
+    "title": "Explore My World 國家地理兒童科普 第一輯",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 6,
+    "id": "c115"
+  },
+  {
+    "title": "Flip-Up Fairy Tales 經典翻翻童話",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 8,
+    "children": [
+      "國王的新衣",
+      "鞋匠與精靈",
+      "穿靴子的貓"
+    ],
+    "id": "c116"
+  },
+  {
+    "title": "Highlights High Five 英文雜誌（18 期合輯）",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 3",
+      "Eye 4"
+    ],
+    "setCount": 18,
+    "id": "c117"
+  },
+  {
+    "title": "Joseph Had a Little Overcoat",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 3",
+      "Eye 4"
+    ],
+    "id": "c118"
+  },
+  {
+    "title": "Listen, Read and Learn (Grade K)",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 5,
+    "id": "c119"
+  },
+  {
+    "title": "Llama Llama 羊駝拉瑪情商故事繪本",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 3",
+      "Eye 4"
+    ],
+    "setCount": 8,
+    "children": [
+      "Red Pajama",
+      "Time to Share"
+    ],
+    "id": "c120"
+  },
+  {
+    "title": "My First Atlas of the World",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c121"
+  },
+  {
+    "title": "My First Discoveries 雙語科普繪本 第一輯",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 6,
+    "id": "c122"
+  },
+  {
+    "title": "My Picture Atlas",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c123"
+  },
+  {
+    "title": "Parachute",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "zh": "降落傘",
+    "id": "c124"
+  },
+  {
+    "title": "Space (Spotlight Discovery Cardboard Torch)",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c125"
+  },
+  {
+    "title": "Special Vehicles",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c126"
+  },
+  {
+    "title": "Telling Stories Wrong",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c127"
+  },
+  {
+    "title": "The Color Monster Goes to School",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 3",
+      "Eye 4"
+    ],
+    "id": "c128"
+  },
+  {
+    "title": "Water",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c129"
+  },
+  {
+    "title": "Wilfred & Olbert",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 2,
+    "children": [
+      "Wilfred & Olbert's Epic Prehistoric Adventure",
+      "Wilfred and Olbert's Totally Wild Chase"
+    ],
+    "id": "c130"
+  },
+  {
+    "title": "外星人看地球科普分級",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 2,
+    "children": [
+      "An Alien's Guide: Minibeasts",
+      "An Alien's Guide: Wings and Wheels"
+    ],
+    "zh": "昆蟲與小生物 交通工具",
+    "id": "c131"
+  },
+  {
+    "title": "小小書蟲俱樂部 雙語繪本 第二輯",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 3,
+    "children": [
+      "恐龍",
+      "石頭＋點讀小卡"
+    ],
+    "id": "c132"
+  },
+  {
+    "title": "心智麥田",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 38,
+    "children": [
+      "A Is for Another Rabbit",
+      "Anchored",
+      "Arthur and the What-Ifs",
+      "Be Thankful for Trees",
+      "Bird on a Wire",
+      "Edmund the Elephant Who Forgot",
+      "Flocked",
+      "Froggy Day",
+      "Giant George",
+      "Have You Heard?",
+      "In the Dead of the Night",
+      "Invention Day",
+      "Jaja in the Night",
+      "Leotolda",
+      "Market Day",
+      "Marta the Tortoise",
+      "Mimose and Sam",
+      "Oh, Sir Bragalot!",
+      "Put Yourself in My Shoes",
+      "Reggie Round and the Aga Panther",
+      "Stop Hiding, Mountains!",
+      "Stop Mowin' Owen!",
+      "Thank You: The Story of a Neighborhood",
+      "The Elephant's Music",
+      "The Hidden Talent of Phoenix Fox",
+      "The Last Seaweed Pie",
+      "The Moon Seed",
+      "The Watchdog",
+      "There's No Such Book",
+      "Upside Down Sid",
+      "Upside Down Sid Goes to Work",
+      "Walk of the Whales",
+      "We Have a Problem with Ottie the Otter",
+      "We're Off to the Forest",
+      "Wesley and Me",
+      "What a Stink!",
+      "Why Won't You Flower?",
+      "Yesterday, When I Was a Baby"
+    ],
+    "zh": "是誰捅了兔子窩 錨定之心 亞瑟的猜想 電線上的鳥 逃離羊群的羊 青蛙日 巨人喬治 你聽說了嗎？ 夜深人靜時 創造之日 莎莎的夜晚大冒險 尋找利奧 集市的一天 龜瑪塔 小蟲蟲大哲學 神秘的鄰居 捉迷藏的高山 別割草啦，歐文！ 謝謝你，鄰居 大象的演奏夢 最後一塊海藻派 月亮種子 狗狗保鑣 哪有這樣一本書 上下顛倒的希德 希德找工作 行走的鯨魚 我們要和水獺談談 我們要去森林了 威斯利與我 這是什麼臭味 不開花的花 不久前，當我還是個寶寶",
+    "id": "c133"
+  },
+  {
+    "title": "我的環球之旅 (桌遊)",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+ / 6+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c134"
+  },
+  {
+    "title": "韻文大師 Audrey Wood 等經典押韻系列（9 冊＋音頻卡）",
+    "ear": "Ear 2",
+    "sub": "Ear 2-後｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 9,
+    "id": "c135"
+  },
+  {
+    "title": "A Moneybunny Book",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 4,
+    "children": [
+      "Earn It",
+      "Spend It",
+      "Save It",
+      "Give It"
+    ],
+    "assist": "含中文輔助",
+    "id": "c136"
+  },
+  {
+    "title": "Classic Tales: Androcles and the Lion",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c137"
+  },
+  {
+    "title": "Elmer",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c138"
+  },
+  {
+    "title": "Field Trip to the Moon",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4",
+      "Eye 5"
+    ],
+    "id": "c139"
+  },
+  {
+    "title": "Fly Guy 蒼蠅小子系列",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 20,
+    "id": "c140"
+  },
+  {
+    "title": "Here We Are: Notes for Living on Planet Earth",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c141"
+  },
+  {
+    "title": "How Does Santa Go Down the Chimney?",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4",
+      "Eye 5"
+    ],
+    "zh": "聖誕老公公是怎麼鑽進煙囪的？",
+    "guideSlug": "how-does-santa-go-down-the-chimney.html",
+    "id": "c142"
+  },
+  {
+    "title": "Liarbird",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c143"
+  },
+  {
+    "title": "Mummy",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4",
+      "Eye 5"
+    ],
+    "id": "c144"
+  },
+  {
+    "title": "Olympig!",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c145"
+  },
+  {
+    "title": "ORT L6: Two Left Feet",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c146"
+  },
+  {
+    "title": "School's First Day of School",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c147"
+  },
+  {
+    "title": "The Food Group 食物天團",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 8,
+    "children": [
+      "The Bad Seed",
+      "The Big Cheese",
+      "The Cool Bean",
+      "The Couch Potato",
+      "The Good Egg",
+      "The Humble Pie",
+      "The Smart Cookie",
+      "The Sour Grape"
+    ],
+    "zh": "壞種子 大起司 酷豆 沙發馬鈴薯 好蛋 謙虛派 聰明餅乾 酸葡萄",
+    "id": "c148"
+  },
+  {
+    "title": "The Kissing Hand",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c149"
+  },
+  {
+    "title": "外星人看地球科普分級（Eye 4）",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 3,
+    "children": [
+      "An Alien's Guide: City Animals",
+      "An Alien's Guide: Is It Rubbish?",
+      "An Alien's Guide: Woah! What's the Weather?"
+    ],
+    "zh": "城市動物 垃圾與回收 地球天氣",
+    "id": "c150"
+  },
+  {
+    "title": "外星人看地球科普分級（Eye 5）",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "setCount": 3,
+    "children": [
+      "An Alien's Guide: Food for Thought",
+      "An Alien's Guide: Fossils Rock!",
+      "An Alien's Guide: Wild and Wacky Animals"
+    ],
+    "zh": "食物與營養 化石探秘 奇特野生動物",
+    "id": "c151"
+  },
+  {
+    "title": "心智麥田",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4",
+      "Eye 5"
+    ],
+    "setCount": 11,
+    "children": [
+      "A Day at the Gallery",
+      "Monet's Cat",
+      "Plume: Festival Seeker",
+      "Plume: Global Nibbler",
+      "Plume: World Explorer",
+      "The Heart of Winter",
+      "Truly Odd Job",
+      "Van Gogh's Dog",
+      "What's Your Craft?",
+      "What's Your Job?",
+      "心智麥田美育三本（3 冊合檔）"
+    ],
+    "zh": "美術館的一天 莫奈的貓 蓋世企鵝環遊世界：節慶探索者 蓋世企鵝環遊世界：全球美食家 蓋世企鵝環遊世界：世界探險家 冬日之心 無奇不有的工作 梵高的狗 能工巧匠 職業大書",
+    "id": "c152"
+  },
+  {
+    "title": "慌張先生",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "id": "c153"
+  },
+  {
+    "title": "蓋世自然與恐龍科普繪本",
+    "ear": "Ear 3",
+    "sub": "Ear 3-前｜3+ / 6+",
+    "eye": [
+      "Eye 4"
+    ],
+    "setCount": 3,
+    "children": [
+      "Water",
+      "Flamingo",
+      "Dinodyssey"
+    ],
+    "id": "c154"
+  },
+  {
+    "title": "A Squash and a Squeeze",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c155"
+  },
+  {
+    "title": "Charlie Cook's Favourite Book",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c156"
+  },
+  {
+    "title": "Don't Go to Sleep",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c157"
+  },
+  {
+    "title": "Highlights 兒童英文雜誌（2018-06）",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜6+",
+    "eye": [
+      "Eye 4",
+      "Eye 5"
+    ],
+    "setCount": 1,
+    "id": "c158"
+  },
+  {
+    "title": "Little Mouse's Big Book of Fears",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c159"
+  },
+  {
+    "title": "Monkey Puzzle",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c160"
+  },
+  {
+    "title": "Peter Claus and the Naughty List",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "zh": "聖誕小子",
+    "id": "c161"
+  },
+  {
+    "title": "Room on the Broom",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c162"
+  },
+  {
+    "title": "Stick Man",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "guideSlug": "jd-stick-man.html",
+    "id": "c163"
+  },
+  {
+    "title": "Superworm",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c164"
+  },
+  {
+    "title": "Tabby McTat",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c165"
+  },
+  {
+    "title": "The Girl Who Thought in Pictures",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c166"
+  },
+  {
+    "title": "The Gruffalo",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c167"
+  },
+  {
+    "title": "The Gruffalo's Child",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c168"
+  },
+  {
+    "title": "The Highway Rat",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c169"
+  },
+  {
+    "title": "The Liszts",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c170"
+  },
+  {
+    "title": "The Scarecrow's Wedding",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c171"
+  },
+  {
+    "title": "The Smartest Giant in Town",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c172"
+  },
+  {
+    "title": "The Snail and the Whale",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c173"
+  },
+  {
+    "title": "The Troll",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c174"
+  },
+  {
+    "title": "The Ugly Five",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "guideSlug": "jd-the-ugly-five.html",
+    "assist": "含雙語輔助",
+    "id": "c175"
+  },
+  {
+    "title": "Thunder Cake",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c176"
+  },
+  {
+    "title": "Tiddler",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c177"
+  },
+  {
+    "title": "What the Ladybird Heard",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c178"
+  },
+  {
+    "title": "Zog",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "zh": "龍阿蠻",
+    "assist": "含中文輔助",
+    "id": "c179"
+  },
+  {
+    "title": "外星人看地球科普分級",
+    "ear": "Ear 3",
+    "sub": "Ear 3-中｜6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "setCount": 2,
+    "children": [
+      "An Alien's Guide: Dress to Impress",
+      "An Alien's Guide: World Wonders"
+    ],
+    "zh": "人類服飾文化 世界奇觀",
+    "id": "c180"
+  },
+  {
+    "title": "Building Blocks of Mathematics",
+    "ear": "Ear 3",
+    "sub": "Ear 3-後｜6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "setCount": 6,
+    "children": [
+      "Building Blocks of Mathematics: Addition",
+      "Building Blocks of Mathematics: Division",
+      "Building Blocks of Mathematics: Fractions",
+      "Building Blocks of Mathematics: Multiplication",
+      "Building Blocks of Mathematics: Numbers",
+      "Building Blocks of Mathematics: Subtraction"
+    ],
+    "zh": "數學積木科普：加法 數學積木科普：除法 數學積木科普：分數 數學積木科普：乘法 數學積木科普：數字 數學積木科普：減法",
+    "id": "c181"
+  },
+  {
+    "title": "Children Just Like Me (DK)",
+    "ear": "Ear 3",
+    "sub": "Ear 3-後｜6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c182"
+  },
+  {
+    "title": "Sportopedia",
+    "ear": "Ear 3",
+    "sub": "Ear 3-後｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "guideSlug": "sportopedia-football.html",
+    "id": "c183"
+  },
+  {
+    "title": "This Is How We Do It",
+    "ear": "Ear 3",
+    "sub": "Ear 3-後｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c184"
+  },
+  {
+    "title": "What Do People Do All Day?",
+    "ear": "Ear 3",
+    "sub": "Ear 3-後｜3+ / 6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "id": "c185"
+  },
+  {
+    "title": "外星人看地球科普分級",
+    "ear": "Ear 3",
+    "sub": "Ear 3-後｜6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "setCount": 4,
+    "children": [
+      "An Alien's Guide: Going Green",
+      "An Alien's Guide: Our Place in Space",
+      "An Alien's Guide: The Amazing Life of Plants",
+      "外星人看地球 第14冊（待核對盒背書名）"
+    ],
+    "zh": "綠色能源與環保 太空與太陽系 奇妙植物生命週期",
+    "id": "c186"
+  },
+  {
+    "title": "Press Start!",
+    "ear": "Ear 4",
+    "sub": "6+",
+    "eye": [
+      "Eye 5"
+    ],
+    "setCount": 18,
+    "children": [
+      "Press Start! #01: Game Over, Super Rabbit Boy!",
+      "Press Start! #02: Super Rabbit Boy Powers Up!",
+      "Press Start! #03: Super Rabbit Racers!",
+      "Press Start! #04: Super Rabbit Boy vs. Super Rabbit Boss!",
+      "Press Start! #05: Super Rabbit Boy Blasts Off!",
+      "Press Start! #06: The Super Side-Quest Test!",
+      "Press Start! #07: Robo-Rabbit Boy, Go!",
+      "Press Start! #08: Super Rabbit All-Stars!",
+      "Press Start! #09: Super Rabbit Boy's Time Jump!",
+      "Press Start! #10: Super Rabbit Boy's Team-Up Trouble!",
+      "Press Start! #11: Super Cheat Codes and Secret Modes!",
+      "Press Start! #12: Super Rabbit Boy World!",
+      "Press Start! #13: Super King Viking Land!",
+      "Press Start! #14: Super Game Book!",
+      "Press Start! #15: Mega Mole Girl Digs Deep!",
+      "Press Start! #16: Super Rabbit Boy vs. the Gigabot!",
+      "Press Start! #17: The Super Jump Between Worlds!",
+      "Press Start! #18: Battle of the Super Rabbit Boys!"
+    ],
+    "zh": "超級方塊兔 第1冊 超級方塊兔 第2冊 超級方塊兔 第3冊 超級方塊兔 第4冊 超級方塊兔 第5冊 超級方塊兔 第6冊 超級方塊兔 第7冊 超級方塊兔 第8冊 超級方塊兔 第9冊 超級方塊兔 第10冊 超級方塊兔 第11冊 超級方塊兔 第12冊 超級方塊兔 第13冊 超級方塊兔 第14冊 超級方塊兔 第15冊 超級方塊兔 第16冊 超級方塊兔 第17冊 超級方塊兔 第18冊",
+    "id": "c187"
+  }
+];
+
+    // Multi-year sample logs including a life/skip note example
+    const INIT_LOGS = [
+      {
+            "id": 201,
+            "date": "2026-12-06",
+            "book": "W-Play 詞彙妙趣國",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "消防主題警笛超有反應，自己重複點了三次。"
+      },
+      {
+            "id": 202,
+            "date": "2026-12-06",
+            "book": "The Cat and the Rat and the Hat",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "玩帽子抽字首，抽到 sat 直接一屁股坐到地墊上大笑。"
+      },
+      {
+            "id": 203,
+            "date": "2026-12-05",
+            "book": "古力小超人 Super Hero",
+            "modes": [
+                  "薰聽"
+            ],
+            "note": "早餐時段放音檔裸聽，會跟著配音。"
+      },
+      {
+            "id": 204,
+            "date": "2026-12-04",
+            "book": "Pigeon 鴿子系列",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "睡前翻 Don't Let the Pigeon Drive the Bus，搶著喊 NO!"
+      },
+      {
+            "id": 205,
+            "date": "2026-12-03",
+            "book": "How Does Santa Go Down the Chimney?",
+            "modes": [
+                  "親子共讀",
+                  "薰聽"
+            ],
+            "note": "中文講過後再聽英文，直接對上拉長像太妃糖的笑點。"
+      },
+      {
+            "id": 206,
+            "date": "2026-12-02",
+            "book": "Old Hat",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "喜歡帽子越疊越高的誇張畫面。"
+      },
+      {
+            "id": 207,
+            "date": "2026-12-01",
+            "book": "Stick Man",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "玩了磁鐵家族樹，發現原來媽媽以前也是外婆的小女孩。"
+      },
+      {
+            "id": 2075,
+            "date": "2026-11-30",
+            "book": "",
+            "modes": [],
+            "note": "有點流鼻水想早點睡，今天休息跳過。"
+      },
+      {
+            "id": 208,
+            "date": "2026-11-28",
+            "book": "Sportopedia: Football",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "先用中文聊規則，搭配桌上足球教具玩了半小時。"
+      },
+      {
+            "id": 209,
+            "date": "2026-11-22",
+            "book": "Yoga Adventure!",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "跟著書裡動作一起伸展。"
+      },
+      {
+            "id": 210,
+            "date": "2026-11-16",
+            "book": "古力小超人 Super Hero",
+            "modes": [
+                  "薰聽"
+            ],
+            "note": ""
+      },
+      {
+            "id": 211,
+            "date": "2026-10-20",
+            "book": "W-Play 詞彙妙趣國",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": ""
+      },
+      {
+            "id": 212,
+            "date": "2026-09-14",
+            "book": "The Napping House",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": ""
+      },
+      {
+            "id": 213,
+            "date": "2026-08-05",
+            "book": "古力小超人 Super Hero",
+            "modes": [
+                  "薰聽"
+            ],
+            "note": ""
+      },
+      {
+            "id": 214,
+            "date": "2026-06-18",
+            "book": "Eric Carle 棕熊四冊盒裝",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": ""
+      },
+      {
+            "id": 215,
+            "date": "2026-04-11",
+            "book": "Dear Zoo",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": ""
+      },
+      {
+            "id": 151,
+            "date": "2025-11-19",
+            "book": "W-Play 詞彙妙趣國",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "第一次接觸 W-Play 消防主題。"
+      },
+      {
+            "id": 152,
+            "date": "2025-10-08",
+            "book": "Dear Zoo",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": "非常喜歡掀開翻頁猜動物。"
+      },
+      {
+            "id": 153,
+            "date": "2025-09-12",
+            "book": "彩虹兔 Sing Along 歡唱童謠第一輯",
+            "modes": [
+                  "薰聽"
+            ],
+            "note": ""
+      },
+      {
+            "id": 154,
+            "date": "2025-07-24",
+            "book": "彩虹兔 Sing Along 歡唱童謠第一輯",
+            "modes": [
+                  "薰聽",
+                  "親子共讀"
+            ],
+            "note": ""
+      },
+      {
+            "id": 155,
+            "date": "2025-05-15",
+            "book": "Dear Zoo",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": ""
+      },
+      {
+            "id": 156,
+            "date": "2025-03-09",
+            "book": "彩虹兔 Sing Along 歡唱童謠第一輯",
+            "modes": [
+                  "薰聽"
+            ],
+            "note": ""
+      },
+      {
+            "id": 101,
+            "date": "2024-11-10",
+            "book": "彩虹兔 Sing Along 歡唱童謠第一輯",
+            "modes": [
+                  "薰聽"
+            ],
+            "note": "剛開始每天放幾首輕快英文兒歌磨耳朵。"
+      },
+      {
+            "id": 102,
+            "date": "2024-09-21",
+            "book": "Dear Zoo",
+            "modes": [
+                  "親子共讀"
+            ],
+            "note": ""
+      },
+      {
+            "id": 103,
+            "date": "2024-06-15",
+            "book": "彩虹兔 Sing Along 歡唱童謠第一輯",
+            "modes": [
+                  "薰聽"
+            ],
+            "note": ""
+      }
+];
+
+    let state = loadState();
+    let boxMode = 'ear';
+    let openBoxes = new Set(['Ear 2']);
+    let removedDrawerOpen = false;
+    let searchQuery = '';
+    let earSubFilter = 'all'; // 'all' | '前' | '中' | '後'
+    let openSets = new Set(); // collapsible box-sets, default all collapsed
+    let fridgeExpanded = false;
+    let periodView = 'week';
+    const _initDateStr = IS_DEMO ? '2026-12-06' : todayISO();
+    let curYear = Number(_initDateStr.slice(0, 4));
+    let curMonth = Number(_initDateStr.slice(5, 7)) - 1;
+    let selectedDate = _initDateStr;
+    let monthFilterDate = null; // null = show all logs of current month (consistent with Year & Week)
+    let showAllAges = false;
+    let revealedIds = new Set();
+    let editingLogId = null;
+
+    function loadState() {
+      if (IS_DEMO) {
+        return {
+          schemaVersion: 4,
+          currentEar: 'Ear 2',
+          currentEye: 'Eye 2',
+          birthday: '2023-03-15',
+          hiddenBookIds: [],
+          customBooks: [],
+          logs: JSON.parse(JSON.stringify(INIT_LOGS))
+        };
+      }
+      try {
+        const raw = localStorage.getItem(KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.logs)) {
+            parsed.hiddenBookIds = Array.isArray(parsed.hiddenBookIds) ? parsed.hiddenBookIds : [];
+            parsed.customBooks = Array.isArray(parsed.customBooks) ? parsed.customBooks : [];
+            return parsed;
+          }
+        }
+      } catch (e) {}
+      return {
+        schemaVersion: 4,
+        currentEar: 'Ear 2',
+        currentEye: 'Eye 1',
+        birthday: '',
+        hiddenBookIds: [],
+        customBooks: [],
+        logs: []
+      };
+    }
+
+    function save() {
+      if (IS_DEMO) return;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function toast(m) {
+      const el = document.getElementById('toast');
+      el.textContent = m; el.style.display = 'block';
+      clearTimeout(window._t); window._t = setTimeout(() => el.style.display = 'none', 2200);
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    function getAllCatalogBooks() {
+      return [...CATALOG_BOOKS, ...(state.customBooks || [])];
+    }
+
+    function getActiveBooks() {
+      const hidden = new Set(state.hiddenBookIds || []);
+      return getAllCatalogBooks().filter(b => !hidden.has(b.id));
+    }
+
+    function getRemovedBooks() {
+      const hidden = new Set(state.hiddenBookIds || []);
+      return getAllCatalogBooks().filter(b => hidden.has(b.id));
+    }
+
+    function isNoteOnly(l) {
+      return !(l.book && l.book.trim());
+    }
+
+    function logSummaryLabel(l) {
+      return isNoteOnly(l) ? (l.note || '生活筆記') : l.book;
+    }
+
+    function sortLogs() {
+      state.logs.sort((a, b) => {
+        if (b.date !== a.date) return b.date.localeCompare(a.date);
+        return (b.id || 0) - (a.id || 0);
+      });
+    }
+
+    function bookReadCount(title) {
+      const t = (title || '').trim().toLowerCase();
+      if (!t) return 0;
+      return state.logs.filter(l => (l.book || '').trim().toLowerCase() === t).length;
+    }
+
+    function fmtAge(dateStr) {
+      if (!state.birthday || !dateStr) return '未設生日';
+      const b = new Date(state.birthday + 'T00:00:00');
+      const d = new Date(dateStr + 'T00:00:00');
+      if (isNaN(b) || isNaN(d) || d < b) return '早於生日';
+      let mo = (d.getFullYear() - b.getFullYear()) * 12 + (d.getMonth() - b.getMonth());
+      if (d.getDate() < b.getDate()) mo--;
+      return `${Math.floor(mo/12)}歲${Math.max(0, mo%12)}個月`;
+    }
+
+    function switchTab(t) {
+      document.getElementById('viewLadder').style.display = t === 'ladder' ? '' : 'none';
+      document.getElementById('viewFootprint').style.display = t === 'footprint' ? '' : 'none';
+      document.getElementById('tLadder').classList.toggle('active', t === 'ladder');
+      document.getElementById('tFootprint').classList.toggle('active', t === 'footprint');
+    }
+
+    function setEar(id) { state.currentEar = id; earSubFilter = 'all'; fridgeExpanded = false; save(); renderAll(); }
+    function setEarSub(sub) { earSubFilter = sub; renderTriDesk(); renderBoxes(); }
+    function setSearch(val) {
+      searchQuery = (val || '').trim().toLowerCase();
+      document.getElementById('btnClearQ').style.display = searchQuery ? '' : 'none';
+      renderTriDesk(); renderBoxes();
+    }
+    function clearSearch() {
+      document.getElementById('qSearch').value = '';
+      setSearch('');
+    }
+    function toggleSet(id) {
+      if (openSets.has(id)) openSets.delete(id); else openSets.add(id);
+      renderTriDesk(); renderBoxes();
+    }
+    function toggleFridgeMore() {
+      fridgeExpanded = !fridgeExpanded;
+      renderTriDesk();
+    }
+    function matchesSearch(b) {
+      if (!searchQuery) return true;
+      const hay = [b.title, b.zh || '', b.sub || '', b.ear || '', (b.eye || []).join(' '), ...(b.children || [])].join(' ').toLowerCase();
+      return hay.includes(searchQuery);
+    }
+    function matchesSubFilter(b) {
+      if (earSubFilter === 'all') return true;
+      if (b.ear !== state.currentEar) return true;
+      return (b.sub || '').includes('-' + earSubFilter);
+    }
+    function formatFullChildTitle(parentTitle, childTitle) {
+      const p = (parentTitle || '').trim();
+      const c = (childTitle || '').trim();
+      const pBase = p.replace(/（[^）]*）$/, '').trim().toLowerCase();
+      const cLow = c.toLowerCase();
+      if ((pBase && cLow.startsWith(pBase)) || /^(press start!|building blocks of mathematics:|an alien's guide:|maisy)/i.test(c)) {
+        return c;
+      }
+      return `${p}：${c}`;
+    }
+    function bookOrChildReadCount(b) {
+      const pLower = (b.title || '').trim().toLowerCase();
+      let c = bookReadCount(b.title);
+      if (c > 0) return c;
+      // Match logs saved as "Series：Child" or exact child title
+      c += state.logs.filter(l => {
+        const lt = (l.book || '').trim().toLowerCase();
+        if (!lt) return false;
+        if (lt.startsWith(pLower + '：') || lt.startsWith(pLower + ':')) return true;
+        if (b.children && b.children.some(ch => lt === ch.trim().toLowerCase())) return true;
+        return false;
+      }).length;
+      return c;
+    }
+    function setEye(id) { state.currentEye = id; save(); renderAll(); }
+    function setBoxMode(m) {
+      boxMode = m;
+      document.getElementById('boxModeEar').classList.toggle('active', m === 'ear');
+      document.getElementById('boxModeEye').classList.toggle('active', m === 'eye');
+      openBoxes = new Set([m === 'ear' ? state.currentEar : state.currentEye]);
+      renderBoxes();
+    }
+
+    function renderMetrics() {
+      // Cumulative counters are now shown strictly inside 歷年總覽 to keep daily browsing calm & pressure-free
+    }
+
+    // Clean, serene text-only book strip: NO +1, NO ×N clutter, collapsible box-sets (套書預設折疊) + clickable guide link
+    function renderBookStrip(b) {
+      const cnt = bookOrChildReadCount(b);
+      const hasChildren = Array.isArray(b.children) && b.children.length > 0;
+      const isSetOpen = openSets.has(b.id);
+      const guideHtml = b.guideSlug
+        ? `<a class="b-guide-link" href="${SITE_BASE}${encodeURIComponent(b.guideSlug)}" target="_blank" rel="noopener">導讀講義 ↗</a>`
+        : '';
+      const setBadge = hasChildren
+        ? `<button type="button" class="set-badge set-toggle" onclick="toggleSet('${b.id}')" title="點此展開／收合套書子書目">套書・${b.setCount || b.children.length} 冊 ${isSetOpen ? '▴' : '▾'}</button>`
+        : (b.setCount && b.setCount > 1 ? `<span class="set-badge">套書・${b.setCount} 冊</span>` : '');
+      const moreCount = hasChildren && b.setCount && b.setCount > b.children.length ? (b.setCount - b.children.length) : 0;
+      const childrenHtml = hasChildren
+        ? `<div class="b-children"><ul class="b-ch-list">${b.children.map(ch => `<li>${esc(ch)}</li>`).join('')}</ul>${moreCount > 0 ? `<div class="b-ch-note">…另有同系列其餘 ${moreCount} 冊</div>` : ''}</div>`
+        : '';
+      return `
+        <div class="b-strip ${cnt > 0 ? 'has-read' : 'unread'} ${isSetOpen ? 'set-open' : ''}">
+          <div class="b-row-main">
+            <div class="b-info">
+              <div class="b-name">${esc(b.title)}</div>
+              <div class="b-sub">
+                <span>${esc(b.sub || b.series || '')}</span>
+                <span>${esc(b.ear)} · ${esc((b.eye||[]).join('/'))}</span>
+                ${setBadge}
+                ${b.assist ? `<span class="assist-tag">${esc(b.assist)}</span>` : ''}
+                ${guideHtml}
+                ${b.isCustom ? `<span class="b-custom">自家新增</span>` : ''}
+              </div>
+            </div>
+            <button class="btn-ghost b-rm" onclick="removeBook('${b.id}')" title="移出我家書單（沒買或不喜歡，可於頁面最下方隨時加回）">移出</button>
+          </div>
+          ${childrenHtml}
+        </div>`;
+    }
+
+    function getFridgeBooks() {
+      return getActiveBooks().filter(b =>
+        (b.ear === state.currentEar || (b.eye||[]).includes(state.currentEye)) &&
+        matchesSubFilter(b) &&
+        bookOrChildReadCount(b) === 0
+      );
+    }
+
+    function renderTriDesk() {
+      document.getElementById('earPills').innerHTML = EAR_STAGES.map(s =>
+        `<button class="step-pill ${state.currentEar===s.id?'cur-ear':''}" onclick="setEar('${s.id}')">${s.id} ${s.name.split('（')[0]}</button>`
+      ).join('');
+      document.getElementById('eyePills').innerHTML = EYE_STAGES.map(s =>
+        `<button class="step-pill ${state.currentEye===s.id?'cur-eye':''}" onclick="setEye('${s.id}')">${s.id} ${s.name.split('（')[0]}</button>`
+      ).join('');
+
+      // Sub-stage pills when Ear 2 or Ear 3 is active
+      const subEl = document.getElementById('subPills');
+      if (state.currentEar === 'Ear 2' || state.currentEar === 'Ear 3') {
+        const subs = ['all', '前', '中', '後'];
+        subEl.innerHTML = `<span style="font-size:12px;color:var(--muted);margin-right:2px;">${state.currentEar} 子階：</span>` + subs.map(k =>
+          `<button type="button" class="sub-pill ${earSubFilter===k?'on':''}" onclick="setEarSub('${k}')">${k==='all'?'全部':state.currentEar+'-'+k}</button>`
+        ).join('');
+      } else {
+        subEl.innerHTML = `<span style="font-size:12px;color:var(--muted);">套書預設折疊，點「套書 ▾」可展開子書目</span>`;
+      }
+
+      // Swap left & right editorial stage photos
+      document.getElementById('colEarImg').src = EAR_PHOTOS[state.currentEar] || EAR_PHOTOS['Ear 2'];
+      document.getElementById('colEyeImg').src = EYE_PHOTOS[state.currentEye] || EYE_PHOTOS['Eye 2'];
+
+      const earOnly = [], both = [], eyeOnly = [];
+      getActiveBooks().forEach(b => {
+        if (!matchesSearch(b) || !matchesSubFilter(b)) return;
+        const mEar = b.ear === state.currentEar;
+        const mEye = (b.eye || []).includes(state.currentEye);
+        if (mEar && mEye) both.push(b);
+        else if (mEar) earOnly.push(b);
+        else if (mEye) eyeOnly.push(b);
+      });
+
+      const earLabel = earSubFilter === 'all' ? state.currentEar : `${state.currentEar}-${earSubFilter}`;
+      document.getElementById('colEarTitle').textContent = `聽力（${earLabel}）`;
+      document.getElementById('colEyeTitle').textContent = `閱讀（${state.currentEye}）`;
+      document.getElementById('colEarCnt').textContent = `${earOnly.length} 本`;
+      document.getElementById('colBothCnt').textContent = `${both.length} 本`;
+      document.getElementById('colEyeCnt').textContent = `${eyeOnly.length} 本`;
+
+      const emptyMsg = searchQuery ? '找不到符合關鍵字的書目。' : '此階段目前沒有單獨歸在此欄的書目。';
+      document.getElementById('colEarList').innerHTML = earOnly.length ? earOnly.map(renderBookStrip).join('') : `<div style="font-size:12.5px;color:var(--muted);padding:8px 0;">${emptyMsg}</div>`;
+      document.getElementById('colBothList').innerHTML = both.length ? both.map(renderBookStrip).join('') : `<div style="font-size:12.5px;color:var(--muted);padding:8px 0;">${searchQuery ? emptyMsg : '目前聽力與閱讀各自分開進行，直接看左右兩欄即可。'}</div>`;
+      document.getElementById('colEyeList').innerHTML = eyeOnly.length ? eyeOnly.map(renderBookStrip).join('') : `<div style="font-size:12.5px;color:var(--muted);padding:8px 0;">${emptyMsg}</div>`;
+
+      // 冰箱深處的書: pure calm reminder, default 8 items with gentle expand toggle
+      const fridge = getFridgeBooks();
+      document.getElementById('fridgeDesc').textContent = fridge.length
+        ? `符合目前 ${earLabel} × ${state.currentEye} 程度、還收在書櫃深處尚未紀錄過的書（共 ${fridge.length} 本），下次可以去書櫃抽一本試試：`
+        : `目前 ${earLabel} × ${state.currentEye} 階段的書都已經拿出來翻過了。`;
+      const showList = fridgeExpanded ? fridge : fridge.slice(0, 8);
+      const moreBtn = fridge.length > 8
+        ? `<button type="button" class="fridge-more" onclick="toggleFridgeMore()">${fridgeExpanded ? '收起部分' : `展開全部（共 ${fridge.length} 本）`}</button>`
+        : '';
+      document.getElementById('fridgeChips').innerHTML = showList.map(b =>
+        `<span class="f-tag">${esc(b.title)}</span>`
+      ).join('') + moreBtn;
+    }
+
+    function toggleBox(id) {
+      if (openBoxes.has(id)) openBoxes.delete(id); else openBoxes.add(id);
+      renderBoxes();
+    }
+
+    function renderBoxes() {
+      const stages = boxMode === 'ear' ? EAR_STAGES : EYE_STAGES;
+      const cur = boxMode === 'ear' ? state.currentEar : state.currentEye;
+      const activeBooks = getActiveBooks();
+      document.getElementById('allBoxes').innerHTML = stages.map(st => {
+        const list = activeBooks.filter(b => (boxMode === 'ear' ? b.ear === st.id : (b.eye||[]).includes(st.id)) && matchesSearch(b));
+        const un = list.filter(b => bookOrChildReadCount(b) === 0).length;
+        const isOpen = openBoxes.has(st.id);
+        const isCur = st.id === cur;
+        const sid = st.id.replace(/\s+/g, '_');
+        return `
+          <div class="big-box ${isOpen?'open':''} ${isCur?'is-cur':''}">
+            <div class="box-head" onclick="toggleBox('${st.id}')">
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span class="stage-badge ${boxMode==='eye'?'eye':''}">${st.id}</span>
+                <strong>${st.name}</strong>
+                ${isCur ? '<span class="quiet-tag">目前位置</span>' : ''}
+                <span style="font-size:12px;color:var(--muted);">共 ${list.length} 本${un ? ` ・ 尚未紀錄 ${un}` : ''}</span>
+              </div>
+              <span style="font-size:12px;font-weight:700;color:var(--navy);">${isOpen?'收起':'展開'}</span>
+            </div>
+            <div class="box-floor">
+              <div style="font-size:12px;color:var(--slate);margin-bottom:10px;">${st.desc}</div>
+              <div class="book-grid">${list.length ? list.map(renderBookStrip).join('') : '<div style="font-size:12.5px;color:var(--muted);">目前此階沒有書目。</div>'}</div>
+              <div style="margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;">
+                <input id="newB-${sid}" class="inp" style="flex:1;min-width:180px;" placeholder="未來自由擴充：新增自家書名至 ${st.id}（例如 w-play story 2 醫院）">
+                <button class="btn btn-sm" onclick="addCustomBook('${st.id}')">加入自家書單</button>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+
+      renderRemovedDrawer();
+    }
+
+    function toggleRemovedDrawer() {
+      removedDrawerOpen = !removedDrawerOpen;
+      renderRemovedDrawer();
+    }
+
+    function renderRemovedDrawer() {
+      const removed = getRemovedBooks();
+      const drawer = document.getElementById('removedDrawer');
+      drawer.classList.toggle('open', removedDrawerOpen);
+      document.getElementById('removedSummary').textContent = `已移出我家書單的書（${removed.length} 本・沒買或暫時不喜歡的都收在這裡，隨時可加回）`;
+      document.getElementById('removedArrow').textContent = removedDrawerOpen ? '收起' : '展開查看';
+      document.getElementById('removedBody').innerHTML = removed.length
+        ? `<div class="rm-list">${removed.map(b => `
+            <span class="rm-pill">
+              <span>${esc(b.title)} <small style="color:var(--muted);">(${esc(b.ear)})</small></span>
+              <button class="btn btn-sm" style="padding:2px 8px;font-size:11.5px;" onclick="restoreBook('${b.id}')">加回書單</button>
+            </span>`).join('')}</div>`
+        : '<div style="font-size:12.5px;color:var(--muted);">目前沒有移出的書目。</div>';
+    }
+
+    function removeBook(id) {
+      if (!state.hiddenBookIds.includes(id)) state.hiddenBookIds.push(id);
+      const b = getAllCatalogBooks().find(x => x.id === id);
+      save(); renderAll();
+      toast(`已移出《${b ? b.title : ''}》，可在最下方隨時加回`);
+    }
+
+    function restoreBook(id) {
+      state.hiddenBookIds = state.hiddenBookIds.filter(x => x !== id);
+      const b = getAllCatalogBooks().find(x => x.id === id);
+      save(); renderAll();
+      toast(`已加回《${b ? b.title : ''}》`);
+    }
+
+    function addCustomBook(stageId) {
+      const el = document.getElementById('newB-' + stageId.replace(/\s+/g, '_'));
+      const title = (el.value || '').trim();
+      if (!title) return;
+      state.customBooks.push({
+        id: 'u-' + Date.now(),
+        title,
+        series: '自家書單',
+        ear: boxMode === 'ear' ? stageId : state.currentEar,
+        sub: '自訂',
+        eye: boxMode === 'eye' ? [stageId] : [state.currentEye],
+        isCustom: true
+      });
+      el.value = '';
+      save(); renderAll();
+      toast(`已加入《${title}》`);
+    }
+
+    // ---- TAB 2: TWO-LEVEL STAGE-FIRST BOOK PICKER ----
+    let pickerOpen = false;
+    let pickerScope = 'stage'; // 'stage' (default: currentEar x currentEye) | 'all'
+    let pickerSeriesId = null; // when non-null, drilled into Level 2 children of this series
+
+    function openBookPicker() {
+      pickerOpen = true;
+      renderBookPicker();
+      document.getElementById('bookPicker').classList.add('open');
+    }
+    function closeBookPicker() {
+      pickerOpen = false;
+      pickerSeriesId = null;
+      const el = document.getElementById('bookPicker');
+      if (el) el.classList.remove('open');
+    }
+    function onBookInput() {
+      pickerSeriesId = null;
+      if (!pickerOpen) openBookPicker();
+      else renderBookPicker();
+    }
+    function setPickerScope(sc) {
+      pickerScope = sc;
+      pickerSeriesId = null;
+      renderBookPicker();
+    }
+    function drillSeries(id) {
+      pickerSeriesId = id;
+      renderBookPicker();
+    }
+    function backToPickerList() {
+      pickerSeriesId = null;
+      renderBookPicker();
+    }
+    function choosePickedBook(title) {
+      document.getElementById('fBook').value = title;
+      closeBookPicker();
+      document.getElementById('fNote').focus();
+    }
+
+    function renderBookPicker() {
+      const box = document.getElementById('bookPicker');
+      if (!box) return;
+      const active = getActiveBooks();
+      const q = (document.getElementById('fBook').value || '').trim().toLowerCase();
+
+      // Level 2: Inside a clicked series (e.g., Pigeon 鴿子系列 -> pick single book)
+      if (pickerSeriesId) {
+        const ser = active.find(b => b.id === pickerSeriesId);
+        if (!ser) { pickerSeriesId = null; renderBookPicker(); return; }
+        const chList = ser.children || [];
+        const extraCnt = (ser.setCount && ser.setCount > chList.length) ? (ser.setCount - chList.length) : 0;
+        box.innerHTML = `
+          <div class="bp-head">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="bp-back" onclick="backToPickerList()">← 返回書單</button>
+              <strong style="font-size:13px;color:var(--navy);">${esc(ser.title)}</strong>
+            </div>
+            <button type="button" class="btn-ghost" onclick="closeBookPicker()">收合</button>
+          </div>
+          <div class="bp-list">
+            <button type="button" class="bp-item bp-whole" data-pick="${esc(ser.title)}" onclick="choosePickedBook(this.dataset.pick)">
+              <span>直接選整套：《${esc(ser.title)}》</span>
+              <span class="bp-meta">整套</span>
+            </button>
+            ${chList.map(ch => {
+              const full = formatFullChildTitle(ser.title, ch);
+              return `<button type="button" class="bp-item" data-pick="${esc(full)}" onclick="choosePickedBook(this.dataset.pick)">
+                <span>${esc(ch)}</span>
+                <span class="bp-meta">單本</span>
+              </button>`;
+            }).join('')}
+            ${extraCnt > 0 ? `<div class="bp-empty">其餘 ${extraCnt} 冊尚未逐本建檔，可直接在上方打字輸入書名。</div>` : ''}
+          </div>`;
+        return;
+      }
+
+      // Level 1: Stage-first list OR live search across all books & sub-books
+      const stageBooks = active.filter(b => b.ear === state.currentEar || (b.eye || []).includes(state.currentEye));
+      let itemsHtml = '';
+
+      if (q) {
+        const hits = [];
+        active.forEach(b => {
+          const titleHit = b.title.toLowerCase().includes(q);
+          const childHits = (b.children || []).filter(ch => ch.toLowerCase().includes(q));
+          if (titleHit) hits.push({ type: 'book', b });
+          childHits.forEach(ch => hits.push({ type: 'child', ch, parent: b }));
+        });
+        itemsHtml = hits.length
+          ? hits.slice(0, 40).map(h => {
+              if (h.type === 'child') {
+                const full = formatFullChildTitle(h.parent.title, h.ch);
+                return `<button type="button" class="bp-item" data-pick="${esc(full)}" onclick="choosePickedBook(this.dataset.pick)">
+                  <span>${esc(full)}</span>
+                  <span class="bp-meta">單本</span>
+                </button>`;
+              }
+              const b = h.b;
+              const hasCh = Array.isArray(b.children) && b.children.length > 0;
+              return hasCh
+                ? `<button type="button" class="bp-item" onclick="drillSeries('${b.id}')">
+                    <span><strong>${esc(b.title)}</strong></span>
+                    <span class="bp-meta"><span>${esc(b.sub || b.ear)}</span><span class="bp-drill">選單本（${b.children.length}）›</span></span>
+                  </button>`
+                : `<button type="button" class="bp-item" data-pick="${esc(b.title)}" onclick="choosePickedBook(this.dataset.pick)">
+                    <span>${esc(b.title)}</span>
+                    <span class="bp-meta">${esc(b.sub || b.ear)}</span>
+                  </button>`;
+            }).join('')
+          : `<div class="bp-empty">書庫中找不到「${esc(q)}」——沒關係，直接按「記下紀錄」也能以你輸入的書名存下！</div>`;
+      } else {
+        const pool = pickerScope === 'stage' ? stageBooks : active;
+        itemsHtml = pool.length
+          ? pool.map(b => {
+              const hasCh = Array.isArray(b.children) && b.children.length > 0;
+              return hasCh
+                ? `<button type="button" class="bp-item" onclick="drillSeries('${b.id}')">
+                    <span><strong>${esc(b.title)}</strong></span>
+                    <span class="bp-meta"><span>${esc(b.sub || b.ear)}</span><span class="bp-drill">選單本（${b.children.length}）›</span></span>
+                  </button>`
+                : `<button type="button" class="bp-item" data-pick="${esc(b.title)}" onclick="choosePickedBook(this.dataset.pick)">
+                    <span>${esc(b.title)}</span>
+                    <span class="bp-meta">${esc(b.sub || b.ear)}${b.setCount > 1 ? ` · ${b.setCount}冊` : ''}</span>
+                  </button>`;
+            }).join('')
+          : `<div class="bp-empty">此階段目前沒有書目，可切換到「全部書庫」或直接打字。</div>`;
+      }
+
+      box.innerHTML = `
+        <div class="bp-head">
+          <div class="bp-tabs">
+            <button type="button" class="bp-tab ${pickerScope==='stage'?'on':''}" onclick="setPickerScope('stage')">目前階段（${esc(state.currentEar)} × ${esc(state.currentEye)}・${stageBooks.length}）</button>
+            <button type="button" class="bp-tab ${pickerScope==='all'?'on':''}" onclick="setPickerScope('all')">全部書庫（${active.length}）</button>
+          </div>
+          <button type="button" class="btn-ghost" onclick="closeBookPicker()">收合</button>
+        </div>
+        <div class="bp-list">${itemsHtml}</div>`;
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!pickerOpen) return;
+      const wrap = document.getElementById('bookPickWrap');
+      if (wrap && !wrap.contains(e.target)) closeBookPicker();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && pickerOpen) closeBookPicker();
+    });
+
+    // ---- TAB 2: MULTI-YEAR FOOTPRINT ----
+    function toggleModeChip(el) { el.classList.toggle('on'); }
+    function toggleAllAges() {
+      showAllAges = !showAllAges;
+      document.getElementById('btnAllAges').textContent = showAllAges ? '隱藏全部月齡' : '顯示全部月齡';
+      renderPeriod();
+    }
+    function toggleOneAge(id) {
+      if (revealedIds.has(id)) revealedIds.delete(id); else revealedIds.add(id);
+      renderPeriod();
+    }
+
+    function addLog() {
+      const date = document.getElementById('fDate').value || todayISO();
+      const book = (document.getElementById('fBook').value || '').trim();
+      const note = (document.getElementById('fNote').value || '').trim();
+      if (!book && !note) {
+        toast('請輸入書名，或寫一句生活備註（如「今天生病跳過」）');
+        return;
+      }
+      const checkedModes = Array.from(document.querySelectorAll('#modeChecks .mode-chip.on')).map(e => e.dataset.m);
+      const modes = book ? (checkedModes.length ? checkedModes : ['親子共讀']) : [];
+      state.logs.unshift({ id: Date.now(), date, book, modes, note });
+      sortLogs();
+      selectedDate = date;
+      curYear = parseInt(date.slice(0,4), 10);
+      curMonth = parseInt(date.slice(5,7), 10) - 1;
+      document.getElementById('fBook').value = '';
+      document.getElementById('fNote').value = '';
+      save(); renderAll();
+      toast(book ? `已記錄：${book}` : `已記下生活筆記：${note.slice(0, 18)}`);
+    }
+
+    function startEditLog(id) {
+      editingLogId = id;
+      renderPeriod();
+    }
+    function cancelEditLog() {
+      editingLogId = null;
+      renderPeriod();
+    }
+    function toggleEditModeChip(el) { el.classList.toggle('on'); }
+
+    function saveEditLog(id) {
+      const l = state.logs.find(x => x.id === id);
+      if (!l) return;
+      const date = document.getElementById('eDate-' + id).value || l.date;
+      const book = (document.getElementById('eBook-' + id).value || '').trim();
+      const note = (document.getElementById('eNote-' + id).value || '').trim();
+      if (!book && !note) {
+        toast('書名與備註不能同時留空');
+        return;
+      }
+      const modes = Array.from(document.querySelectorAll(`#eModes-${id} .mode-chip.on`)).map(e => e.dataset.m);
+      l.date = date;
+      l.book = book;
+      l.modes = book ? modes : [];
+      l.note = note;
+      editingLogId = null;
+      sortLogs();
+      selectedDate = date;
+      save(); renderAll();
+      toast('已更新紀錄');
+    }
+
+    function delLog(id) {
+      state.logs = state.logs.filter(x => x.id !== id);
+      if (editingLogId === id) editingLogId = null;
+      save(); renderAll();
+      toast('已移除此筆紀錄');
+    }
+
+    function setPeriod(p) {
+      periodView = p;
+      editingLogId = null;
+      if (p === 'month') monthFilterDate = null;
+      ['All','Year','Month','Week'].forEach(k => document.getElementById('p'+k).classList.toggle('active', k.toLowerCase()===p));
+      renderPeriod();
+    }
+
+    function renderDiaryItem(l) {
+      const noteOnly = isNoteOnly(l);
+      if (editingLogId === l.id) {
+        const allModes = ['親子共讀', '薰聽'];
+        return `
+          <div class="diary-card ${noteOnly?'is-note':''}" id="logCard-${l.id}">
+            <div class="edit-box">
+              <div class="mode-checks" id="eModes-${l.id}" style="margin-bottom:2px;">
+                ${allModes.map(m => `<span class="mode-chip ${(l.modes||[]).includes(m)?'on':''}" data-m="${m}" onclick="toggleEditModeChip(this)">${m}</span>`).join('')}
+              </div>
+              <div class="form-row-1" style="margin-bottom:0;">
+                <input type="date" id="eDate-${l.id}" class="inp" value="${esc(l.date)}">
+                <input type="text" id="eBook-${l.id}" class="inp" list="dlBooks" value="${esc(l.book)}" placeholder="書名（留空即為生活／跳過筆記）">
+              </div>
+              <input type="text" id="eNote-${l.id}" class="inp" value="${esc(l.note)}" placeholder="備註或共讀反應">
+              <div style="display:flex;justify-content:flex-end;gap:6px;">
+                <button class="btn btn-sm" onclick="cancelEditLog()">取消</button>
+                <button class="btn btn-sm btn-forest" onclick="saveEditLog(${l.id})">儲存變更</button>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      const showA = showAllAges || revealedIds.has(l.id);
+      return `
+        <div class="diary-card ${noteOnly?'is-note':''}" id="logCard-${l.id}">
+          <div class="diary-top">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button class="date-btn" onclick="toggleOneAge(${l.id})" title="點我看當天月齡">
+                ${esc(l.date)}${showA ? `<span class="age-pill">${fmtAge(l.date)}</span>` : ''}
+              </button>
+              ${noteOnly
+                ? `<span class="tag-note">生活筆記</span>`
+                : `<strong style="font-size:14.5px;">${esc(l.book)}</strong>${(l.modes||[]).map(m => `<span class="tag-m">${esc(m)}</span>`).join('')}`
+              }
+            </div>
+            <div class="diary-btns">
+              <button class="btn btn-sm btn-ic-row" onclick="startEditLog(${l.id})" title="修改這筆紀錄">${PENCIL_SVG}<span>編輯</span></button>
+              <button class="btn btn-sm" onclick="delLog(${l.id})">移除</button>
+            </div>
+          </div>
+          ${l.note ? `<div style="font-size:13.5px;color:var(--text);margin-top:6px;">${esc(l.note)}</div>` : ''}
+        </div>`;
+    }
+
+    function renderPeriod() {
+      const dlOpts = [];
+      getActiveBooks().forEach(b => {
+        dlOpts.push(b.title);
+        if (b.children) b.children.forEach(ch => dlOpts.push(formatFullChildTitle(b.title, ch)));
+      });
+      document.getElementById('dlBooks').innerHTML = [...new Set(dlOpts)].map(t => `<option value="${esc(t)}">`).join('');
+      const el = document.getElementById('periodContent');
+      sortLogs();
+      const byDate = {};
+      state.logs.forEach(l => { (byDate[l.date] = byDate[l.date] || []).push(l); });
+
+      const yearSet = new Set([2024, 2025, 2026]);
+      state.logs.forEach(l => { if (l.date) yearSet.add(parseInt(l.date.slice(0,4), 10)); });
+      const years = Array.from(yearSet).sort((a,b) => a - b);
+
+      if (periodView === 'all') {
+        const yStats = years.map(y => {
+          const yLogs = state.logs.filter(l => l.date.startsWith(String(y)));
+          const readLogs = yLogs.filter(l => !isNoteOnly(l));
+          const noteLogs = yLogs.filter(l => isNoteOnly(l));
+          const uBooks = new Set(readLogs.map(l => l.book.trim().toLowerCase())).size;
+          const uDays = new Set(yLogs.map(l => l.date)).size;
+          return { year: y, total: yLogs.length, readCnt: readLogs.length, noteCnt: noteLogs.length, books: uBooks, days: uDays };
+        });
+        const maxY = Math.max(1, ...yStats.map(s => s.total));
+
+        const freq = {};
+        const allReadLogs = state.logs.filter(l => !isNoteOnly(l));
+        allReadLogs.forEach(l => { freq[l.book] = (freq[l.book] || 0) + 1; });
+        const topFavs = Object.entries(freq).sort((a,b) => b[1] - a[1]).slice(0, 8);
+        const totalActiveBooks = getActiveBooks().length;
+        const uniqExplored = new Set(allReadLogs.map(l => l.book.trim().toLowerCase())).size;
+        const totalActiveDays = new Set(state.logs.map(l => l.date)).size;
+
+        el.innerHTML = `
+          <div class="panel-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+              <strong style="color:var(--navy);font-size:15.5px;">跨年度英文成長累積（${years[0]} – ${years[years.length-1]}）</strong>
+              <span style="font-size:12px;color:var(--muted);">點擊任一年份進入該年 365 天足跡</span>
+            </div>
+            <div class="cum-strip" style="margin-top:10px;margin-bottom:14px;padding-top:0;border-top:none;">
+              <div class="cum-box">
+                <span class="cum-lbl">跨年累積共讀與薰聽</span>
+                <span class="cum-val">${allReadLogs.length}<small>次</small></span>
+              </div>
+              <div class="cum-box">
+                <span class="cum-lbl">已探索家中書目</span>
+                <span class="cum-val">${uniqExplored}<small> / ${totalActiveBooks}本</small></span>
+              </div>
+              <div class="cum-box">
+                <span class="cum-lbl">累積紀錄的日子</span>
+                <span class="cum-val">${totalActiveDays}<small>天</small></span>
+              </div>
+            </div>
+            <div class="years-bars">
+              ${yStats.map(s => {
+                const h = Math.max(10, Math.round((s.total / maxY) * 92));
+                return `<div class="y-col" onclick="openYear(${s.year})">
+                  <span class="y-num">${s.total} 筆</span>
+                  <div class="y-bar" style="height:${h}px;"></div>
+                  <span class="y-lbl">${s.year}</span>
+                  <span class="y-sub">${s.books} 本・${s.days} 天${s.noteCnt ? `・筆記${s.noteCnt}` : ''}</span>
+                </div>`;
+              }).join('')}
+            </div>
+          </div>
+          <div class="panel-box">
+            <strong style="color:var(--navy);font-size:15px;">歷年最常回訪的書</strong>
+            <div class="fav-wrap">
+              ${topFavs.map(([bk, c]) => `<span class="fav-item">${esc(bk)}<span class="fav-cnt">×${c}</span></span>`).join('')}
+            </div>
+          </div>
+          <div style="font-weight:700;color:var(--navy);margin:14px 0 8px;">近期紀錄（含共讀與生活筆記）</div>
+          ${state.logs.slice(0, 8).map(renderDiaryItem).join('')}
+        `;
+      } else if (periodView === 'year') {
+        const start = new Date(curYear, 0, 1);
+        const cells = [];
+        for (let i = 0; i < start.getDay(); i++) cells.push('<div class="hm-c" style="background:transparent;cursor:default;"></div>');
+        const d = new Date(curYear, 0, 1);
+        while (d.getFullYear() === curYear) {
+          const ds = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+          const dayLogs = byDate[ds] || [];
+          const readCnt = dayLogs.filter(x => !isNoteOnly(x)).length;
+          const noteCnt = dayLogs.filter(x => isNoteOnly(x)).length;
+          let cls = '';
+          if (readCnt >= 4) cls = 'hm-4';
+          else if (readCnt === 3) cls = 'hm-3';
+          else if (readCnt === 2) cls = 'hm-2';
+          else if (readCnt === 1) cls = 'hm-1';
+          else if (noteCnt > 0) cls = 'hm-note';
+          const tip = dayLogs.length ? `${ds}：${dayLogs.map(logSummaryLabel).join('、')}` : `${ds}：留白`;
+          cells.push(`<div class="hm-c ${cls}" title="${esc(tip)}" onclick="jumpDate('${ds}')"></div>`);
+          d.setDate(d.getDate() + 1);
+        }
+
+        const mCounts = Array(12).fill(0);
+        const yLogs = state.logs.filter(l => l.date.startsWith(String(curYear)));
+        yLogs.forEach(l => {
+          const m = parseInt(l.date.slice(5,7), 10) - 1;
+          if (m >= 0 && m < 12) mCounts[m]++;
+        });
+        const maxM = Math.max(1, ...mCounts);
+        const yReadCnt = yLogs.filter(l => !isNoteOnly(l)).length;
+        const yNoteCnt = yLogs.filter(l => isNoteOnly(l)).length;
+
+        el.innerHTML = `
+          <div class="panel-box">
+            <div class="cal-head">
+              <button class="btn btn-sm" onclick="shiftYear(-1)">← ${curYear - 1} 年</button>
+              <strong style="color:var(--forest);font-size:16px;">${curYear} 年累積足跡（共讀 ${yReadCnt} 次${yNoteCnt ? `・生活筆記 ${yNoteCnt} 則` : ''}）</strong>
+              <button class="btn btn-sm" onclick="shiftYear(1)">${curYear + 1} 年 →</button>
+            </div>
+            <div class="hm-scroll"><div class="hm-grid">${cells.join('')}</div></div>
+            <div class="hm-legend">
+              <span><i class="hm-leg-dot" style="background:#CBE3D4;"></i><i class="hm-leg-dot" style="background:#1B4D3E;"></i>共讀／薰聽</span>
+              <span><i class="hm-leg-dot" style="background:#E3C39B;"></i>純生活／跳過筆記</span>
+              <span>點擊任一格可跳轉至該日紀錄</span>
+            </div>
+            <div class="m-bars">
+              ${mCounts.map((cnt, idx) => {
+                const h = Math.max(4, Math.round((cnt / maxM) * 70));
+                return `<div class="mb-col" onclick="openMonth(${idx})" title="點看 ${idx+1} 月">
+                  <span style="font-size:11px;font-weight:700;color:var(--forest);">${cnt || ''}</span>
+                  <div class="mb-bar" style="height:${h}px;${cnt===0?'background:#E6E1D8;':''}"></div>
+                  <span style="font-size:11px;color:var(--muted);">${idx+1}月</span>
+                </div>`;
+              }).join('')}
+            </div>
+          </div>
+          <div style="font-weight:700;color:var(--navy);margin:12px 0 8px;">${curYear} 年紀錄（共 ${yLogs.length} 筆）</div>
+          ${yLogs.length ? yLogs.map(renderDiaryItem).join('') : '<div style="color:var(--muted);font-size:13px;padding:10px;">此年度尚無紀錄。</div>'}
+        `;
+      } else if (periodView === 'month') {
+        const first = new Date(curYear, curMonth, 1).getDay();
+        const dim = new Date(curYear, curMonth + 1, 0).getDate();
+        const ymPrefix = `${curYear}-${String(curMonth+1).padStart(2,'0')}`;
+        const cells = [];
+        for (let i = 0; i < first; i++) cells.push('<div class="cal-day empty"></div>');
+        for (let day = 1; day <= dim; day++) {
+          const ds = `${ymPrefix}-${String(day).padStart(2,'0')}`;
+          const logs = byDate[ds] || [];
+          const hasRead = logs.some(x => !isNoteOnly(x));
+          const hasNoteOnly = logs.length > 0 && !hasRead;
+          cells.push(`
+            <div class="cal-day ${hasRead ? 'has-log' : (hasNoteOnly ? 'has-note-only' : '')} ${ds===monthFilterDate?'sel':''}" onclick="selectDay('${ds}')">
+              <div class="cal-num"><span>${day}</span>${logs.length ? `<span class="cal-cnt ${hasNoteOnly?'note-cnt':''}">${logs.length}</span>` : ''}</div>
+              ${logs.slice(0,2).map(x => {
+                const hasNote = !isNoteOnly(x) && x.note && x.note.trim();
+                const tipAttr = hasNote ? ` onmouseenter="showNoteTip(event, ${x.id})" onmouseleave="hideNoteTip()"` : '';
+                return `<div class="cal-bk ${isNoteOnly(x)?'is-note':''} ${hasNote?'has-note':''}"${tipAttr}><span class="cal-bk-t">${esc(logSummaryLabel(x))}</span>${hasNote ? NOTE_PAD_SVG : ''}</div>`;
+              }).join('')}
+            </div>`);
+        }
+        const mLogs = state.logs.filter(l => l.date.startsWith(ymPrefix));
+        const listLogs = monthFilterDate ? (byDate[monthFilterDate] || []) : mLogs;
+        const listTitle = monthFilterDate
+          ? `${monthFilterDate} 紀錄（${listLogs.length} 筆）`
+          : `${curYear} 年 ${curMonth + 1} 月全部紀錄（${mLogs.length} 筆）`;
+        el.innerHTML = `
+          <div class="panel-box">
+            <div class="cal-head">
+              <button class="btn btn-sm" onclick="shiftMonth(-1)">← 上個月</button>
+              <strong style="font-size:16px;color:var(--navy);">${curYear} 年 ${curMonth + 1} 月</strong>
+              <button class="btn btn-sm" onclick="shiftMonth(1)">下個月 →</button>
+            </div>
+            <div class="cal-wk"><div>日</div><div>一</div><div>二</div><div>三</div><div>四</div><div>五</div><div>六</div></div>
+            <div class="cal-grid">${cells.join('')}</div>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:10px 0 8px;">
+            <strong style="color:var(--navy);">${listTitle}</strong>
+            ${monthFilterDate ? `<button class="btn btn-sm" onclick="clearMonthFilter()">顯示整月全部紀錄（${mLogs.length} 筆）</button>` : `<span style="font-size:12px;color:var(--muted);">點月曆任一天可單獨篩選當天</span>`}
+          </div>
+          ${listLogs.length ? listLogs.map(renderDiaryItem).join('') : `<div style="color:var(--muted);font-size:13px;padding:10px;">${monthFilterDate ? '這天留白休息。' : '這個月尚無紀錄。'}</div>`}
+        `;
+      } else {
+        const endDt = new Date(selectedDate + 'T00:00:00');
+        const startDt = new Date(endDt); startDt.setDate(endDt.getDate() - 6);
+        const wkNames = ['日','一','二','三','四','五','六'];
+        const cols = [];
+        const weekLogs = [];
+        for (let i = 0; i < 7; i++) {
+          const cur = new Date(startDt); cur.setDate(startDt.getDate() + i);
+          const ds = `${cur.getFullYear()}-${String(cur.getMonth()+1).padStart(2,'0')}-${String(cur.getDate()).padStart(2,'0')}`;
+          const logs = byDate[ds] || [];
+          logs.forEach(x => weekLogs.push(x));
+          const hasRead = logs.some(x => !isNoteOnly(x));
+          const hasNoteOnly = logs.length > 0 && !hasRead;
+          cols.push(`
+            <div class="wk-card ${hasRead ? 'has-log' : (hasNoteOnly ? 'has-note-only' : '')}">
+              <div class="wk-day">${cur.getMonth()+1}/${cur.getDate()}（${wkNames[cur.getDay()]}）</div>
+              ${logs.length ? logs.map(l => {
+                const editBtn = `<button type="button" class="wk-edit-btn" onclick="jumpEditLog(event, ${l.id})" title="修改這筆紀錄" aria-label="修改這筆紀錄">${PENCIL_SVG}</button>`;
+                if (isNoteOnly(l)) {
+                  return `<div class="wk-e is-note"><div class="wk-e-top"><span style="color:var(--amber);font-weight:700;font-size:10.5px;">生活筆記</span>${editBtn}</div><div>${esc(l.note)}</div></div>`;
+                }
+                const hasNote = l.note && l.note.trim();
+                const tipAttr = hasNote ? ` onmouseenter="showNoteTip(event, ${l.id})" onmouseleave="hideNoteTip()"` : '';
+                return `<div class="wk-e ${hasNote?'has-note':''}"${tipAttr}><div class="wk-e-top"><strong>${esc(l.book)}</strong><span class="wk-e-icons">${hasNote ? NOTE_PAD_SVG : ''}${editBtn}</span></div><div style="font-size:10.5px;color:var(--forest);margin-top:2px;">${esc((l.modes||[]).join(' · '))}</div></div>`;
+              }).join('') : '<div style="font-size:11.5px;color:var(--muted);">留白</div>'}
+            </div>`);
+        }
+        weekLogs.sort((a, b) => b.date !== a.date ? b.date.localeCompare(a.date) : (b.id || 0) - (a.id || 0));
+        const spanLbl = `${startDt.getMonth()+1}/${startDt.getDate()} – ${endDt.getMonth()+1}/${endDt.getDate()}`;
+        el.innerHTML = `
+          <div class="panel-box">
+            <div class="cal-head">
+              <button class="btn btn-sm" onclick="shiftWeek(-7)">← 前 7 天</button>
+              <strong style="color:var(--navy);">過去七天節奏（${spanLbl}）</strong>
+              <button class="btn btn-sm" onclick="shiftWeek(7)">後 7 天 →</button>
+            </div>
+            <div class="wk-grid">${cols.join('')}</div>
+          </div>
+          <div style="font-weight:700;color:var(--navy);margin:12px 0 8px;">這七天紀錄明細（${weekLogs.length} 筆）</div>
+          ${weekLogs.length ? weekLogs.map(renderDiaryItem).join('') : '<div style="color:var(--muted);font-size:13px;padding:10px;">這七天尚無紀錄。</div>'}
+        `;
+      }
+    }
+
+    // Handwritten clipboard/notepad icon = has note; Pencil icon = edit action
+    const NOTE_PAD_SVG = `<svg class="note-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-label="有共讀筆記"><rect x="3" y="2.5" width="10" height="11.5" rx="1.5"/><path d="M6 2.5V1.8a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v.7"/><path d="M5.5 6.5h5M5.5 9.2h5M5.5 11.8h3"/></svg>`;
+    const PENCIL_SVG = `<svg class="pencil-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.6 2.4a1.6 1.6 0 0 1 2.2 2.2L5.6 12.8 2.5 13.5l.7-3.1 8.4-8z"/></svg>`;
+
+    function jumpEditLog(ev, id) {
+      if (ev) ev.stopPropagation();
+      hideNoteTip();
+      editingLogId = id;
+      renderPeriod();
+      const card = document.getElementById('logCard-' + id);
+      if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function showNoteTip(ev, id) {
+      const l = state.logs.find(x => x.id === id);
+      const tip = document.getElementById('noteTip');
+      if (!l || !l.note || !tip) return;
+      tip.innerHTML = `<div class="note-tip-hd">${esc(l.date)}・${esc(l.book)}</div><div>${esc(l.note)}</div>`;
+      tip.style.display = 'block';
+      const r = ev.currentTarget.getBoundingClientRect();
+      const tw = tip.offsetWidth, th = tip.offsetHeight;
+      let left = r.left + r.width / 2 - tw / 2;
+      left = Math.max(10, Math.min(left, window.innerWidth - tw - 10));
+      let top = r.top - th - 8;
+      if (top < 10) top = r.bottom + 8;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+    function hideNoteTip() {
+      const tip = document.getElementById('noteTip');
+      if (tip) tip.style.display = 'none';
+    }
+
+    function openYear(y) { curYear = y; setPeriod('year'); }
+    function shiftYear(d) { curYear += d; renderPeriod(); }
+    function openMonth(m) { curMonth = m; monthFilterDate = null; setPeriod('month'); }
+    function jumpDate(ds) { selectedDate = ds; curYear = parseInt(ds.slice(0,4),10); curMonth = parseInt(ds.slice(5,7),10)-1; setPeriod('month'); monthFilterDate = ds; renderPeriod(); }
+    function selectDay(ds) { selectedDate = ds; monthFilterDate = (monthFilterDate === ds) ? null : ds; renderPeriod(); }
+    function clearMonthFilter() { monthFilterDate = null; renderPeriod(); }
+    function shiftMonth(d) { curMonth += d; if (curMonth < 0) { curMonth = 11; curYear--; } if (curMonth > 11) { curMonth = 0; curYear++; } monthFilterDate = null; renderPeriod(); }
+    function shiftWeek(d) { const dt = new Date(selectedDate + 'T00:00:00'); dt.setDate(dt.getDate() + d); selectedDate = `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,'0')}-${String(dt.getDate()).padStart(2,'0')}`; renderPeriod(); }
+
+    function openBday() { document.getElementById('bdayInp').value = state.birthday || ''; document.getElementById('bdayModal').classList.add('show'); }
+    function closeBday() { document.getElementById('bdayModal').classList.remove('show'); }
+    function saveBday() { state.birthday = document.getElementById('bdayInp').value; save(); closeBday(); renderPeriod(); toast('已更新本機生日'); }
+
+    function toggleUsageGuide() {
+      const box = document.getElementById('usageGuide');
+      const btn = document.getElementById('btnUsageGuide');
+      const open = box.classList.toggle('open');
+      btn.textContent = open
+        ? '－ 收合打卡與備份教學'
+        : '＋ 打卡紀錄怎麼存？加到桌面、換手機與還原教學';
+    }
+
+    function renderBackupHint() {
+      const el = document.getElementById('backupHint');
+      if (!el) return;
+      if (!state.lastBackupAt) {
+        if (state.logs.length >= 5) {
+          el.className = 'backup-hint due';
+          el.textContent = '尚未備份過・建議每月底按「下載備份」傳給自己 LINE 一人群組';
+        } else {
+          el.className = 'backup-hint';
+          el.textContent = '紀錄只存本機瀏覽器，建議每月下載備份一次';
+        }
+        return;
+      }
+      const days = Math.floor((Date.now() - new Date(state.lastBackupAt + 'T00:00:00').getTime()) / 86400000);
+      if (days >= 30) {
+        el.className = 'backup-hint due';
+        el.textContent = `距離上次備份（${state.lastBackupAt}）已過 ${days} 天，記得按「下載備份」`;
+      } else {
+        el.className = 'backup-hint';
+        el.textContent = `上次備份：${state.lastBackupAt}`;
+      }
+    }
+
+    function exportJson() {
+      state.lastBackupAt = new Date().toISOString().slice(0, 10);
+      save();
+      renderBackupHint();
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+      a.download = `brainbites_footprint_${state.lastBackupAt}.json`; a.click();
+      toast('已下載備份檔到「下載項目」，建議傳給自己 LINE 一人群組保存');
+    }
+    function importJson(ev) {
+      const f = ev.target.files && ev.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          const p = JSON.parse(r.result);
+          if (p && Array.isArray(p.logs)) {
+            p.hiddenBookIds = Array.isArray(p.hiddenBookIds) ? p.hiddenBookIds : [];
+            p.customBooks = Array.isArray(p.customBooks) ? p.customBooks : [];
+            state = p; save(); renderAll(); toast('已還原備份');
+          }
+        } catch (e) { toast('格式錯誤'); }
+      };
+      r.readAsText(f); ev.target.value = '';
+    }
+
+    function renderAll() {
+      renderMetrics();
+      renderBackupHint();
+      renderTriDesk();
+      renderBoxes();
+      renderPeriod();
+    }
+
+    if (IS_DEMO) {
+      const b = document.getElementById('demoBanner');
+      if (b) b.classList.add('show');
+    }
+    document.getElementById('fDate').value = _initDateStr;
+    if (window.location.hash === '#footprint') switchTab('footprint');
+    renderAll();
+    if (!IS_DEMO && state.logs.length === 0) {
+      const host = document.getElementById('periodContent');
+      if (host) {
+        const hint = document.createElement('div');
+        hint.className = 'empty-demo-hint';
+        hint.innerHTML = '<span>還沒有任何共讀紀錄，從上方隨手記下第一筆吧！想先看看累積兩年的足跡範例長什麼樣子？</span><a class="btn btn-sm" style="text-decoration:none;" href="./ladder.html?demo=1#footprint">開啟範例模式預覽 &rarr;</a>';
+        host.appendChild(hint);
+      }
+    }
+  </script>
+</body>
+</html>
