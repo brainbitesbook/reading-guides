@@ -1280,7 +1280,7 @@
   <div class="wrap">
     <div class="back-home-row">
       <a class="back-home-link" href="./index.html">&larr; 回導讀總目錄（阿嚼的共讀備料櫃）</a>
-      <span style="color:var(--muted);">Updated: 2026-12-07</span>
+      <span style="color:var(--muted);">Updated: 2026-12-08</span>
     </div>
     <div class="demo-wm" id="demoWm" aria-hidden="true"></div>
     <div class="demo-float-bar" id="demoFloatBar" role="region" aria-label="範本模式提示">
@@ -1567,14 +1567,49 @@
     // Built-in curated catalog (always loaded fresh from HTML, never cached in localStorage so updates never affect user logs)
     const CATALOG_BOOKS = [
   {
-    "title": "Baby All 數科學系列（蓋世合包）",
+    "title": "1, 2, 3 to the Zoo",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
     ],
-    "setCount": 1,
+    "zh": "123到動物園",
     "id": "c1"
+  },
+  {
+    "title": "10 Button Book",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "10顆鈕扣書",
+    "id": "c2"
+  },
+  {
+    "title": "A Parade of Elephants",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "大象遊行",
+    "id": "c3"
+  },
+  {
+    "title": "Baby All 科學系列",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "children": [
+      "Where Is My Wheel?",
+      "Spinning Spirals"
+    ],
+    "zh": "我的車輪去哪了？ 旋轉的螺旋",
+    "id": "c4"
   },
   {
     "title": "Babybug 低幼英文雜誌（2022-10）",
@@ -1583,18 +1618,7 @@
     "eye": [
       "Eye 1"
     ],
-    "setCount": 1,
-    "id": "c2"
-  },
-  {
-    "title": "Brown Bear, Brown Bear, What Do You See?",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1",
-      "Eye 3"
-    ],
-    "id": "c3"
+    "id": "c5"
   },
   {
     "title": "Busy Busy Boxed 忙碌交通與場景",
@@ -1610,7 +1634,7 @@
       "Farm",
       "Site"
     ],
-    "id": "c4"
+    "id": "c6"
   },
   {
     "title": "Campbell Books: Sing and Play 唱玩韻謠",
@@ -1626,17 +1650,64 @@
       "Bedtime",
       "Playtime Rhymes"
     ],
-    "id": "c5"
+    "id": "c7"
   },
   {
-    "title": "Child's Play 經典童謠洞洞書系列",
+    "title": "Child's Play 經典童謠洞洞書",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
     ],
-    "setCount": 11,
-    "id": "c6"
+    "setCount": 9,
+    "children": [
+      "Old MacDonald Had a Farm",
+      "This Is the House That Jack Built",
+      "Little Miss Muffet",
+      "She'll Be Coming Round the Mountain",
+      "There Was an Old Lady Who Swallowed the Sea",
+      "Five Enormous Dinosaurs",
+      "Itsy Bitsy Spider",
+      "Twinkle, Twinkle, Little Star",
+      "Hey Diddle Diddle!"
+    ],
+    "zh": "王老先生有塊地 傑克蓋的房子 小瑪菲特小姐 她將繞過山丘來 吞下大海的老奶奶 五隻大恐龍 小小蜘蛛 一閃一閃亮晶晶 嘿！滴滴答答",
+    "id": "c8"
+  },
+  {
+    "title": "Color Zoo",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "彩色動物園",
+    "id": "c9"
+  },
+  {
+    "title": "Count-and-Sing 數數兒歌繪本",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "setCount": 2,
+    "children": [
+      "The Ants Go Marching",
+      "Five Green and Speckled Frogs"
+    ],
+    "zh": "螞蟻齊步走 五隻綠色斑點青蛙",
+    "id": "c10"
+  },
+  {
+    "title": "Dear Zoo",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "親愛的動物園",
+    "id": "c11"
   },
   {
     "title": "Dinosaur Rap",
@@ -1645,24 +1716,24 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c7"
+    "id": "c12"
   },
   {
-    "title": "DK 1000 Useful Words",
-    "ear": "Ear 1",
-    "sub": "3+ / 6+",
-    "eye": [
-      "Eye 1"
-    ],
-    "id": "c8"
-  },
-  {
-    "title": "Eric Carle 棕熊四冊盒裝",
+    "title": "Does a Kangaroo Have a Mother, Too?",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
-      "Eye 1",
-      "Eye 3"
+      "Eye 1"
+    ],
+    "zh": "袋鼠也有媽媽嗎？",
+    "id": "c13"
+  },
+  {
+    "title": "Eric Carle 棕熊四冊",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
     ],
     "setCount": 4,
     "children": [
@@ -1671,40 +1742,25 @@
       "Panda Bear, Panda Bear, What Do You See?",
       "Baby Bear, Baby Bear, What Do You See?"
     ],
-    "id": "c9"
+    "zh": "棕熊、棕熊，你在看什麼？ 北極熊、北極熊，你聽到什麼？ 熊貓、熊貓，你在看什麼？ 小熊、小熊，你在看什麼？",
+    "id": "c14"
   },
   {
-    "title": "Eric Carle 經典昆蟲與身體律動系列",
+    "title": "Eric Carle 經典昆蟲系列",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
-      "Eye 1",
-      "Eye 3"
+      "Eye 1"
     ],
-    "setCount": 8,
+    "setCount": 4,
     "children": [
       "The Very Hungry Caterpillar",
       "The Very Busy Spider",
       "The Very Quiet Cricket",
-      "The Very Lonely Firefly",
-      "From Head to Toe"
+      "The Very Lonely Firefly"
     ],
-    "id": "c10"
-  },
-  {
-    "title": "Eric Carle 經典點讀繪本",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1",
-      "Eye 3"
-    ],
-    "setCount": 2,
-    "children": [
-      "Today Is Monday",
-      "Does a Kangaroo Have a Mother, Too?"
-    ],
-    "id": "c11"
+    "zh": "好餓的毛毛蟲 好忙的蜘蛛 好安靜的蟋蟀 好寂寞的螢火蟲",
+    "id": "c15"
   },
   {
     "title": "Forward Phonics (30冊 + CVC Cards)",
@@ -1713,49 +1769,17 @@
     "eye": [
       "Eye 2"
     ],
-    "id": "c12"
+    "id": "c16"
   },
   {
-    "title": "Jane Foster's 互動硬頁操作書 第二輯",
+    "title": "From Head to Toe",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
     ],
-    "setCount": 2,
-    "id": "c13"
-  },
-  {
-    "title": "JY Books 經典唱謠繪本",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1",
-      "Eye 3"
-    ],
-    "setCount": 3,
-    "children": [
-      "Cows in the Kitchen",
-      "Up, Up, Up",
-      "A Hole in the Bottom of the Sea"
-    ],
-    "id": "c14"
-  },
-  {
-    "title": "KidsRead 經典英文認知與韻文",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 4,
-    "children": [
-      "A Parade of Elephants",
-      "Color Zoo",
-      "Splish, Splash, Ducky!",
-      "10 Button Book"
-    ],
-    "id": "c15"
+    "zh": "從頭動到腳",
+    "id": "c17"
   },
   {
     "title": "Linda Bleck 交通翻翻書",
@@ -1769,17 +1793,17 @@
       "What's in My Train",
       "Truck"
     ],
-    "id": "c16"
+    "id": "c18"
   },
   {
-    "title": "Listen, Read and Learn (Grade K)",
+    "title": "Listen, Read and Learn (Grade K) — 童謠韻文",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
     ],
     "setCount": 17,
-    "id": "c17"
+    "id": "c19"
   },
   {
     "title": "Little Tiger 擬聲詞低幼",
@@ -1795,7 +1819,7 @@
       "Splish Splash",
       "Twit Twoo"
     ],
-    "id": "c18"
+    "id": "c20"
   },
   {
     "title": "Llama Llama 低幼生活厚紙板",
@@ -1806,10 +1830,13 @@
     ],
     "setCount": 4,
     "children": [
-      "Nighty-Night",
-      "Wakey-Wake"
+      "Llama Llama Wakey-Wake",
+      "Llama Llama Zippity-Zoom",
+      "Llama Llama Hoppity-Hop",
+      "Llama Llama Nighty-Night"
     ],
-    "id": "c19"
+    "zh": "羊駝拉瑪：早上好 羊駝拉瑪：真好玩 羊駝拉瑪：跳一跳 羊駝拉瑪：晚安",
+    "id": "c21"
   },
   {
     "title": "Maisy's Christmas Tree",
@@ -1818,17 +1845,7 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c20"
-  },
-  {
-    "title": "Math Songs 數學兒歌繪本 2 冊",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 2,
-    "id": "c21"
+    "id": "c22"
   },
   {
     "title": "My First Toolbox",
@@ -1837,25 +1854,21 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c22"
-  },
-  {
-    "title": "My First Word Book",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
     "id": "c23"
   },
   {
-    "title": "Peek-A-Boo 低幼詞彙與生活 2 冊",
+    "title": "Nosy Crow: Sing Along with Me!",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
     ],
     "setCount": 2,
+    "children": [
+      "Sing Along with Me!: Happy Birthday",
+      "Sing Along with Me!: Sleeping Bunnies"
+    ],
+    "zh": "生日快樂（Nosy Crow 推拉硬頁書） 睡覺的小兔子（Nosy Crow 推拉硬頁書）",
     "id": "c24"
   },
   {
@@ -1867,19 +1880,15 @@
     ],
     "setCount": 6,
     "children": [
+      "What Is Black and White?",
+      "Flutter by, Butterfly",
       "Beep Beep",
+      "Run, Mouse, Run!",
+      "Strawberries Are Red",
       "Choo Choo"
     ],
+    "zh": "什麼是黑白的？ 翩翩飛舞吧，蝴蝶 嗶嗶，小汽車 快跑，小老鼠！ 草莓是紅色的 嘟嘟，小火車",
     "id": "c25"
-  },
-  {
-    "title": "Phonics (Reading Roots UK)",
-    "ear": "Ear 1",
-    "sub": "3+ / 6+",
-    "eye": [
-      "Eye 2"
-    ],
-    "id": "c26"
   },
   {
     "title": "Q-Play Songs & Keyboard Book（主題兒歌／琴鍵書）",
@@ -1889,6 +1898,16 @@
       "Eye 1"
     ],
     "zh": "Q-Play 兒歌書",
+    "id": "c26"
+  },
+  {
+    "title": "Red Light, Green Light",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "紅燈，綠燈",
     "id": "c27"
   },
   {
@@ -1899,26 +1918,6 @@
       "Eye 1"
     ],
     "id": "c28"
-  },
-  {
-    "title": "Sing With Me 01",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 1,
-    "id": "c29"
-  },
-  {
-    "title": "Sing With Me 02",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 1,
-    "id": "c30"
   },
   {
     "title": "Songbirds Phonics（Stage 1–2）",
@@ -1942,6 +1941,26 @@
       "Top Cat",
       "Zak and the Vet"
     ],
+    "id": "c29"
+  },
+  {
+    "title": "Splish, Splash, Ducky!",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "啪嗒啪嗒小鴨子",
+    "id": "c30"
+  },
+  {
+    "title": "Spot's Hide-and-Seek",
+    "ear": "Ear 1",
+    "sub": "0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "zh": "小波玩躲貓貓",
     "id": "c31"
   },
   {
@@ -1954,33 +1973,14 @@
     "id": "c32"
   },
   {
-    "title": "The Gruffalo Song and Other Songs",
+    "title": "Ten in the Bed",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
     ],
-    "setCount": 18,
+    "zh": "十個小朋友在床上",
     "id": "c33"
-  },
-  {
-    "title": "The Kiboomers 英文童謠唱學專輯",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 6,
-    "id": "c34"
-  },
-  {
-    "title": "The Lion King",
-    "ear": "Ear 1",
-    "sub": "3+ / 6+",
-    "eye": [
-      "Eye 1"
-    ],
-    "id": "c35"
   },
   {
     "title": "The Napping House",
@@ -1990,27 +1990,17 @@
       "Eye 1",
       "Eye 3"
     ],
-    "id": "c36"
+    "id": "c34"
   },
   {
-    "title": "The Very Busy Spider",
+    "title": "Today Is Monday",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
-      "Eye 1",
-      "Eye 3"
+      "Eye 1"
     ],
-    "id": "c37"
-  },
-  {
-    "title": "The Very Hungry Caterpillar",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1",
-      "Eye 3"
-    ],
-    "id": "c38"
+    "zh": "今天是星期一",
+    "id": "c35"
   },
   {
     "title": "Waterford Early Reading Program",
@@ -2020,22 +2010,7 @@
       "Eye 2"
     ],
     "setCount": 2,
-    "id": "c39"
-  },
-  {
-    "title": "WWTL 低幼互動認知",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 3,
-    "children": [
-      "Peekaboo",
-      "What Do You Wear",
-      "Wiggle"
-    ],
-    "id": "c40"
+    "id": "c36"
   },
   {
     "title": "Yoga Adventure",
@@ -2044,31 +2019,23 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c41"
+    "id": "c37"
   },
   {
-    "title": "中英雙語 A-Z 字母單字饒舌兒歌（全輯＋26 字母單軌）",
+    "title": "五味太郎（Taro Gomi）互動硬頁書",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
     ],
-    "setCount": 27,
-    "id": "c42"
-  },
-  {
-    "title": "單曲精選 (點讀小卡)",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 2,
+    "setCount": 3,
     "children": [
-      "One More Time",
-      "Out for a Walk"
+      "Peekaboo!",
+      "Wiggle!",
+      "What Do You Wear?"
     ],
-    "id": "c43"
+    "zh": "五味太郎：躲貓貓 五味太郎：扭一扭 五味太郎：你穿什麼呢？",
+    "id": "c38"
   },
   {
     "title": "彩虹兔 Sing Along 歡唱童謠第一輯",
@@ -2078,98 +2045,45 @@
       "Eye 1"
     ],
     "setCount": 12,
-    "id": "c44"
-  },
-  {
-    "title": "彩虹兔 Sing Along 歡唱童謠第二輯（含琴鍵卡／貼紙／異形書）",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 18,
-    "id": "c45"
-  },
-  {
-    "title": "毛毛蟲點讀互動教具（餐墊／熱狗攤／動物拼圖／童謠卡）",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 4,
     "children": [
-      "餐墊",
-      "熱狗攤",
-      "動物拼圖",
-      "童謠卡"
+      "A Sailor Went to Sea",
+      "What's in the Sea?",
+      "Row, Row, Row Your Boat",
+      "Watch Me Go!",
+      "Zoom, Zoom, Zoom! We're Going to the Moon",
+      "Here We Go!",
+      "If You're Happy and You Know It",
+      "We Are Happy",
+      "Open, Shut Them",
+      "BIG and Small",
+      "Sleeping Bunnies",
+      "Wake Up, Bunnies!"
     ],
-    "id": "c46"
+    "id": "c39"
   },
   {
-    "title": "經典低幼互動翻翻與韻文繪本",
+    "title": "彩虹兔 Sing Along 歡唱童謠第二輯",
     "ear": "Ear 1",
     "sub": "0+ / 3+",
     "eye": [
       "Eye 1"
-    ],
-    "setCount": 4,
-    "children": [
-      "Dear Zoo",
-      "Spot",
-      "Red Light, Green Light",
-      "Ten in the Bed"
-    ],
-    "id": "c47"
-  },
-  {
-    "title": "英文兒歌單曲 2 首（Happy Birthday / Sleeping Bunnies）",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 2,
-    "children": [
-      "Happy Birthday",
-      "Sleeping Bunnies"
-    ],
-    "id": "c48"
-  },
-  {
-    "title": "蓋世小怪獸內建英文互動兒歌（3 首）",
-    "ear": "Ear 1",
-    "sub": "0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 3,
-    "id": "c49"
-  },
-  {
-    "title": "All Aboard Reading 分級讀本",
-    "ear": "Ear 2",
-    "sub": "Ear 2-前｜3+",
-    "eye": [
-      "Eye 2",
-      "Eye 3"
     ],
     "setCount": 12,
     "children": [
-      "Benny's Big Bubble",
-      "Otto the Cat"
+      "The Itsy Bitsy Spider (彩虹兔版)",
+      "Go, Spider, Go!",
+      "The Wheels on the Bus",
+      "Vroom! Vroom! Vroom!",
+      "I Am the Music Man",
+      "Listen to My Music",
+      "Old MacDonald Had a Farm (彩虹兔版)",
+      "Farm Friends",
+      "Hickory Dickory Dock",
+      "Crash! Bang! Boom!",
+      "Three Little Monkeys",
+      "Time for Bed (彩虹兔版)"
     ],
-    "id": "c50"
-  },
-  {
-    "title": "Baby All 物理與藝術系列（蓋世合包）",
-    "ear": "Ear 2",
-    "sub": "Ear 2-前｜3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 1,
-    "id": "c51"
+    "id": "c40"
   },
   {
     "title": "Baby University: Newtonian Physics",
@@ -2178,7 +2092,7 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c52"
+    "id": "c41"
   },
   {
     "title": "Baby University: Quantum Physics",
@@ -2187,7 +2101,7 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c53"
+    "id": "c42"
   },
   {
     "title": "Betty Goes Bananas",
@@ -2196,18 +2110,23 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c54"
+    "id": "c43"
   },
   {
-    "title": "Diggersaurs 恐龍工程車系列 3 冊",
+    "title": "Diggersaurs 恐龍工程車系列",
     "ear": "Ear 2",
     "sub": "Ear 2-前｜3+",
     "eye": [
-      "Eye 1",
       "Eye 3"
     ],
     "setCount": 3,
-    "id": "c55"
+    "children": [
+      "Diggersaurs",
+      "Diggersaurs Explore",
+      "Diggersaurs Mission to Mars"
+    ],
+    "zh": "恐龍大變身：工程龍大集合 恐龍大變身：工程龍尋寶去 恐龍大變身：工程龍上火星",
+    "id": "c44"
   },
   {
     "title": "Don't Do That!",
@@ -2216,16 +2135,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c56"
-  },
-  {
-    "title": "Dusty the Digger",
-    "ear": "Ear 2",
-    "sub": "Ear 2-前｜0+ / 3+",
-    "eye": [
-      "Eye 3"
-    ],
-    "id": "c57"
+    "id": "c45"
   },
   {
     "title": "Giggle",
@@ -2234,26 +2144,17 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c58"
+    "id": "c46"
   },
   {
-    "title": "Go Fish",
-    "ear": "Ear 2",
-    "sub": "Ear 2-前｜3+",
-    "eye": [
-      "Eye 3"
-    ],
-    "id": "c59"
-  },
-  {
-    "title": "Highlights Hidden Pictures Playscenes 2",
+    "title": "Highlights Hidden Pictures 生活場景找找互動書（2冊）",
     "ear": "Ear 2",
     "sub": "Ear 2-前｜3+ / 6+",
     "eye": [
       "Eye 1"
     ],
-    "setCount": 3,
-    "id": "c60"
+    "setCount": 2,
+    "id": "c47"
   },
   {
     "title": "Little Tiger 情緒安撫",
@@ -2269,7 +2170,7 @@
       "Happy Bunny",
       "Scaredy Pup"
     ],
-    "id": "c61"
+    "id": "c48"
   },
   {
     "title": "Maisy 小鼠波波奇妙旅行家 黃盒",
@@ -2280,7 +2181,7 @@
     ],
     "setCount": 6,
     "children": [
-      "Maisy Likes Driving（黃盒第6冊待核對）",
+      "Maisy Likes Driving",
       "Maisy's Boat",
       "Maisy's Bus",
       "Maisy's Plane",
@@ -2288,7 +2189,7 @@
       "Maisy's Train"
     ],
     "zh": "波波愛開車 波波的船 波波的公車 波波的飛機 波波的賽車 波波的火車",
-    "id": "c62"
+    "id": "c49"
   },
   {
     "title": "Maisy 小鼠波波趣味交通工具 綠盒",
@@ -2307,7 +2208,7 @@
       "Maisy's Tractor"
     ],
     "zh": "波波的救護車 波波的挖土機 波波的消防車 波波的資源回收車 波波的火箭 波波的拖拉機",
-    "id": "c63"
+    "id": "c50"
   },
   {
     "title": "Monsters Come Out Tonight!: A Halloween Lift-the-Flap Book",
@@ -2316,7 +2217,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c64"
+    "id": "c51"
   },
   {
     "title": "My Grandma is Wonderful",
@@ -2326,38 +2227,23 @@
       "Eye 3"
     ],
     "zh": "我的奶奶真棒",
-    "id": "c65"
+    "id": "c52"
   },
   {
-    "title": "National Geographic Kids 硬頁科普 第二輯",
+    "title": "Nee Naw and Friends",
     "ear": "Ear 2",
-    "sub": "Ear 2-前｜0+ / 3+",
-    "eye": [
-      "Eye 1",
-      "Eye 3"
-    ],
-    "setCount": 5,
-    "children": [
-      "5冊：Animals On the Go",
-      "Insects",
-      "Dinosaurs"
-    ],
-    "id": "c66"
-  },
-  {
-    "title": "Nee Naw and Friends 消防車唱遊系列",
-    "ear": "Ear 2",
-    "sub": "Ear 2-前｜0+ / 3+",
+    "sub": "Ear 2-前｜3+",
     "eye": [
       "Eye 3"
     ],
     "setCount": 3,
     "children": [
-      "The Little Fire Engine",
-      "Granny's Cow Ploppy",
-      "School Picnic"
+      "Nee Naw the Little Fire Engine",
+      "Nee Naw and the Cowtastrophe",
+      "Dusty the Digger"
     ],
-    "id": "c67"
+    "zh": "小小消防車 Nee Naw 消防車 Nee Naw 與乳牛大危機 挖土機 Dusty",
+    "id": "c53"
   },
   {
     "title": "Old Hat",
@@ -2366,7 +2252,16 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c68"
+    "id": "c54"
+  },
+  {
+    "title": "Once Upon a Potty (Boy)",
+    "ear": "Ear 2",
+    "sub": "Ear 2-前｜0+ / 3+",
+    "eye": [
+      "Eye 1"
+    ],
+    "id": "c55"
   },
   {
     "title": "Search and Find: Christmas",
@@ -2375,7 +2270,7 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c69"
+    "id": "c56"
   },
   {
     "title": "Songbirds Phonics（Stage 3–4）",
@@ -2399,7 +2294,7 @@
       "The Trunk and the Skunk",
       "The Wrong Kind of Knight"
     ],
-    "id": "c70"
+    "id": "c57"
   },
   {
     "title": "Ten Things I Can Do to Help My World",
@@ -2409,7 +2304,7 @@
       "Eye 3"
     ],
     "zh": "10件我能為世界做的事情",
-    "id": "c71"
+    "id": "c58"
   },
   {
     "title": "The Cat and the Rat and the Hat",
@@ -2419,7 +2314,7 @@
       "Eye 2"
     ],
     "guideSlug": "the-cat-and-the-rat-and-the-hat.html",
-    "id": "c72"
+    "id": "c59"
   },
   {
     "title": "The Duck Never Blinks",
@@ -2428,7 +2323,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c73"
+    "id": "c60"
   },
   {
     "title": "They All Saw a Cat",
@@ -2437,7 +2332,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c74"
+    "id": "c61"
   },
   {
     "title": "What's in the Witch's Kitchen?",
@@ -2446,7 +2341,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c75"
+    "id": "c62"
   },
   {
     "title": "彩虹兔 Q-Play 奇問妙想國",
@@ -2470,29 +2365,61 @@
       "Why is her name Monster?"
     ],
     "zh": "我們到了嗎？ 我可以要這個嗎？ 我可以帶我的球嗎？ 你洗手了嗎？ 這個好吃嗎？ Q-Play 問答書 你搭了什麼？ 你的包包裡有什麼？ 那是什麼聲音？ 輪到誰了？ 為什麼她的名字叫小怪物？",
-    "id": "c76"
+    "id": "c63"
   },
   {
-    "title": "彩虹兔・W-Play 詞彙妙趣國",
+    "title": "彩虹兔 W-Play 詞彙妙趣國",
     "ear": "Ear 2",
     "sub": "Ear 2-前｜3+",
     "eye": [
-      "Eye 1",
       "Eye 3"
     ],
-    "setCount": 29,
-    "id": "c77"
+    "setCount": 16,
+    "children": [
+      "Gyuri the Police Officer",
+      "Leo the Delivery Man",
+      "Ducky the Chef",
+      "Bella the Doctor",
+      "Jojo the Fisherman",
+      "Teeny the Singer",
+      "Leo the Farmer",
+      "Jojo the Repairman",
+      "Gyuri the Firefighter",
+      "Ducky the Photographer",
+      "Jojo the Camper",
+      "Gyuri and His Band",
+      "Colors, Numbers, and Shapes",
+      "About Me",
+      "My House",
+      "Around Me"
+    ],
+    "zh": "古力當警察 里歐當快遞員 鴨鴨當廚師 貝拉當醫生 喬喬當漁夫 蒂妮當歌手 里歐當農夫 喬喬當修理工 古力當消防員 鴨鴨當攝影師 喬喬去露營 古力與他的樂團 顏色、數字、形狀翻翻書 自我認知轉盤書 手電筒單字認知書 場景認知拼圖地板書",
+    "id": "c64"
   },
   {
     "title": "彩虹兔・古力小超人",
     "ear": "Ear 2",
     "sub": "Ear 2-前｜3+",
     "eye": [
-      "Eye 1",
       "Eye 3"
     ],
-    "setCount": 11,
-    "id": "c78"
+    "setCount": 12,
+    "children": [
+      "Hello",
+      "Wake Up",
+      "Scrub, Scrub, Scrub",
+      "Hide and Seek",
+      "Pat, Pat, Pat",
+      "Ready, Go!",
+      "The Birthday Party",
+      "Yum",
+      "Go Away, Shadow",
+      "Follow Me",
+      "Rainy Day",
+      "Who Are You?"
+    ],
+    "zh": "古力小超人 #01：打招呼 古力小超人 #02：喚醒冬眠的動物 古力小超人 #03：洗澡嬉戲 古力小超人 #04：玩捉迷藏 古力小超人 #05：堆沙堡 古力小超人 #06：騎車比賽 古力小超人 #07：準備生日派對 古力小超人 #08：採摘果實 古力小超人 #09：夜晚露營 古力小超人 #10：尋找腳印 古力小超人 #11：下雨天玩水 古力小超人 #12：玩換裝遊戲",
+    "id": "c65"
   },
   {
     "title": "心智麥田",
@@ -2524,16 +2451,7 @@
       "You Are Too Much"
     ],
     "zh": "一種氣味 一種觸覺 每個人都很棒 寶寶的旅行 我要選 再要一個新玩具 大象屯屯 我們在一起才完整 哪個球更好? 大象，你太大了",
-    "id": "c79"
-  },
-  {
-    "title": "我的小馬桶_男生",
-    "ear": "Ear 2",
-    "sub": "Ear 2-前｜0+ / 3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "id": "c80"
+    "id": "c66"
   },
   {
     "title": "A Color of His Own",
@@ -2542,7 +2460,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c81"
+    "id": "c67"
   },
   {
     "title": "Bored Bill",
@@ -2551,7 +2469,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c82"
+    "id": "c68"
   },
   {
     "title": "Campbell Books: First Stories 推拉硬頁童話",
@@ -2568,7 +2486,7 @@
       "Puss in Boots",
       "Ugly Duckling"
     ],
-    "id": "c83"
+    "id": "c69"
   },
   {
     "title": "Goodnight Already!",
@@ -2577,7 +2495,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c84"
+    "id": "c70"
   },
   {
     "title": "Guess How Much I Love You",
@@ -2586,21 +2504,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c85"
-  },
-  {
-    "title": "Hey You! & Colin the Chameleon",
-    "ear": "Ear 2",
-    "sub": "Ear 2-中｜3+",
-    "eye": [
-      "Eye 3"
-    ],
-    "setCount": 2,
-    "children": [
-      "Hey You!",
-      "Colin the Chameleon"
-    ],
-    "id": "c86"
+    "id": "c71"
   },
   {
     "title": "I Really Want to Shout",
@@ -2609,7 +2513,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c87"
+    "id": "c72"
   },
   {
     "title": "I Want My Hat Back",
@@ -2618,34 +2522,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c88"
-  },
-  {
-    "title": "Little Tiger 英國小老虎系列",
-    "ear": "Ear 2",
-    "sub": "Ear 2-中｜3+",
-    "eye": [
-      "Eye 3"
-    ],
-    "setCount": 9,
-    "children": [
-      "Set1",
-      "12",
-      "17",
-      "39",
-      "59 共 9 冊"
-    ],
-    "id": "c89"
-  },
-  {
-    "title": "MINI POPS 立體童話劇場",
-    "ear": "Ear 2",
-    "sub": "Ear 2-中｜3+",
-    "eye": [
-      "Eye 1"
-    ],
-    "setCount": 8,
-    "id": "c90"
+    "id": "c73"
   },
   {
     "title": "Owl Babies",
@@ -2654,7 +2531,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c91"
+    "id": "c74"
   },
   {
     "title": "Peppa Pig: Birthday Book",
@@ -2663,12 +2540,7 @@
     "eye": [
       "Eye 3"
     ],
-    "setCount": 2,
-    "children": [
-      "Birthday Book",
-      "Peppa Goes to Hospital"
-    ],
-    "id": "c92"
+    "id": "c75"
   },
   {
     "title": "Peppa Pig: Peppa Goes to Hospital",
@@ -2677,12 +2549,7 @@
     "eye": [
       "Eye 3"
     ],
-    "setCount": 2,
-    "children": [
-      "Birthday Book",
-      "Peppa Goes to Hospital"
-    ],
-    "id": "c93"
+    "id": "c76"
   },
   {
     "title": "Pigeon 鴿子系列",
@@ -2701,7 +2568,7 @@
       "The Pigeon Needs a Bath",
       "The Pigeon Has to Go to School"
     ],
-    "id": "c94"
+    "id": "c77"
   },
   {
     "title": "Piss Piss Poop Poop",
@@ -2733,7 +2600,7 @@
       "The Hide and Seek Queen",
       "The Germ Family Finds a New Home"
     ],
-    "id": "c95"
+    "id": "c78"
   },
   {
     "title": "Ross Burach 幽默繪本",
@@ -2749,7 +2616,7 @@
       "Truck Full of Ducks"
     ],
     "zh": "永不放棄的小蝴蝶 沒耐心的毛毛蟲 滿載鴨子的卡車",
-    "id": "c96"
+    "id": "c79"
   },
   {
     "title": "Songbirds Phonics（Stage 5）",
@@ -2768,7 +2635,7 @@
       "The Upside-down Browns",
       "Usman's Books"
     ],
-    "id": "c97"
+    "id": "c80"
   },
   {
     "title": "Songbirds Phonics（Stage 6）",
@@ -2786,7 +2653,7 @@
       "The Deer and the Earwig",
       "Where Were You, Bert?"
     ],
-    "id": "c98"
+    "id": "c81"
   },
   {
     "title": "The Wall in the Middle of the Book",
@@ -2795,7 +2662,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c99"
+    "id": "c82"
   },
   {
     "title": "This Is Not My Hat",
@@ -2804,7 +2671,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c100"
+    "id": "c83"
   },
   {
     "title": "Tuck Me In!",
@@ -2813,7 +2680,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c101"
+    "id": "c84"
   },
   {
     "title": "Where Are You, Eddie?",
@@ -2822,7 +2689,7 @@
     "eye": [
       "Eye 3"
     ],
-    "id": "c102"
+    "id": "c85"
   },
   {
     "title": "地球寶寶晚安",
@@ -2831,7 +2698,7 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c103"
+    "id": "c86"
   },
   {
     "title": "心智麥田",
@@ -2871,16 +2738,7 @@
       "Yippeezoo"
     ],
     "zh": "美味蟲蟲 雪人的溫暖擁抱 放輕鬆，庫珀 熊會在樹林裡大便嗎? 這樣公平嗎 跳舞吧！ 被打擾的寄居蟹 叢林魔髮師 別動我的香腸 我就是我 無所不知的貓頭鷹 小豌豆 小豌豆畫畫學校 小豌豆大冒險 一小時有多長？ 擠不下啦 慢慢來，小猴子 鴕鳥艾迪的飛行課 泰迪的新花園 小兔之家 女巫格麗滋的鼻子 開心動物園",
-    "id": "c104"
-  },
-  {
-    "title": "晚安故事盒（澳洲三本）",
-    "ear": "Ear 2",
-    "sub": "Ear 2-中｜0+ / 3+",
-    "eye": [
-      "Eye 3"
-    ],
-    "id": "c105"
+    "id": "c87"
   },
   {
     "title": "All About Diversity",
@@ -2889,7 +2747,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c106"
+    "id": "c88"
   },
   {
     "title": "All About Feelings",
@@ -2898,7 +2756,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c107"
+    "id": "c89"
   },
   {
     "title": "Amazing Machines",
@@ -2920,47 +2778,29 @@
       "Tough Trucks",
       "Tremendous Tractors"
     ],
-    "id": "c108"
+    "id": "c90"
   },
   {
-    "title": "Craig Smith 搞笑押韻系列",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+ / 6+",
-    "eye": [
-      "Eye 4"
-    ],
-    "setCount": 7,
-    "children": [
-      "The Wonky Donkey",
-      "Dinky Donkey"
-    ],
-    "id": "c109"
-  },
-  {
-    "title": "Cranky Bear and Friends 系列",
+    "title": "Child's Play 韻文大師 Audrey Wood",
     "ear": "Ear 2",
     "sub": "Ear 2-後｜3+",
     "eye": [
-      "Eye 3",
       "Eye 4"
     ],
-    "setCount": 4,
+    "setCount": 9,
     "children": [
-      "4冊：Brave",
-      "Cranky",
-      "Hungry",
-      "Noisy Bear"
+      "Balloonia",
+      "Scaredy Cats",
+      "Tooth Fairy",
+      "Presto Change-O",
+      "Magic Shoelaces",
+      "The Princess and the Dragon",
+      "Twenty-Four Robbers",
+      "Quick as a Cricket",
+      "The Little Mouse, the Red Ripe Strawberry, and the Big Hungry Bear"
     ],
-    "id": "c110"
-  },
-  {
-    "title": "DK 1000 Words: Nature",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+ / 6+",
-    "eye": [
-      "Eye 1"
-    ],
-    "id": "c111"
+    "zh": "氣球國度 膽小貓 牙仙子 變變變魔術 神奇鞋帶 公主與龍 二十四個強盜 像蟋蟀一樣快 小老鼠、紅熟的大草莓和大餓熊",
+    "id": "c91"
   },
   {
     "title": "DK 1000 Words: Science",
@@ -2969,18 +2809,7 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c112"
-  },
-  {
-    "title": "Do Not Open This Book Series",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+ / 6+",
-    "eye": [
-      "Eye 3",
-      "Eye 4"
-    ],
-    "setCount": 8,
-    "id": "c113"
+    "id": "c92"
   },
   {
     "title": "Experiences Matter",
@@ -3004,7 +2833,7 @@
       "Rhino Makes a Friend",
       "Turtle Moves House"
     ],
-    "id": "c114"
+    "id": "c93"
   },
   {
     "title": "Explore My World 國家地理兒童科普 第一輯",
@@ -3014,22 +2843,18 @@
       "Eye 4"
     ],
     "setCount": 6,
-    "id": "c115"
+    "id": "c94"
   },
   {
-    "title": "Flip-Up Fairy Tales 經典翻翻童話",
+    "title": "Fun-tastic Animals: Special Vehicles",
     "ear": "Ear 2",
     "sub": "Ear 2-後｜3+ / 6+",
     "eye": [
       "Eye 4"
     ],
-    "setCount": 8,
-    "children": [
-      "國王的新衣",
-      "鞋匠與精靈",
-      "穿靴子的貓"
-    ],
-    "id": "c116"
+    "zh": "趣讀科普：特種車輛（6冊）",
+    "setCount": 6,
+    "id": "c95"
   },
   {
     "title": "Highlights High Five 英文雜誌（18 期合輯）",
@@ -3040,7 +2865,7 @@
       "Eye 4"
     ],
     "setCount": 18,
-    "id": "c117"
+    "id": "c96"
   },
   {
     "title": "Joseph Had a Little Overcoat",
@@ -3050,41 +2875,38 @@
       "Eye 3",
       "Eye 4"
     ],
-    "id": "c118"
+    "id": "c97"
   },
   {
-    "title": "Listen, Read and Learn (Grade K)",
+    "title": "Listen, Read and Learn (Grade K) — 經典童話",
     "ear": "Ear 2",
     "sub": "Ear 2-後｜3+",
     "eye": [
       "Eye 4"
     ],
     "setCount": 5,
-    "id": "c119"
+    "id": "c98"
   },
   {
-    "title": "Llama Llama 羊駝拉瑪情商故事繪本",
+    "title": "Llama Llama Library",
     "ear": "Ear 2",
     "sub": "Ear 2-後｜3+",
     "eye": [
-      "Eye 3",
       "Eye 4"
     ],
     "setCount": 8,
     "children": [
-      "Red Pajama",
-      "Time to Share"
+      "Llama Llama Red Pajama",
+      "Llama Llama Mad at Mama",
+      "Llama Llama Misses Mama",
+      "Llama Llama Home with Mama",
+      "Llama Llama Holiday Drama",
+      "Llama Llama Time to Share",
+      "Llama Llama and the Bully Goat",
+      "Llama Llama Gram and Grandpa"
     ],
-    "id": "c120"
-  },
-  {
-    "title": "My First Atlas of the World",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+ / 6+",
-    "eye": [
-      "Eye 1"
-    ],
-    "id": "c121"
+    "zh": "穿紅睡衣的拉瑪 拉瑪生媽媽的氣 拉瑪想媽媽 拉瑪生病了 拉瑪的假日劇 拉瑪的分享時刻 拉瑪和山羊小霸王 拉瑪在外公外婆家",
+    "id": "c99"
   },
   {
     "title": "My First Discoveries 雙語科普繪本 第一輯",
@@ -3094,7 +2916,7 @@
       "Eye 4"
     ],
     "setCount": 6,
-    "id": "c122"
+    "id": "c100"
   },
   {
     "title": "My Picture Atlas",
@@ -3103,7 +2925,7 @@
     "eye": [
       "Eye 1"
     ],
-    "id": "c123"
+    "id": "c101"
   },
   {
     "title": "Parachute",
@@ -3113,7 +2935,7 @@
       "Eye 4"
     ],
     "zh": "降落傘",
-    "id": "c124"
+    "id": "c102"
   },
   {
     "title": "Space (Spotlight Discovery Cardboard Torch)",
@@ -3122,16 +2944,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c125"
-  },
-  {
-    "title": "Special Vehicles",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+ / 6+",
-    "eye": [
-      "Eye 4"
-    ],
-    "id": "c126"
+    "id": "c103"
   },
   {
     "title": "Telling Stories Wrong",
@@ -3140,7 +2953,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c127"
+    "id": "c104"
   },
   {
     "title": "The Color Monster Goes to School",
@@ -3150,7 +2963,7 @@
       "Eye 3",
       "Eye 4"
     ],
-    "id": "c128"
+    "id": "c105"
   },
   {
     "title": "Water",
@@ -3159,7 +2972,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c129"
+    "id": "c106"
   },
   {
     "title": "Wilfred & Olbert",
@@ -3173,7 +2986,7 @@
       "Wilfred & Olbert's Epic Prehistoric Adventure",
       "Wilfred and Olbert's Totally Wild Chase"
     ],
-    "id": "c130"
+    "id": "c107"
   },
   {
     "title": "外星人看地球科普分級",
@@ -3188,21 +3001,7 @@
       "An Alien's Guide: Wings and Wheels"
     ],
     "zh": "昆蟲與小生物 交通工具",
-    "id": "c131"
-  },
-  {
-    "title": "小小書蟲俱樂部 雙語繪本 第二輯",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+ / 6+",
-    "eye": [
-      "Eye 4"
-    ],
-    "setCount": 3,
-    "children": [
-      "恐龍",
-      "石頭＋點讀小卡"
-    ],
-    "id": "c132"
+    "id": "c108"
   },
   {
     "title": "心智麥田",
@@ -3252,27 +3051,8 @@
       "Why Won't You Flower?",
       "Yesterday, When I Was a Baby"
     ],
-    "zh": "是誰捅了兔子窩 錨定之心 亞瑟的猜想 電線上的鳥 逃離羊群的羊 青蛙日 巨人喬治 你聽說了嗎？ 夜深人靜時 創造之日 莎莎的夜晚大冒險 尋找利奧 集市的一天 龜瑪塔 小蟲蟲大哲學 神秘的鄰居 捉迷藏的高山 別割草啦，歐文！ 謝謝你，鄰居 大象的演奏夢 最後一塊海藻派 月亮種子 狗狗保鑣 哪有這樣一本書 上下顛倒的希德 希德找工作 行走的鯨魚 我們要和水獺談談 我們要去森林了 威斯利與我 這是什麼臭味 不開花的花 不久前，當我還是個寶寶",
-    "id": "c133"
-  },
-  {
-    "title": "我的環球之旅 (桌遊)",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+ / 6+",
-    "eye": [
-      "Eye 1"
-    ],
-    "id": "c134"
-  },
-  {
-    "title": "韻文大師 Audrey Wood 等經典押韻系列（9 冊＋音頻卡）",
-    "ear": "Ear 2",
-    "sub": "Ear 2-後｜3+",
-    "eye": [
-      "Eye 4"
-    ],
-    "setCount": 9,
-    "id": "c135"
+    "zh": "是誰捅了兔子窩 錨定之心 亞瑟的猜想 電線上的鳥 逃離羊群的羊 青蛙日 巨人喬治 你聽說了嗎？ 夜深人靜時 創造之日 莎莎的夜晚大冒險 尋找利奧 市集的一天 龜瑪塔 小蟲蟲大哲學 神秘的鄰居 捉迷藏的高山 別割草啦，歐文！ 謝謝你，鄰居 大象的演奏夢 最後一塊海藻派 月亮種子 狗狗保鑣 哪有這樣一本書 上下顛倒的希德 希德找工作 行走的鯨魚 我們要和水獺談談 我們要去森林了 威斯利與我 這是什麼臭味 不開花的花 不久前，當我還是個寶寶",
+    "id": "c109"
   },
   {
     "title": "A Moneybunny Book",
@@ -3289,16 +3069,7 @@
       "Give It"
     ],
     "assist": "含中文輔助",
-    "id": "c136"
-  },
-  {
-    "title": "Classic Tales: Androcles and the Lion",
-    "ear": "Ear 3",
-    "sub": "Ear 3-前｜3+ / 6+",
-    "eye": [
-      "Eye 4"
-    ],
-    "id": "c137"
+    "id": "c110"
   },
   {
     "title": "Elmer",
@@ -3307,7 +3078,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c138"
+    "id": "c111"
   },
   {
     "title": "Field Trip to the Moon",
@@ -3317,7 +3088,7 @@
       "Eye 4",
       "Eye 5"
     ],
-    "id": "c139"
+    "id": "c112"
   },
   {
     "title": "Fly Guy 蒼蠅小子系列",
@@ -3327,7 +3098,7 @@
       "Eye 4"
     ],
     "setCount": 20,
-    "id": "c140"
+    "id": "c113"
   },
   {
     "title": "Here We Are: Notes for Living on Planet Earth",
@@ -3336,7 +3107,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c141"
+    "id": "c114"
   },
   {
     "title": "How Does Santa Go Down the Chimney?",
@@ -3348,7 +3119,7 @@
     ],
     "zh": "聖誕老公公是怎麼鑽進煙囪的？",
     "guideSlug": "how-does-santa-go-down-the-chimney.html",
-    "id": "c142"
+    "id": "c115"
   },
   {
     "title": "Liarbird",
@@ -3357,7 +3128,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c143"
+    "id": "c116"
   },
   {
     "title": "Mummy",
@@ -3367,7 +3138,7 @@
       "Eye 4",
       "Eye 5"
     ],
-    "id": "c144"
+    "id": "c117"
   },
   {
     "title": "Olympig!",
@@ -3376,16 +3147,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c145"
-  },
-  {
-    "title": "ORT L6: Two Left Feet",
-    "ear": "Ear 3",
-    "sub": "Ear 3-前｜3+ / 6+",
-    "eye": [
-      "Eye 4"
-    ],
-    "id": "c146"
+    "id": "c118"
   },
   {
     "title": "School's First Day of School",
@@ -3394,7 +3156,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c147"
+    "id": "c119"
   },
   {
     "title": "The Food Group 食物天團",
@@ -3415,7 +3177,7 @@
       "The Sour Grape"
     ],
     "zh": "壞種子 大起司 酷豆 沙發馬鈴薯 好蛋 謙虛派 聰明餅乾 酸葡萄",
-    "id": "c148"
+    "id": "c120"
   },
   {
     "title": "The Kissing Hand",
@@ -3424,7 +3186,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c149"
+    "id": "c121"
   },
   {
     "title": "外星人看地球科普分級（Eye 4）",
@@ -3440,7 +3202,7 @@
       "An Alien's Guide: Woah! What's the Weather?"
     ],
     "zh": "城市動物 垃圾與回收 地球天氣",
-    "id": "c150"
+    "id": "c122"
   },
   {
     "title": "外星人看地球科普分級（Eye 5）",
@@ -3456,7 +3218,7 @@
       "An Alien's Guide: Wild and Wacky Animals"
     ],
     "zh": "食物與營養 化石探秘 奇特野生動物",
-    "id": "c151"
+    "id": "c123"
   },
   {
     "title": "心智麥田",
@@ -3480,8 +3242,8 @@
       "What's Your Job?",
       "心智麥田美育三本（3 冊合檔）"
     ],
-    "zh": "美術館的一天 莫奈的貓 蓋世企鵝環遊世界：節慶探索者 蓋世企鵝環遊世界：全球美食家 蓋世企鵝環遊世界：世界探險家 冬日之心 無奇不有的工作 梵高的狗 能工巧匠 職業大書",
-    "id": "c152"
+    "zh": "美術館的一天 莫內的貓 蓋世企鵝環遊世界：節慶探索者 蓋世企鵝環遊世界：全球美食家 蓋世企鵝環遊世界：世界探險家 冬日之心 無奇不有的工作 梵谷的狗 能工巧匠 職業大書",
+    "id": "c124"
   },
   {
     "title": "慌張先生",
@@ -3490,7 +3252,7 @@
     "eye": [
       "Eye 4"
     ],
-    "id": "c153"
+    "id": "c125"
   },
   {
     "title": "蓋世自然與恐龍科普繪本",
@@ -3505,7 +3267,7 @@
       "Flamingo",
       "Dinodyssey"
     ],
-    "id": "c154"
+    "id": "c126"
   },
   {
     "title": "A Squash and a Squeeze",
@@ -3514,7 +3276,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c155"
+    "id": "c127"
   },
   {
     "title": "Charlie Cook's Favourite Book",
@@ -3523,7 +3285,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c156"
+    "id": "c128"
   },
   {
     "title": "Don't Go to Sleep",
@@ -3532,7 +3294,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c157"
+    "id": "c129"
   },
   {
     "title": "Highlights 兒童英文雜誌（2018-06）",
@@ -3542,8 +3304,7 @@
       "Eye 4",
       "Eye 5"
     ],
-    "setCount": 1,
-    "id": "c158"
+    "id": "c130"
   },
   {
     "title": "Little Mouse's Big Book of Fears",
@@ -3552,7 +3313,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c159"
+    "id": "c131"
   },
   {
     "title": "Monkey Puzzle",
@@ -3561,7 +3322,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c160"
+    "id": "c132"
   },
   {
     "title": "Peter Claus and the Naughty List",
@@ -3571,7 +3332,7 @@
       "Eye 5"
     ],
     "zh": "聖誕小子",
-    "id": "c161"
+    "id": "c133"
   },
   {
     "title": "Room on the Broom",
@@ -3580,7 +3341,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c162"
+    "id": "c134"
   },
   {
     "title": "Stick Man",
@@ -3590,7 +3351,7 @@
       "Eye 5"
     ],
     "guideSlug": "jd-stick-man.html",
-    "id": "c163"
+    "id": "c135"
   },
   {
     "title": "Superworm",
@@ -3599,7 +3360,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c164"
+    "id": "c136"
   },
   {
     "title": "Tabby McTat",
@@ -3608,7 +3369,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c165"
+    "id": "c137"
   },
   {
     "title": "The Girl Who Thought in Pictures",
@@ -3617,7 +3378,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c166"
+    "id": "c138"
   },
   {
     "title": "The Gruffalo",
@@ -3626,7 +3387,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c167"
+    "id": "c139"
   },
   {
     "title": "The Gruffalo's Child",
@@ -3635,7 +3396,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c168"
+    "id": "c140"
   },
   {
     "title": "The Highway Rat",
@@ -3644,7 +3405,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c169"
+    "id": "c141"
   },
   {
     "title": "The Liszts",
@@ -3653,7 +3414,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c170"
+    "id": "c142"
   },
   {
     "title": "The Scarecrow's Wedding",
@@ -3662,7 +3423,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c171"
+    "id": "c143"
   },
   {
     "title": "The Smartest Giant in Town",
@@ -3671,7 +3432,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c172"
+    "id": "c144"
   },
   {
     "title": "The Snail and the Whale",
@@ -3680,7 +3441,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c173"
+    "id": "c145"
   },
   {
     "title": "The Troll",
@@ -3689,7 +3450,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c174"
+    "id": "c146"
   },
   {
     "title": "The Ugly Five",
@@ -3700,7 +3461,7 @@
     ],
     "guideSlug": "jd-the-ugly-five.html",
     "assist": "含雙語輔助",
-    "id": "c175"
+    "id": "c147"
   },
   {
     "title": "Thunder Cake",
@@ -3709,7 +3470,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c176"
+    "id": "c148"
   },
   {
     "title": "Tiddler",
@@ -3718,7 +3479,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c177"
+    "id": "c149"
   },
   {
     "title": "What the Ladybird Heard",
@@ -3727,7 +3488,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c178"
+    "id": "c150"
   },
   {
     "title": "Zog",
@@ -3738,7 +3499,7 @@
     ],
     "zh": "龍阿蠻",
     "assist": "含中文輔助",
-    "id": "c179"
+    "id": "c151"
   },
   {
     "title": "外星人看地球科普分級",
@@ -3753,7 +3514,7 @@
       "An Alien's Guide: World Wonders"
     ],
     "zh": "人類服飾文化 世界奇觀",
-    "id": "c180"
+    "id": "c152"
   },
   {
     "title": "Building Blocks of Mathematics",
@@ -3772,7 +3533,7 @@
       "Building Blocks of Mathematics: Subtraction"
     ],
     "zh": "數學積木科普：加法 數學積木科普：除法 數學積木科普：分數 數學積木科普：乘法 數學積木科普：數字 數學積木科普：減法",
-    "id": "c181"
+    "id": "c153"
   },
   {
     "title": "Children Just Like Me (DK)",
@@ -3781,7 +3542,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c182"
+    "id": "c154"
   },
   {
     "title": "Sportopedia",
@@ -3791,7 +3552,7 @@
       "Eye 5"
     ],
     "guideSlug": "sportopedia-football.html",
-    "id": "c183"
+    "id": "c155"
   },
   {
     "title": "This Is How We Do It",
@@ -3800,7 +3561,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c184"
+    "id": "c156"
   },
   {
     "title": "What Do People Do All Day?",
@@ -3809,7 +3570,7 @@
     "eye": [
       "Eye 5"
     ],
-    "id": "c185"
+    "id": "c157"
   },
   {
     "title": "外星人看地球科普分級",
@@ -3826,7 +3587,7 @@
       "外星人看地球 第14冊（待核對盒背書名）"
     ],
     "zh": "綠色能源與環保 太空與太陽系 奇妙植物生命週期",
-    "id": "c186"
+    "id": "c158"
   },
   {
     "title": "Press Start!",
@@ -3857,7 +3618,7 @@
       "Press Start! #18: Battle of the Super Rabbit Boys!"
     ],
     "zh": "超級方塊兔 第1冊 超級方塊兔 第2冊 超級方塊兔 第3冊 超級方塊兔 第4冊 超級方塊兔 第5冊 超級方塊兔 第6冊 超級方塊兔 第7冊 超級方塊兔 第8冊 超級方塊兔 第9冊 超級方塊兔 第10冊 超級方塊兔 第11冊 超級方塊兔 第12冊 超級方塊兔 第13冊 超級方塊兔 第14冊 超級方塊兔 第15冊 超級方塊兔 第16冊 超級方塊兔 第17冊 超級方塊兔 第18冊",
-    "id": "c187"
+    "id": "c159"
   }
 ];
 
@@ -4243,7 +4004,7 @@
       const c = (childTitle || '').trim();
       const pBase = p.replace(/（[^）]*）$/, '').trim().toLowerCase();
       const cLow = c.toLowerCase();
-      if ((pBase && cLow.startsWith(pBase)) || /^(press start!|building blocks of mathematics:|an alien's guide:|maisy)/i.test(c)) {
+      if ((pBase && cLow.startsWith(pBase)) || /^(press start!|building blocks of mathematics:|an alien's guide:|maisy|llama llama|sing along with me!|diggersaurs|nee naw|wilfred)/i.test(c)) {
         return c;
       }
       return `${p}：${c}`;

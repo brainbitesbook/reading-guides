@@ -32,7 +32,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-08",
   "learningResourceType": "Reading Guide",
   "educationalUse": "Parent-child shared reading & classroom teaching",
   "author": {
@@ -838,6 +838,34 @@
     body.hide-phonics .sec-phonics { display: none !important; }
     body.hide-printables .sec-printables { display: none !important; }
 
+    @media (max-width: 768px) {
+      .print-toolbar {
+        position: static;
+        box-shadow: none;
+        backdrop-filter: none;
+        background: #FFFDF8;
+      }
+      .top-nav {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+        margin: -20px -16px 14px;
+        padding: 9px 14px;
+        background: rgba(250, 247, 240, 0.95);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--border-light);
+        flex-wrap: nowrap;
+        gap: 8px;
+      }
+      .top-nav .back-link,
+      .top-nav .shelf-toggle-btn {
+        font-size: 13px;
+        padding: 6px 12px;
+        white-space: nowrap;
+      }
+    }
+
     @media (max-width: 640px) {
       .hero-with-mascot { margin-top: 48px; }
       .hero-mascot-link { top: -57px; right: 12px; }
@@ -970,8 +998,9 @@
   
 
   <div class="container">
-    <div class="top-nav">
+    <div class="top-nav no-print">
       <a class="back-link no-print" href="./index.html">&larr; 回到阿嚼的備料櫃</a>
+      <button type="button" class="shelf-toggle-btn no-print" data-book-id="how-does-santa-go-down-the-chimney" onclick="toggleGuideShelf()">&#9734; 收進書架</button>
     </div>
 
     
@@ -985,7 +1014,7 @@
         <div class="hero-info">
           <div class="hero-top-row">
             <div class="hero-eyebrow">BRAINBITES PANTRY｜繪本共讀備料單</div>
-            <div class="hero-update-pill">Last Updated: 2026-12-05</div>
+            <div class="hero-update-pill">Last Updated: 2026-12-08</div>
           </div>
           <h1>How Does Santa Go Down the Chimney? 聖誕老公公是怎麼鑽進煙囪的？</h1>
           <p class="hero-meta">作者：Mac Barnett（麥克・巴奈特）｜繪者：Jon Klassen（雍・卡拉森）</p>
@@ -1035,7 +1064,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・把繪本變成好吸收的知識餐盤</span>
       </div>
-      <div>Last Updated: 2026-12-05 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
+      <div>Last Updated: 2026-12-08 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>
@@ -1063,16 +1092,19 @@
         } catch (e) {}
       }
       function syncBtn() {
-        var btn = document.getElementById('guide-shelf-btn');
-        if (!btn) return;
-        var id = btn.getAttribute('data-book-id');
-        var saved = readShelf().indexOf(id) !== -1;
-        btn.classList.toggle('saved', saved);
-        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
-        btn.innerHTML = saved ? '&#9733; 已收進書架' : '&#9734; 收進書架';
+        var btns = document.querySelectorAll('.shelf-toggle-btn[data-book-id]');
+        if (!btns.length) return;
+        var list = readShelf();
+        btns.forEach(function(btn) {
+          var id = btn.getAttribute('data-book-id');
+          var saved = list.indexOf(id) !== -1;
+          btn.classList.toggle('saved', saved);
+          btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+          btn.innerHTML = saved ? '&#9733; 已收進書架' : '&#9734; 收進書架';
+        });
       }
       window.toggleGuideShelf = function() {
-        var btn = document.getElementById('guide-shelf-btn');
+        var btn = document.querySelector('.shelf-toggle-btn[data-book-id]');
         if (!btn) return;
         var id = btn.getAttribute('data-book-id');
         var list = readShelf();
