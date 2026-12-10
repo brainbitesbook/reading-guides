@@ -16,3 +16,4 @@
 - [How Does Santa Go Down the Chimney?《聖誕老公公是怎麼鑽進煙囪的？》](https://brainbitesbook.github.io/reading-guides/how-does-santa-go-down-the-chimney.html): 繪本｜作者 Mac Barnett｜5 單元、34 組可發音詞彙。平安夜裡，聖誕老公公降落在雪白屋頂上，但他究竟是怎麼鑽進窄小的煙囪裡？這本由凱迪克大獎黃金拍檔麥克・巴奈特與雍・卡拉森聯手創作的冷面笑匠繪本，完全站在孩子的邏輯視角連發提問：他是把皮帶勒緊變瘦、縮小成老鼠，還是像太妃糖一樣拉長？萬一卡在半路需要馴鹿踢一腳嗎？被煙灰弄髒的紅衣要不要先丟洗衣機？如果家裡根本沒有煙囪，他知道花盆下的備用鑰匙嗎？還是會像紙片滑過門縫、像水流進水管從水龍頭鑽出來？從應對看門狗、戴夜視鏡或熱像儀，到該準備胡蘿蔔還是餅乾，全書充滿荒謬又認真的科學推演，最後溫馨收尾：雖然完全不知道他是怎麼辦到的，但真高興他辦得到！
 - [備料櫃與閱讀足跡（雙語聽讀分階與共讀紀錄）](https://brainbitesbook.github.io/reading-guides/ladder.html): 聽力（Ear 1–5）與閱讀（Eye 1–6B）雙軌分階選書箱，搭配本機私密共讀足跡記錄與 JSON 備份。
 - [分階說明與日常做法](https://brainbitesbook.github.io/reading-guides/guide.html): 雙語聽力 × 閱讀分階判準、日常共讀做法、孩子訊號回應與研究依據說明。
+- [我的單字野餐籃](https://brainbitesbook.github.io/reading-guides/vocab.html): 跨繪本收藏進階單字與詞塊，支援美式／英式發音、遮罩與翻卡複習，以及 UTF-8 BOM CSV 匯入／匯出跨專案流通。

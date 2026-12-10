@@ -855,6 +855,140 @@
       border-bottom-color: var(--border-phonics);
       color: var(--color-phonics);
     }
+    .vocab-basket-cell {
+      text-align: center;
+      white-space: nowrap;
+    }
+    .vocab-basket-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-zh);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #E2C49A;
+      background: #FFFDF9;
+      color: #8F4F1E;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.12s;
+    }
+    .vocab-basket-btn:hover {
+      background: var(--brand-amber-soft);
+      border-color: var(--brand-amber);
+    }
+    .vocab-basket-btn.saved {
+      background: var(--brand-amber);
+      border-color: var(--brand-amber);
+      color: #FFFFFF;
+    }
+    .vocab-basket-link {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      background: var(--brand-sage-soft);
+      border: 1px solid #B9D0C3;
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .vocab-basket-link:hover {
+      background: var(--brand-sage);
+      border-color: var(--brand-sage);
+      color: #FFFFFF;
+    }
+    .vocab-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--brand-sage);
+      color: #FFFFFF;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(38, 36, 33, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 120;
+    }
+    .vocab-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .voice-bar {
+      margin-top: 22px;
+      padding: 10px 14px;
+      background: #FFFDF8;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--color-muted);
+    }
+    .voice-bar-info {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .voice-bar-label {
+      font-weight: 700;
+      color: var(--brand-sage);
+      background: var(--brand-sage-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+    .voice-bar-current {
+      color: var(--color-text);
+      font-weight: 600;
+    }
+    .voice-bar-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .voice-select {
+      font-family: var(--font-zh);
+      font-size: 12.5px;
+      color: var(--color-text);
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      padding: 5px 8px;
+      max-width: 240px;
+    }
+    .voice-test-btn {
+      font-family: var(--font-zh);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      background: var(--brand-sage-soft);
+      border: 1px solid #BBD2C5;
+      border-radius: 6px;
+      padding: 5px 11px;
+      cursor: pointer;
+    }
+    .voice-test-btn:hover {
+      background: var(--brand-sage);
+      border-color: var(--brand-sage);
+      color: #FFFFFF;
+    }
 
     .vocab-tag {
       font-weight: 700;
@@ -1169,7 +1303,7 @@
 • 西班牙足球（La Roja「紅色狂潮」）：以流暢的短傳控球哲學（Tiki-taka）聞名世界，強調全員跑位與團隊默契；曾於 2010 年首奪世界盃，2024 年由年輕世代（如新星亞馬爾 Lamine Yamal）重奪歐洲國家盃，並在 2026 世界盃再度封王。</li></ul></div></section>
       <section class="summary-section sec-science" id="summary-science"><h2><span>統整表一｜系統科普圖解與在地觀察清單</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="diagram-wrap"><img class="science-diagram-img" decoding="async" src="./assets/sportopedia-football/Sportopedia_Football_diagram_public.png" alt="圖解：採 FIFA 國際賽標準球場（長 105m × 寬 68m）繪製關鍵標線尺寸與經典 4-4-2 陣型站位；文末附錄另附「1 : 500 實寸 A4 桌上足球場（紙上 1cm = 真實 5m）與 3D 三角柱立牌」。"></div><p class="diagram-caption">圖解：採 FIFA 國際賽標準球場（長 105m × 寬 68m）繪製關鍵標線尺寸與經典 4-4-2 陣型站位；文末附錄另附「1 : 500 實寸 A4 桌上足球場（紙上 1cm = 真實 5m）與 3D 三角柱立牌」。</p><h3>1. 核心角色與規則系統對照表</h3><div class="table-scroll"><table class="tbl-science"><thead><tr><th style="width:18%;">階段／分類</th><th style="width:22%;">核心主題與原理</th><th style="width:40%;">真實機制與延伸解析</th><th style="width:20%;">生活對應代表</th></tr></thead><tbody><tr><td><strong>最後防線（1 人）</strong></td><td><strong style="color:var(--color-science);">守門員 Goalkeeper (GK)</strong></td><td>唯一可在己方禁區內用手觸球的球員，負責撲救射門並指揮防線。</td><td>敏捷度、快速反應、配戴防護手套</td></tr><tr><td><strong>後場防線（3–5 人）</strong></td><td><strong style="color:var(--color-science);">後衛 Defenders (DF)</strong></td><td>阻擋對方前鋒推進、爭頂頭槌與製造越位陷阱，保護禁區。</td><td>身體對抗力、頭槌、回追速度</td></tr><tr><td><strong>中場樞紐（3–5 人）</strong></td><td><strong style="color:var(--color-science);">中場 Midfielders (MF)</strong></td><td>攻守兼備的全能核心，負責搶斷對手並「餵球」給前鋒創造機會。</td><td>傳球視野、鏟球搶斷、遠射與體能</td></tr><tr><td><strong>前場箭頭（1–3 人）</strong></td><td><strong style="color:var(--color-science);">前鋒 Forwards (FW)</strong></td><td>最靠近對方球門的進攻主力，負責跑位拉扯防線並完成破門。</td><td>臨門一腳（Finishing）、跑位意識、頭槌</td></tr><tr><td><strong>場上執法（1 主＋2–4 助）</strong></td><td><strong style="color:var(--color-science);">裁判組 Referee &amp; Assistants</strong></td><td>吹判犯規、自由球、越位與紅黃牌（兩黃換一紅），搭配球門線技術判決。</td><td>黃牌警告、紅牌罰出場（Sent off）</td></tr></tbody></table></div><h3>2. 在地生活連結</h3><div class="table-scroll"><table class="tbl-lang"><thead><tr><th style="width:22%;">主題項目</th><th style="width:41%;">台灣哪裡看得到／體驗得到</th><th style="width:37%;">鄰近地區與國際文化對照</th></tr></thead><tbody><tr><td><strong style="color:var(--color-lang);">標準 11 人制足球場觀察</strong></td><td>臺中太原足球場、臺北田徑場、高雄國家體育場（可實地觀察中圈、十二碼點與球門比例）</td><td>日本東京國立競技場、橫濱日產體育場（2002 世界盃決賽場地）、大阪吹田市立足球場</td></tr><tr><td><strong style="color:var(--color-lang);">現場職業與聯賽觀賽</strong></td><td>台灣企業甲級足球聯賽（企甲）、台灣木蘭足球聯賽（女子頂級聯賽，多數場次免費入場）</td><td>日本 J 聯盟（J.League）主場賽事（應援文化成熟、親子觀賽環境極佳）、南韓 K 聯盟</td></tr><tr><td><strong style="color:var(--color-lang);">幼兒與親子草地踢球體驗</strong></td><td>各地迷你足球（Mini Football）俱樂部、河濱公園草地（建議選購 TF 碎釘或平底球鞋＋兒童護脛）</td><td>日本足球博物館（JFA Soccer Cultural Creation Hub「blue-ing!」位於東京巨蛋城，互動體驗豐富）</td></tr></tbody></table></div><h3>3. 進階延伸：11 人制 vs. 五人制（Futsal）對照表</h3><div class="diagram-wrap"><img class="science-diagram-img" decoding="async" src="./assets/sportopedia-football/Sportopedia_Football_futsal_formations.png" alt="五人制足球兩大經典陣型配置圖"></div><div class="table-scroll"><table class="tbl-science"><thead><tr><th style="width:20%;">比較項目</th><th style="width:40%;">正式 11 人制</th><th style="width:40%;">五人制（Futsal）</th></tr></thead><tbody><tr><td><strong>每隊場上人數</strong></td><td>11 人（1 守門員＋10 場上球員）</td><td>5 人（1 守門員＋4 場上球員）</td></tr><tr><td><strong>換人規則</strong></td><td>正式賽限換 5 人，換下後不可再上場</td><td>自由換人制，比賽中不限次數隨時替換</td></tr><tr><td><strong>球場與用球</strong></td><td>戶外草地（105×68m）；標準 5 號球</td><td>室內／硬地小球場（40×20m）；4 號低彈跳球</td></tr><tr><td><strong>比賽時間</strong></td><td>上下半場各 45 分鐘（不停錶＋傷停補時）</td><td>上下半場各 20 分鐘（淨時間停錶制）</td></tr><tr><td><strong>越位規則</strong></td><td>有越位（Offside）</td><td>無越位（No Offside），節奏更快</td></tr><tr><td><strong>界外球發球</strong></td><td>雙手高舉過頭「手擲界外球（Throw-in）」</td><td>改用「腳踢界外球（Kick-in）」，限 4 秒開出</td></tr><tr><td><strong>累積犯規罰則</strong></td><td>無團隊累積犯規點球罰則</td><td>半場滿 5 次犯規，第 6 次起對手獲 10m 無牆自由球</td></tr></tbody></table></div></section>
       
-      <section class="summary-section sec-vocab" id="summary-vocab"><h2><span>統整表二｜CEFR B2–C2 與主題／英式詞彙總表</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="callout callout-warning" style="margin-bottom:12px;"><div class="callout-title">提醒：本表 IPA 音標僅供大人自我查音與進修，請勿直接用來教導幼兒</div><p style="margin:0; font-size:14px;">本表收錄進階詞彙、片語與核心主題名詞，不適合幼兒自然拼讀。幼兒共讀時請透過自然語境與實物／動作示範理解字義，無須要求背誦音標。</p></div><div class="filter-bar no-print" role="group" aria-label="詞彙分類篩選"><button type="button" class="filter-btn active" onclick="filterVocab('ALL', this)">全部（50）</button><button type="button" class="filter-btn" onclick="filterVocab('B2', this)">B2</button><button type="button" class="filter-btn" onclick="filterVocab('C1', this)">C1</button><button type="button" class="filter-btn" onclick="filterVocab('C2', this)">C2</button><button type="button" class="filter-btn" onclick="filterVocab('主題', this)">主題詞彙</button><button type="button" class="filter-btn" onclick="filterVocab('英式', this)">英式用法</button></div><div class="table-scroll"><table class="tbl-lang tbl-vocab"><thead><tr><th style="width:8%;">分類</th><th style="width:16%;">詞彙／片語</th><th style="width:17%;">IPA 與詞性</th><th style="width:29%;">中文解釋與英美差異</th><th style="width:30%;">實用搭配／例句</th></tr></thead><tbody id="vocab-tbody"><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="lay down" data-lang="en-US" title="點擊發音：lay down">lay down</button></td><td class="ipa-cell">(phr. v.)</td><td>制定（規則、原則）</td><td class="quote-cell">Coaches lay down clear safety guidelines before practice.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="found" data-lang="en-US" title="點擊發音：found">found</button></td><td class="ipa-cell">/faʊnd/ (v.)</td><td>創立、建立（原型即 found）</td><td class="quote-cell">Local parents helped found our weekend youth club.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="go strong" data-lang="en-US" title="點擊發音：go strong">go strong</button></td><td class="ipa-cell">(idiom)</td><td>依然強盛、歷久不衰</td><td class="quote-cell">After twenty years, the neighborhood tournament is going strong.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="opposing" data-lang="en-US" title="點擊發音：opposing">opposing</button></td><td class="ipa-cell">/əˈpəʊ.zɪŋ/ (adj.)</td><td>敵對的、對方的</td><td class="quote-cell">Shake hands with the opposing players after every game.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="foul" data-lang="en-US" title="點擊發音：foul">foul</button></td><td class="ipa-cell">/faʊl/ (n.)</td><td>（運動比賽）犯規</td><td class="quote-cell">Tripping a runner from behind counts as a foul.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="award" data-lang="en-US" title="點擊發音：award">award</button></td><td class="ipa-cell">/əˈwɔːd/ (v.)</td><td>（裁判）判給、授予</td><td class="quote-cell">Judges award extra points for clean teamwork.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="enforce" data-lang="en-US" title="點擊發音：enforce">enforce</button></td><td class="ipa-cell">/ɪnˈfɔːs/ (v.)</td><td>執行、強制落實（規則）</td><td class="quote-cell">Referees enforce fair play throughout the whole contest.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="opposition" data-lang="en-US" title="點擊發音：opposition">opposition</button></td><td class="ipa-cell">/ˌɒp.əˈzɪʃ.ən/ (n.)</td><td>對手、敵隊</td><td class="quote-cell">Our defense worked hard to block the opposition.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="exclusively" data-lang="en-US" title="點擊發音：exclusively">exclusively</button></td><td class="ipa-cell">/ɪkˈskluː.sɪv.li/ (adv.)</td><td>專門地、完全地</td><td class="quote-cell">This indoor court is used exclusively for kids&#x27; classes.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="synthetic" data-lang="en-US" title="點擊發音：synthetic">synthetic</button></td><td class="ipa-cell">/sɪnˈθet.ɪk/ (adj.)</td><td>人造合成的（非天然材質）</td><td class="quote-cell">Modern sports shoes often use lightweight synthetic fabrics.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="title" data-lang="en-US" title="點擊發音：title">title</button></td><td class="ipa-cell">/ˈtaɪ.təl/ (n.)</td><td>（體育）冠軍頭銜</td><td class="quote-cell">The school relay team won its first regional title.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="division" data-lang="en-US" title="點擊發音：division">division</button></td><td class="ipa-cell">/dɪˈvɪʒ.ən/ (n.)</td><td>（體育）聯賽級別</td><td class="quote-cell">Their junior squad moved up to the first division.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="rival" data-lang="en-US" title="點擊發音：rival">rival</button></td><td class="ipa-cell">/ˈraɪ.vəl/ (n.)</td><td>競爭對手</td><td class="quote-cell">Both rival schools cheered politely at the closing ceremony.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="tune in" data-lang="en-US" title="點擊發音：tune in">tune in</button></td><td class="ipa-cell">(phr. v.)</td><td>收看電視或收聽轉播</td><td class="quote-cell">Families tune in early to watch the opening kick.</td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="televised" data-lang="en-US" title="點擊發音：televised">televised</button></td><td class="ipa-cell">/ˈtel.ɪ.vaɪzd/ (adj.)</td><td>電視轉播的</td><td class="quote-cell">The charity final will be a televised weekend event.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="concede" data-lang="en-US" title="點擊發音：concede">concede</button></td><td class="ipa-cell">/kənˈsiːd/ (v.)</td><td>失球、讓對手得分；承認失敗</td><td class="quote-cell">Strong communication helps defenders avoid conceding late goals.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="hence" data-lang="en-US" title="點擊發音：hence">hence</button></td><td class="ipa-cell">/hens/ (adv.)</td><td>因此、所以（正式用法）</td><td class="quote-cell">The grass was wet, hence the slower passes.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="close call" data-lang="en-US" title="點擊發音：close call">close call</button></td><td class="ipa-cell">(n.)</td><td>千鈞一髮、極接近的判決</td><td class="quote-cell">That shot hit the post—what a close call!</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="agility" data-lang="en-US" title="點擊發音：agility">agility</button></td><td class="ipa-cell">/əˈdʒɪl.ə.ti/ (n.)</td><td>敏捷度、靈活度</td><td class="quote-cell">Cone drills improve balance, speed, and footwork agility.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="reflex" data-lang="en-US" title="點擊發音：reflex">reflex</button></td><td class="ipa-cell">/ˈriː.fleks/ (n.)</td><td>反射動作、快速反應</td><td class="quote-cell">Catching a fast bounce takes sharp hand-eye reflex.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="all-rounder" data-lang="en-US" title="點擊發音：all-rounder">all-rounder</button></td><td class="ipa-cell">/ˌɔːlˈraʊn.dər/ (n.)</td><td>全能型選手</td><td class="quote-cell">She plays defense and attack like a true all-rounder.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="tackle" data-lang="en-US" title="點擊發音：tackle">tackle</button></td><td class="ipa-cell">/ˈtæk.əl/ (v./n.)</td><td>搶斷、鏟球攔截</td><td class="quote-cell">Time your tackle cleanly without touching the player&#x27;s ankles.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="circumference" data-lang="en-US" title="點擊發音：circumference">circumference</button></td><td class="ipa-cell">/səˈkʌm.fər.əns/ (n.)</td><td>圓周長</td><td class="quote-cell">Measure the pumpkin&#x27;s circumference with a soft cloth tape.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="inflated" data-lang="en-US" title="點擊發音：inflated">inflated</button></td><td class="ipa-cell">/ɪnˈfleɪ.tɪd/ (adj.)</td><td>充氣的、膨脹的</td><td class="quote-cell">Check that every bicycle tire is properly inflated.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="soggy" data-lang="en-US" title="點擊發音：soggy">soggy</button></td><td class="ipa-cell">/ˈsɒɡ.i/ (adj.)</td><td>濕透軟爛的、吸水變重的</td><td class="quote-cell">Playing in heavy rain left our socks completely soggy.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="rivalry" data-lang="en-US" title="點擊發音：rivalry">rivalry</button></td><td class="ipa-cell">/ˈraɪ.vəl.ri/ (n.)</td><td>長期競爭關係、世仇對決</td><td class="quote-cell">Friendly rivalry pushes both clubs to train harder.</td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="violent affair" data-lang="en-US" title="點擊發音：violent affair">violent affair</button></td><td class="ipa-cell">(n.)</td><td>粗暴混亂的事件／場合</td><td class="quote-cell">Fair-play rules keep sports fun, not a violent affair.</td></tr><tr data-tag="C2"><td><span class="vocab-tag tag-C2">C2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="nick" data-lang="en-US" title="點擊發音：nick">nick</button></td><td class="ipa-cell">/nɪk/ (n.)</td><td>小刻痕、缺口（score 的詞源）</td><td class="quote-cell">Notice a tiny nick along the wooden bat&#x27;s edge.</td></tr><tr data-tag="C2"><td><span class="vocab-tag tag-C2">C2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="hotly-contested" data-lang="en-US" title="點擊發音：hotly-contested">hotly-contested</button></td><td class="ipa-cell">/ˌhɒt.li kənˈtes.tɪd/ (adj.)</td><td>競爭極為激烈的</td><td class="quote-cell">Fans watched two hotly-contested junior matches on Sunday.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="penalty area" data-lang="en-US" title="點擊發音：penalty area">penalty area</button></td><td class="ipa-cell">/ˈpen.əl.ti ˈeə.ri.ə/ (n.)</td><td>罰球區、禁區（口語稱 the box）</td><td class="quote-cell">Defenders must avoid reckless tackles near any penalty area.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="crossbar" data-lang="en-US" title="點擊發音：crossbar">crossbar</button></td><td class="ipa-cell">/ˈkrɒs.bɑːr/ (n.)</td><td>球門金屬橫樑</td><td class="quote-cell">The powerful kick rattled straight off the metal crossbar.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="touchline" data-lang="en-US" title="點擊發音：touchline">touchline</button></td><td class="ipa-cell">/ˈtʌtʃ.laɪn/ (n.)</td><td>球場邊線（美式：sideline）</td><td class="quote-cell">Substitutes wait patiently behind the white touchline.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="outfield player" data-lang="en-US" title="點擊發音：outfield player">outfield player</button></td><td class="ipa-cell">/ˈaʊt.fiːld ˈpleɪ.ər/ (n.)</td><td>非守門員之場上球員</td><td class="quote-cell">Every outfield player runs several kilometers during a match.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="free-kick" data-lang="en-US" title="點擊發音：free-kick">free-kick</button></td><td class="ipa-cell">/ˌfriːˈkɪk/ (n.)</td><td>自由球</td><td class="quote-cell">She curved a clever free-kick around the defensive wall.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="handball" data-lang="en-US" title="點擊發音：handball">handball</button></td><td class="ipa-cell">/ˈhænd.bɔːl/ (n.)</td><td>手球犯規</td><td class="quote-cell">Keep your arms tucked in to avoid an accidental handball.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="offside" data-lang="en-US" title="點擊發音：offside">offside</button></td><td class="ipa-cell">/ˌɒfˈsaɪd/ (adj.)</td><td>越位</td><td class="quote-cell">The assistant raised a flag to signal an offside run.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="penalty shootout" data-lang="en-US" title="點擊發音：penalty shootout">penalty shootout</button></td><td class="ipa-cell">(n.)</td><td>點球大戰（PK 賽）</td><td class="quote-cell">Our school cup finished with an exciting penalty shootout.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="finishing" data-lang="en-US" title="點擊發音：finishing">finishing</button></td><td class="ipa-cell">/ˈfɪn.ɪ.ʃɪŋ/ (n.)</td><td>（足球）臨門一腳、終結能力</td><td class="quote-cell">Practicing calm shots improves a striker&#x27;s finishing.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="bladder" data-lang="en-US" title="點擊發音：bladder">bladder</button></td><td class="ipa-cell">/ˈblæd.ər/ (n.)</td><td>膀胱（早期足球充氣內膽）</td><td class="quote-cell">Today&#x27;s sports balls use rubber bladders to hold air.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="transfer fee" data-lang="en-US" title="點擊發音：transfer fee">transfer fee</button></td><td class="ipa-cell">(n.)</td><td>球員轉會費</td><td class="quote-cell">Top clubs sometimes pay a record transfer fee for stars.</td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="goalie" data-lang="en-US" title="點擊發音：goalie">goalie</button></td><td class="ipa-cell">/ˈɡəʊ.li/ (n.)</td><td>守門員（口語簡稱）</td><td class="quote-cell">Our goalie dove sideways to tip the shot away.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="pitch" data-lang="en-GB" title="點擊發音：pitch">pitch</button></td><td class="ipa-cell">/pɪtʃ/ (n.)</td><td>草地球場（美式：field）</td><td class="quote-cell">Morning dew made the stadium pitch sparkle green.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="level" data-lang="en-GB" title="點擊發音：level">level</button></td><td class="ipa-cell">/ˈlev.əl/ (adj.)</td><td>（比分）平手（美式：tied）</td><td class="quote-cell">Both teams stayed level heading into the final minute.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="send off" data-lang="en-GB" title="點擊發音：send off">send off</button></td><td class="ipa-cell">(phr. v.)</td><td>紅牌罰出場（美式：eject）</td><td class="quote-cell">A second yellow card forces the referee to send off a player.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="kit" data-lang="en-GB" title="點擊發音：kit">kit</button></td><td class="ipa-cell">/kɪt/ (n.)</td><td>整套運動裝備（美式：gear / uniform）</td><td class="quote-cell">Don&#x27;t forget to pack your clean training kit tonight.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="boots" data-lang="en-GB" title="點擊發音：boots">boots</button></td><td class="ipa-cell">/buːts/ (n.)</td><td>足球釘鞋（美式：cleats）</td><td class="quote-cell">Brush dried mud off your boots after weekend practice.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="studs" data-lang="en-GB" title="點擊發音：studs">studs</button></td><td class="ipa-cell">/stʌdz/ (n.)</td><td>足球鞋釘（美式：cleats）</td><td class="quote-cell">Plastic studs help players grip slippery turf safely.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="shinpads" data-lang="en-GB" title="點擊發音：shinpads">shinpads</button></td><td class="ipa-cell">/ˈʃɪn.pædz/ (n.)</td><td>護脛／護腿板（美式：shin guards）</td><td class="quote-cell">Always slide your shinpads under long socks before kickoff.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="strip" data-lang="en-GB" title="點擊發音：strip">strip</button></td><td class="ipa-cell">/strɪp/ (n.)</td><td>球隊專屬球衣套裝（美式：uniform）</td><td class="quote-cell">The visiting club wore its bright yellow away strip.</td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="draw" data-lang="en-GB" title="點擊發音：draw">draw</button></td><td class="ipa-cell">/drɔː/ (n.)</td><td>平手、和局（美式：tie）</td><td class="quote-cell">Both sides played bravely and earned a fair draw.</td></tr></tbody></table></div></section>
+      <section class="summary-section sec-vocab" id="summary-vocab"><h2><span>統整表二｜CEFR B2–C2 與主題／英式詞彙總表</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="callout callout-warning" style="margin-bottom:12px;"><div class="callout-title">溫柔提醒：單字記憶本與 IPA 音標主要給家長進修與國小以上孩子使用</div><p style="margin:0; font-size:14px;">學齡前幼兒維持聽聲音、玩共讀即可，無須要求背誦單字表或音標。幼兒共讀時請透過自然語境與實物／動作示範理解字義，無須要求背誦音標。</p></div><div class="filter-bar no-print" role="group" aria-label="詞彙分類篩選"><button type="button" class="filter-btn active" onclick="filterVocab('ALL', this)">全部（50）</button><button type="button" class="filter-btn" onclick="filterVocab('B2', this)">B2</button><button type="button" class="filter-btn" onclick="filterVocab('C1', this)">C1</button><button type="button" class="filter-btn" onclick="filterVocab('C2', this)">C2</button><button type="button" class="filter-btn" onclick="filterVocab('主題', this)">主題詞彙</button><button type="button" class="filter-btn" onclick="filterVocab('英式', this)">英式用法</button><a class="vocab-basket-link" href="./vocab.html">&#129530; 我的單字野餐籃 (<span id="vocab-basket-count">0</span>) &rarr;</a></div><div class="table-scroll"><table class="tbl-lang tbl-vocab"><thead><tr><th style="width:7%;">分類</th><th style="width:15%;">詞彙／片語</th><th style="width:16%;">IPA 與詞性</th><th style="width:26%;">中文解釋與英美差異</th><th style="width:25%;">實用搭配／例句</th><th class="no-print" style="width:11%; text-align:center;">野餐籃</th></tr></thead><tbody id="vocab-tbody"><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="lay down" data-lang="en-US" title="點擊發音：lay down">lay down</button></td><td class="ipa-cell">(phr. v.)</td><td>制定（規則、原則）</td><td class="quote-cell">Coaches lay down clear safety guidelines before practice.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="lay down" data-item-type="詞塊" data-meaning="制定（規則、原則）" data-context="Coaches lay down clear safety guidelines before practice." data-ipa="(phr. v.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="found" data-lang="en-US" title="點擊發音：found">found</button></td><td class="ipa-cell">/faʊnd/ (v.)</td><td>創立、建立（原型即 found）</td><td class="quote-cell">Local parents helped found our weekend youth club.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="found" data-item-type="單字" data-meaning="創立、建立（原型即 found）" data-context="Local parents helped found our weekend youth club." data-ipa="/faʊnd/ (v.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="go strong" data-lang="en-US" title="點擊發音：go strong">go strong</button></td><td class="ipa-cell">(idiom)</td><td>依然強盛、歷久不衰</td><td class="quote-cell">After twenty years, the neighborhood tournament is going strong.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="go strong" data-item-type="詞塊" data-meaning="依然強盛、歷久不衰" data-context="After twenty years, the neighborhood tournament is going strong." data-ipa="(idiom)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="opposing" data-lang="en-US" title="點擊發音：opposing">opposing</button></td><td class="ipa-cell">/əˈpəʊ.zɪŋ/ (adj.)</td><td>敵對的、對方的</td><td class="quote-cell">Shake hands with the opposing players after every game.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="opposing" data-item-type="單字" data-meaning="敵對的、對方的" data-context="Shake hands with the opposing players after every game." data-ipa="/əˈpəʊ.zɪŋ/ (adj.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="foul" data-lang="en-US" title="點擊發音：foul">foul</button></td><td class="ipa-cell">/faʊl/ (n.)</td><td>（運動比賽）犯規</td><td class="quote-cell">Tripping a runner from behind counts as a foul.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="foul" data-item-type="單字" data-meaning="（運動比賽）犯規" data-context="Tripping a runner from behind counts as a foul." data-ipa="/faʊl/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="award" data-lang="en-US" title="點擊發音：award">award</button></td><td class="ipa-cell">/əˈwɔːd/ (v.)</td><td>（裁判）判給、授予</td><td class="quote-cell">Judges award extra points for clean teamwork.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="award" data-item-type="單字" data-meaning="（裁判）判給、授予" data-context="Judges award extra points for clean teamwork." data-ipa="/əˈwɔːd/ (v.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="enforce" data-lang="en-US" title="點擊發音：enforce">enforce</button></td><td class="ipa-cell">/ɪnˈfɔːs/ (v.)</td><td>執行、強制落實（規則）</td><td class="quote-cell">Referees enforce fair play throughout the whole contest.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="enforce" data-item-type="單字" data-meaning="執行、強制落實（規則）" data-context="Referees enforce fair play throughout the whole contest." data-ipa="/ɪnˈfɔːs/ (v.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="opposition" data-lang="en-US" title="點擊發音：opposition">opposition</button></td><td class="ipa-cell">/ˌɒp.əˈzɪʃ.ən/ (n.)</td><td>對手、敵隊</td><td class="quote-cell">Our defense worked hard to block the opposition.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="opposition" data-item-type="單字" data-meaning="對手、敵隊" data-context="Our defense worked hard to block the opposition." data-ipa="/ˌɒp.əˈzɪʃ.ən/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="exclusively" data-lang="en-US" title="點擊發音：exclusively">exclusively</button></td><td class="ipa-cell">/ɪkˈskluː.sɪv.li/ (adv.)</td><td>專門地、完全地</td><td class="quote-cell">This indoor court is used exclusively for kids&#x27; classes.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="exclusively" data-item-type="單字" data-meaning="專門地、完全地" data-context="This indoor court is used exclusively for kids&#x27; classes." data-ipa="/ɪkˈskluː.sɪv.li/ (adv.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="synthetic" data-lang="en-US" title="點擊發音：synthetic">synthetic</button></td><td class="ipa-cell">/sɪnˈθet.ɪk/ (adj.)</td><td>人造合成的（非天然材質）</td><td class="quote-cell">Modern sports shoes often use lightweight synthetic fabrics.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="synthetic" data-item-type="單字" data-meaning="人造合成的（非天然材質）" data-context="Modern sports shoes often use lightweight synthetic fabrics." data-ipa="/sɪnˈθet.ɪk/ (adj.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="title" data-lang="en-US" title="點擊發音：title">title</button></td><td class="ipa-cell">/ˈtaɪ.təl/ (n.)</td><td>（體育）冠軍頭銜</td><td class="quote-cell">The school relay team won its first regional title.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="title" data-item-type="單字" data-meaning="（體育）冠軍頭銜" data-context="The school relay team won its first regional title." data-ipa="/ˈtaɪ.təl/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="division" data-lang="en-US" title="點擊發音：division">division</button></td><td class="ipa-cell">/dɪˈvɪʒ.ən/ (n.)</td><td>（體育）聯賽級別</td><td class="quote-cell">Their junior squad moved up to the first division.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="division" data-item-type="單字" data-meaning="（體育）聯賽級別" data-context="Their junior squad moved up to the first division." data-ipa="/dɪˈvɪʒ.ən/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="rival" data-lang="en-US" title="點擊發音：rival">rival</button></td><td class="ipa-cell">/ˈraɪ.vəl/ (n.)</td><td>競爭對手</td><td class="quote-cell">Both rival schools cheered politely at the closing ceremony.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="rival" data-item-type="單字" data-meaning="競爭對手" data-context="Both rival schools cheered politely at the closing ceremony." data-ipa="/ˈraɪ.vəl/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="tune in" data-lang="en-US" title="點擊發音：tune in">tune in</button></td><td class="ipa-cell">(phr. v.)</td><td>收看電視或收聽轉播</td><td class="quote-cell">Families tune in early to watch the opening kick.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="tune in" data-item-type="詞塊" data-meaning="收看電視或收聽轉播" data-context="Families tune in early to watch the opening kick." data-ipa="(phr. v.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="televised" data-lang="en-US" title="點擊發音：televised">televised</button></td><td class="ipa-cell">/ˈtel.ɪ.vaɪzd/ (adj.)</td><td>電視轉播的</td><td class="quote-cell">The charity final will be a televised weekend event.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="televised" data-item-type="單字" data-meaning="電視轉播的" data-context="The charity final will be a televised weekend event." data-ipa="/ˈtel.ɪ.vaɪzd/ (adj.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="B2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="concede" data-lang="en-US" title="點擊發音：concede">concede</button></td><td class="ipa-cell">/kənˈsiːd/ (v.)</td><td>失球、讓對手得分；承認失敗</td><td class="quote-cell">Strong communication helps defenders avoid conceding late goals.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="concede" data-item-type="單字" data-meaning="失球、讓對手得分；承認失敗" data-context="Strong communication helps defenders avoid conceding late goals." data-ipa="/kənˈsiːd/ (v.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="hence" data-lang="en-US" title="點擊發音：hence">hence</button></td><td class="ipa-cell">/hens/ (adv.)</td><td>因此、所以（正式用法）</td><td class="quote-cell">The grass was wet, hence the slower passes.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="hence" data-item-type="單字" data-meaning="因此、所以（正式用法）" data-context="The grass was wet, hence the slower passes." data-ipa="/hens/ (adv.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="close call" data-lang="en-US" title="點擊發音：close call">close call</button></td><td class="ipa-cell">(n.)</td><td>千鈞一髮、極接近的判決</td><td class="quote-cell">That shot hit the post—what a close call!</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="close call" data-item-type="詞塊" data-meaning="千鈞一髮、極接近的判決" data-context="That shot hit the post—what a close call!" data-ipa="(n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="agility" data-lang="en-US" title="點擊發音：agility">agility</button></td><td class="ipa-cell">/əˈdʒɪl.ə.ti/ (n.)</td><td>敏捷度、靈活度</td><td class="quote-cell">Cone drills improve balance, speed, and footwork agility.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="agility" data-item-type="單字" data-meaning="敏捷度、靈活度" data-context="Cone drills improve balance, speed, and footwork agility." data-ipa="/əˈdʒɪl.ə.ti/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="reflex" data-lang="en-US" title="點擊發音：reflex">reflex</button></td><td class="ipa-cell">/ˈriː.fleks/ (n.)</td><td>反射動作、快速反應</td><td class="quote-cell">Catching a fast bounce takes sharp hand-eye reflex.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="reflex" data-item-type="單字" data-meaning="反射動作、快速反應" data-context="Catching a fast bounce takes sharp hand-eye reflex." data-ipa="/ˈriː.fleks/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="all-rounder" data-lang="en-US" title="點擊發音：all-rounder">all-rounder</button></td><td class="ipa-cell">/ˌɔːlˈraʊn.dər/ (n.)</td><td>全能型選手</td><td class="quote-cell">She plays defense and attack like a true all-rounder.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="all-rounder" data-item-type="單字" data-meaning="全能型選手" data-context="She plays defense and attack like a true all-rounder." data-ipa="/ˌɔːlˈraʊn.dər/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="tackle" data-lang="en-US" title="點擊發音：tackle">tackle</button></td><td class="ipa-cell">/ˈtæk.əl/ (v./n.)</td><td>搶斷、鏟球攔截</td><td class="quote-cell">Time your tackle cleanly without touching the player&#x27;s ankles.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="tackle" data-item-type="單字" data-meaning="搶斷、鏟球攔截" data-context="Time your tackle cleanly without touching the player&#x27;s ankles." data-ipa="/ˈtæk.əl/ (v./n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="circumference" data-lang="en-US" title="點擊發音：circumference">circumference</button></td><td class="ipa-cell">/səˈkʌm.fər.əns/ (n.)</td><td>圓周長</td><td class="quote-cell">Measure the pumpkin&#x27;s circumference with a soft cloth tape.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="circumference" data-item-type="單字" data-meaning="圓周長" data-context="Measure the pumpkin&#x27;s circumference with a soft cloth tape." data-ipa="/səˈkʌm.fər.əns/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="inflated" data-lang="en-US" title="點擊發音：inflated">inflated</button></td><td class="ipa-cell">/ɪnˈfleɪ.tɪd/ (adj.)</td><td>充氣的、膨脹的</td><td class="quote-cell">Check that every bicycle tire is properly inflated.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="inflated" data-item-type="單字" data-meaning="充氣的、膨脹的" data-context="Check that every bicycle tire is properly inflated." data-ipa="/ɪnˈfleɪ.tɪd/ (adj.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="soggy" data-lang="en-US" title="點擊發音：soggy">soggy</button></td><td class="ipa-cell">/ˈsɒɡ.i/ (adj.)</td><td>濕透軟爛的、吸水變重的</td><td class="quote-cell">Playing in heavy rain left our socks completely soggy.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="soggy" data-item-type="單字" data-meaning="濕透軟爛的、吸水變重的" data-context="Playing in heavy rain left our socks completely soggy." data-ipa="/ˈsɒɡ.i/ (adj.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="rivalry" data-lang="en-US" title="點擊發音：rivalry">rivalry</button></td><td class="ipa-cell">/ˈraɪ.vəl.ri/ (n.)</td><td>長期競爭關係、世仇對決</td><td class="quote-cell">Friendly rivalry pushes both clubs to train harder.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="rivalry" data-item-type="單字" data-meaning="長期競爭關係、世仇對決" data-context="Friendly rivalry pushes both clubs to train harder." data-ipa="/ˈraɪ.vəl.ri/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="violent affair" data-lang="en-US" title="點擊發音：violent affair">violent affair</button></td><td class="ipa-cell">(n.)</td><td>粗暴混亂的事件／場合</td><td class="quote-cell">Fair-play rules keep sports fun, not a violent affair.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="violent affair" data-item-type="詞塊" data-meaning="粗暴混亂的事件／場合" data-context="Fair-play rules keep sports fun, not a violent affair." data-ipa="(n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C1" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C2"><td><span class="vocab-tag tag-C2">C2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="nick" data-lang="en-US" title="點擊發音：nick">nick</button></td><td class="ipa-cell">/nɪk/ (n.)</td><td>小刻痕、缺口（score 的詞源）</td><td class="quote-cell">Notice a tiny nick along the wooden bat&#x27;s edge.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="nick" data-item-type="單字" data-meaning="小刻痕、缺口（score 的詞源）" data-context="Notice a tiny nick along the wooden bat&#x27;s edge." data-ipa="/nɪk/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C2"><td><span class="vocab-tag tag-C2">C2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="hotly-contested" data-lang="en-US" title="點擊發音：hotly-contested">hotly-contested</button></td><td class="ipa-cell">/ˌhɒt.li kənˈtes.tɪd/ (adj.)</td><td>競爭極為激烈的</td><td class="quote-cell">Fans watched two hotly-contested junior matches on Sunday.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="hotly-contested" data-item-type="單字" data-meaning="競爭極為激烈的" data-context="Fans watched two hotly-contested junior matches on Sunday." data-ipa="/ˌhɒt.li kənˈtes.tɪd/ (adj.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="C2" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="penalty area" data-lang="en-US" title="點擊發音：penalty area">penalty area</button></td><td class="ipa-cell">/ˈpen.əl.ti ˈeə.ri.ə/ (n.)</td><td>罰球區、禁區（口語稱 the box）</td><td class="quote-cell">Defenders must avoid reckless tackles near any penalty area.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="penalty area" data-item-type="詞塊" data-meaning="罰球區、禁區（口語稱 the box）" data-context="Defenders must avoid reckless tackles near any penalty area." data-ipa="/ˈpen.əl.ti ˈeə.ri.ə/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="crossbar" data-lang="en-US" title="點擊發音：crossbar">crossbar</button></td><td class="ipa-cell">/ˈkrɒs.bɑːr/ (n.)</td><td>球門金屬橫樑</td><td class="quote-cell">The powerful kick rattled straight off the metal crossbar.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="crossbar" data-item-type="單字" data-meaning="球門金屬橫樑" data-context="The powerful kick rattled straight off the metal crossbar." data-ipa="/ˈkrɒs.bɑːr/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="touchline" data-lang="en-US" title="點擊發音：touchline">touchline</button></td><td class="ipa-cell">/ˈtʌtʃ.laɪn/ (n.)</td><td>球場邊線（美式：sideline）</td><td class="quote-cell">Substitutes wait patiently behind the white touchline.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="touchline" data-item-type="單字" data-meaning="球場邊線（美式：sideline）" data-context="Substitutes wait patiently behind the white touchline." data-ipa="/ˈtʌtʃ.laɪn/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="outfield player" data-lang="en-US" title="點擊發音：outfield player">outfield player</button></td><td class="ipa-cell">/ˈaʊt.fiːld ˈpleɪ.ər/ (n.)</td><td>非守門員之場上球員</td><td class="quote-cell">Every outfield player runs several kilometers during a match.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="outfield player" data-item-type="詞塊" data-meaning="非守門員之場上球員" data-context="Every outfield player runs several kilometers during a match." data-ipa="/ˈaʊt.fiːld ˈpleɪ.ər/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="free-kick" data-lang="en-US" title="點擊發音：free-kick">free-kick</button></td><td class="ipa-cell">/ˌfriːˈkɪk/ (n.)</td><td>自由球</td><td class="quote-cell">She curved a clever free-kick around the defensive wall.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="free-kick" data-item-type="單字" data-meaning="自由球" data-context="She curved a clever free-kick around the defensive wall." data-ipa="/ˌfriːˈkɪk/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="handball" data-lang="en-US" title="點擊發音：handball">handball</button></td><td class="ipa-cell">/ˈhænd.bɔːl/ (n.)</td><td>手球犯規</td><td class="quote-cell">Keep your arms tucked in to avoid an accidental handball.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="handball" data-item-type="單字" data-meaning="手球犯規" data-context="Keep your arms tucked in to avoid an accidental handball." data-ipa="/ˈhænd.bɔːl/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="offside" data-lang="en-US" title="點擊發音：offside">offside</button></td><td class="ipa-cell">/ˌɒfˈsaɪd/ (adj.)</td><td>越位</td><td class="quote-cell">The assistant raised a flag to signal an offside run.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="offside" data-item-type="單字" data-meaning="越位" data-context="The assistant raised a flag to signal an offside run." data-ipa="/ˌɒfˈsaɪd/ (adj.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="penalty shootout" data-lang="en-US" title="點擊發音：penalty shootout">penalty shootout</button></td><td class="ipa-cell">(n.)</td><td>點球大戰（PK 賽）</td><td class="quote-cell">Our school cup finished with an exciting penalty shootout.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="penalty shootout" data-item-type="詞塊" data-meaning="點球大戰（PK 賽）" data-context="Our school cup finished with an exciting penalty shootout." data-ipa="(n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="finishing" data-lang="en-US" title="點擊發音：finishing">finishing</button></td><td class="ipa-cell">/ˈfɪn.ɪ.ʃɪŋ/ (n.)</td><td>（足球）臨門一腳、終結能力</td><td class="quote-cell">Practicing calm shots improves a striker&#x27;s finishing.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="finishing" data-item-type="單字" data-meaning="（足球）臨門一腳、終結能力" data-context="Practicing calm shots improves a striker&#x27;s finishing." data-ipa="/ˈfɪn.ɪ.ʃɪŋ/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="bladder" data-lang="en-US" title="點擊發音：bladder">bladder</button></td><td class="ipa-cell">/ˈblæd.ər/ (n.)</td><td>膀胱（早期足球充氣內膽）</td><td class="quote-cell">Today&#x27;s sports balls use rubber bladders to hold air.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="bladder" data-item-type="單字" data-meaning="膀胱（早期足球充氣內膽）" data-context="Today&#x27;s sports balls use rubber bladders to hold air." data-ipa="/ˈblæd.ər/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="transfer fee" data-lang="en-US" title="點擊發音：transfer fee">transfer fee</button></td><td class="ipa-cell">(n.)</td><td>球員轉會費</td><td class="quote-cell">Top clubs sometimes pay a record transfer fee for stars.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="transfer fee" data-item-type="詞塊" data-meaning="球員轉會費" data-context="Top clubs sometimes pay a record transfer fee for stars." data-ipa="(n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="goalie" data-lang="en-US" title="點擊發音：goalie">goalie</button></td><td class="ipa-cell">/ˈɡəʊ.li/ (n.)</td><td>守門員（口語簡稱）</td><td class="quote-cell">Our goalie dove sideways to tip the shot away.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="goalie" data-item-type="單字" data-meaning="守門員（口語簡稱）" data-context="Our goalie dove sideways to tip the shot away." data-ipa="/ˈɡəʊ.li/ (n.)" data-accent="en-US" data-source="Sportopedia: Football 運動大百科：足球" data-tags="主題" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="pitch" data-lang="en-GB" title="點擊發音：pitch">pitch</button></td><td class="ipa-cell">/pɪtʃ/ (n.)</td><td>草地球場（美式：field）</td><td class="quote-cell">Morning dew made the stadium pitch sparkle green.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="pitch" data-item-type="單字" data-meaning="草地球場（美式：field）" data-context="Morning dew made the stadium pitch sparkle green." data-ipa="/pɪtʃ/ (n.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="level" data-lang="en-GB" title="點擊發音：level">level</button></td><td class="ipa-cell">/ˈlev.əl/ (adj.)</td><td>（比分）平手（美式：tied）</td><td class="quote-cell">Both teams stayed level heading into the final minute.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="level" data-item-type="單字" data-meaning="（比分）平手（美式：tied）" data-context="Both teams stayed level heading into the final minute." data-ipa="/ˈlev.əl/ (adj.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="send off" data-lang="en-GB" title="點擊發音：send off">send off</button></td><td class="ipa-cell">(phr. v.)</td><td>紅牌罰出場（美式：eject）</td><td class="quote-cell">A second yellow card forces the referee to send off a player.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="send off" data-item-type="詞塊" data-meaning="紅牌罰出場（美式：eject）" data-context="A second yellow card forces the referee to send off a player." data-ipa="(phr. v.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="kit" data-lang="en-GB" title="點擊發音：kit">kit</button></td><td class="ipa-cell">/kɪt/ (n.)</td><td>整套運動裝備（美式：gear / uniform）</td><td class="quote-cell">Don&#x27;t forget to pack your clean training kit tonight.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="kit" data-item-type="單字" data-meaning="整套運動裝備（美式：gear / uniform）" data-context="Don&#x27;t forget to pack your clean training kit tonight." data-ipa="/kɪt/ (n.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="boots" data-lang="en-GB" title="點擊發音：boots">boots</button></td><td class="ipa-cell">/buːts/ (n.)</td><td>足球釘鞋（美式：cleats）</td><td class="quote-cell">Brush dried mud off your boots after weekend practice.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="boots" data-item-type="單字" data-meaning="足球釘鞋（美式：cleats）" data-context="Brush dried mud off your boots after weekend practice." data-ipa="/buːts/ (n.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="studs" data-lang="en-GB" title="點擊發音：studs">studs</button></td><td class="ipa-cell">/stʌdz/ (n.)</td><td>足球鞋釘（美式：cleats）</td><td class="quote-cell">Plastic studs help players grip slippery turf safely.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="studs" data-item-type="單字" data-meaning="足球鞋釘（美式：cleats）" data-context="Plastic studs help players grip slippery turf safely." data-ipa="/stʌdz/ (n.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="shinpads" data-lang="en-GB" title="點擊發音：shinpads">shinpads</button></td><td class="ipa-cell">/ˈʃɪn.pædz/ (n.)</td><td>護脛／護腿板（美式：shin guards）</td><td class="quote-cell">Always slide your shinpads under long socks before kickoff.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="shinpads" data-item-type="單字" data-meaning="護脛／護腿板（美式：shin guards）" data-context="Always slide your shinpads under long socks before kickoff." data-ipa="/ˈʃɪn.pædz/ (n.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="strip" data-lang="en-GB" title="點擊發音：strip">strip</button></td><td class="ipa-cell">/strɪp/ (n.)</td><td>球隊專屬球衣套裝（美式：uniform）</td><td class="quote-cell">The visiting club wore its bright yellow away strip.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="strip" data-item-type="單字" data-meaning="球隊專屬球衣套裝（美式：uniform）" data-context="The visiting club wore its bright yellow away strip." data-ipa="/strɪp/ (n.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="draw" data-lang="en-GB" title="點擊發音：draw">draw</button></td><td class="ipa-cell">/drɔː/ (n.)</td><td>平手、和局（美式：tie）</td><td class="quote-cell">Both sides played bravely and earned a fair draw.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="draw" data-item-type="單字" data-meaning="平手、和局（美式：tie）" data-context="Both sides played bravely and earned a fair draw." data-ipa="/drɔː/ (n.)" data-accent="en-GB" data-source="Sportopedia: Football 運動大百科：足球" data-tags="英式" data-book-url="./sportopedia-football.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr></tbody></table></div></section>
       <section class="summary-section sec-printables" id="summary-printables"><div class="printables-intro no-print"><h2><span>附錄｜A4 實寸親子互動教具（共 5 頁）</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="callout callout-science" style="margin-bottom:14px;"><div class="callout-title">列印提示：請於列印視窗選擇「實際大小 100%（Actual Size）」</div><p style="margin:0; font-size:14px;">每張教具皆依 A4 有效版心（17.0 × 25.0 cm）1:1 繪製，點選上方「只列印 A4 教具」即可只印出這 5 頁教具，不含前方講義文字與參考資料。</p></div></div><div class="printables-list"><div class="printable-page"><div class="printable-header no-print"><h3>親子互動教具（一）｜A4 桌上足球場（1 : 500 真實比例）</h3><p class="printable-note no-print">列印時選擇「實際大小 100%」，紙上 1 公分 = 真實球場 5 公尺，可用直尺實測禁區與十二碼點距離。</p></div><img class="printable-img" decoding="async" src="./assets/sportopedia-football/Sportopedia_Football_printable_01_pitch.png" alt="親子互動教具（一）｜A4 桌上足球場（1 : 500 真實比例）"></div><div class="printable-page"><div class="printable-header no-print"><h3>親子互動教具（二）｜五人制 5 vs. 5 雙隊立牌（上：守門員、後衛、邊鋒）</h3><p class="printable-note no-print">左排為主隊（藍隊）、右排為客隊（紅隊），沿實線剪下並折成三角柱黏合即可對戰。</p></div><img class="printable-img" decoding="async" src="./assets/sportopedia-football/Sportopedia_Football_printable_02_standees_1.png" alt="親子互動教具（二）｜五人制 5 vs. 5 雙隊立牌（上：守門員、後衛、邊鋒）"></div><div class="printable-page"><div class="printable-header no-print"><h3>親子互動教具（三）｜5 vs. 5 立牌（下）＋ 裁判 ＋ 氣球足球 ＋ 計分板 ＋ 紅黃牌</h3><p class="printable-note no-print">含主客隊前鋒、主裁判立牌、紙氣球足球、可重複擦寫計分板與平面紅黃牌。</p></div><img class="printable-img" decoding="async" src="./assets/sportopedia-football/Sportopedia_Football_printable_03_standees_2.png" alt="親子互動教具（三）｜5 vs. 5 立牌（下）＋ 裁判 ＋ 氣球足球 ＋ 計分板 ＋ 紅黃牌"></div><div class="printable-page"><div class="printable-header no-print"><h3>親子互動教具（四）｜立體足球摺紙攻略（入門氣球版 ＆ 進階 32 片免膠水版）</h3><p class="printable-note no-print">包含 3–6 歲入門紙氣球步驟圖，以及進階 32 片免膠水立體足球（截角二十面體）教學 QR Code。</p></div><img class="printable-img" decoding="async" src="./assets/sportopedia-football/Sportopedia_Football_printable_04_origami_guide.png" alt="親子互動教具（四）｜立體足球摺紙攻略（入門氣球版 ＆ 進階 32 片免膠水版）"></div><div class="printable-page"><div class="printable-header no-print"><h3>親子互動教具（五）｜32 片摺紙足球精準裁切紙型（黑 4 ＋ 白 6）</h3><p class="printable-note no-print">列印時選擇「實際大小 100%」，此頁印 4 份即可備齊全套 32 片（黑 12 片＋白 20 片，另附備用片）。</p></div><img class="printable-img" decoding="async" src="./assets/sportopedia-football/Sportopedia_Football_printable_05_origami_template.png" alt="親子互動教具（五）｜32 片摺紙足球精準裁切紙型（黑 4 ＋ 白 6）"></div></div></section>
 
       <section class="summary-section refs-section">
@@ -1177,6 +1311,17 @@
         <ul class="refs-list"><li>原著百科：Skinner, A., &amp; Long, M. Sportopedia: An Illustrated Introduction to the World of Sport (pp. 8–9, Football). Wide Eyed Editions.</li><li>足球規則與場地標準：IFAB (International Football Association Board) — Laws of the Game（球場尺寸、球門規格、越位與球門線技術規範）。</li><li>材料科學與裝備歷史：FIFA Quality Programme for Footballs（合成材質與吸水性測試標準）；Football History — Evolution of the Football &amp; Red/Yellow Cards (Ken Aston, 1970).</li><li>在地足球與場館資訊：中華民國足球協會（CTFA）台灣企業甲級足球聯賽與木蘭聯賽公開資料、臺中市太原足球場、日本職業足球聯賽（J.League）及 JFA 足球文化體驗館（blue-ing!）。</li><li>摺紙足球互動教具參考：傳統紙氣球（Origami Balloon）吹氣摺法；YouTube「Ashraful Crafts - Made Easy」— How to Make Paper Football Ball Easy（https://www.youtube.com/watch?v=uvhlwK7hoL8）；wikiHow — How to Make a Paper Soccer Ball。</li><li>五人制足球規範：FIFA Futsal Laws of the Game（5 人制人數、4 秒規則、無越位、累積犯規與 1-2-1 菱形陣型標準）。</li></ul>
       </section>
     </main>
+
+    <section class="voice-bar no-print" id="voice-bar" aria-label="即時發音聲線設定">
+      <div class="voice-bar-info">
+        <span class="voice-bar-label">即時發音聲線</span>
+        <span class="voice-bar-current" id="voice-current-label">偵測自然人聲中…</span>
+      </div>
+      <div class="voice-bar-controls">
+        <select id="voice-select" class="voice-select" aria-label="選擇英文發音人聲" onchange="onVoiceSelectChange(this.value)"></select>
+        <button type="button" class="voice-test-btn" onclick="testSelectedVoice()">試聽</button>
+      </div>
+    </section>
 
     <footer class="site-footer">
       <div class="footer-brand wm-a">
@@ -1190,7 +1335,95 @@
     </footer>
   </div>
 
+  <div class="vocab-toast no-print" id="vocab-toast" role="status" aria-live="polite"></div>
+
   <script>
+    (function initVocabBasket() {
+      var VKEY = 'brainbites_vocab_v1';
+      var tTimer = null;
+      function todayISO() {
+        var d = new Date();
+        return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+      }
+      function itemKey(entry, itemType) {
+        return String(entry || '').trim().toLowerCase() + '||' + String(itemType || '單字').trim();
+      }
+      function readBasket() {
+        try {
+          var raw = localStorage.getItem(VKEY);
+          var arr = raw ? JSON.parse(raw) : [];
+          return Array.isArray(arr) ? arr : [];
+        } catch (e) {
+          return [];
+        }
+      }
+      function writeBasket(arr) {
+        try {
+          localStorage.setItem(VKEY, JSON.stringify(arr));
+        } catch (e) {}
+      }
+      function toast(msg) {
+        var el = document.getElementById('vocab-toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(tTimer);
+        tTimer = setTimeout(function() { el.classList.remove('show'); }, 2000);
+      }
+      function syncBasketUI() {
+        var list = readBasket();
+        var set = {};
+        list.forEach(function(it) {
+          if (it && it.Entry) set[itemKey(it.Entry, it.ItemType || (String(it.Entry).indexOf(' ') !== -1 ? '詞塊' : '單字'))] = true;
+        });
+        var cntEl = document.getElementById('vocab-basket-count');
+        if (cntEl) cntEl.textContent = String(list.length);
+        document.querySelectorAll('.vocab-basket-btn').forEach(function(btn) {
+          var k = itemKey(btn.getAttribute('data-entry'), btn.getAttribute('data-item-type'));
+          var saved = !!set[k];
+          btn.classList.toggle('saved', saved);
+          btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+          btn.innerHTML = saved ? '&#129530; 已進籃' : '&#129473; 收藏';
+        });
+      }
+      window.toggleVocabBasket = function(btn) {
+        var entry = (btn.getAttribute('data-entry') || '').trim();
+        var itemType = (btn.getAttribute('data-item-type') || '單字').trim();
+        if (!entry) return;
+        var k = itemKey(entry, itemType);
+        var list = readBasket();
+        var idx = list.findIndex(function(it) {
+          return it && itemKey(it.Entry, it.ItemType || (String(it.Entry).indexOf(' ') !== -1 ? '詞塊' : '單字')) === k;
+        });
+        if (idx === -1) {
+          list.unshift({
+            Entry: entry,
+            ItemType: itemType,
+            MeaningZh: (btn.getAttribute('data-meaning') || '').trim(),
+            ContextEn: (btn.getAttribute('data-context') || '').trim(),
+            IPA: (btn.getAttribute('data-ipa') || '').trim(),
+            Accent: (btn.getAttribute('data-accent') || 'en-US').trim(),
+            Source: (btn.getAttribute('data-source') || '').trim(),
+            Pinned: '',
+            Topic: '',
+            Tags: (btn.getAttribute('data-tags') || '').trim(),
+            Notes: '',
+            Status: 'new',
+            addedAt: todayISO(),
+            bookUrl: (btn.getAttribute('data-book-url') || '').trim()
+          });
+          writeBasket(list);
+          toast('🧺 已把「' + entry + '」放進單字野餐籃！');
+        } else {
+          list.splice(idx, 1);
+          writeBasket(list);
+          toast('已將「' + entry + '」從野餐籃移除');
+        }
+        syncBasketUI();
+      };
+      syncBasketUI();
+    })();
+
     (function initGuideShelf() {
       var KEY = 'brainbites_shelf_v1';
       function normId(raw) {
@@ -1294,48 +1527,187 @@
       });
     }
 
-    // Built-in Web Speech API pronunciation (no external page jump)
+    // Built-in Web Speech API pronunciation (natural voices only, blacklist novelty/robotic voices, persistent user preference)
     (function initWordSpeech() {
+      var VOICE_PREF_KEY = 'brainbites_voice_pref_v1';
       var cachedVoices = [];
       var activeBtn = null;
       var clearTimer = null;
-      var noveltyRe = /Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox/i;
+      var BLOCKED_VOICE_RE = /\b(Albert|Bad News|Bahh|Bells|Boing|Bruce|Bubbles|Cellos|Deranged|Eddy|Flo|Fred|Good News|Grandma|Grandpa|Hysterical|Jester|Junior|Kathy|Organ|Pipe Organ|Princess|Ralph|Reed|Rocko|Sandy|Shelley|Superstar|Trinoids|Vicki|Whisper|Wobble|Zarvox|eSpeak)\b/i;
+
+      var PRIORITY_LISTS = {
+        'en-us': ['Ava', 'Zoe', 'Samantha', 'Google US English', 'Microsoft Aria', 'Microsoft Jenny', 'Nicky', 'Allison', 'Alex', 'Microsoft Guy'],
+        'en-gb': ['Serena', 'Daniel', 'Martha', 'Kate', 'Stephanie', 'Google UK English Female', 'Google UK English Male', 'Microsoft Sonia', 'Microsoft Libby', 'Arthur'],
+        'en-au': ['Karen', 'Matilda', 'Lee', 'Google Australian English', 'Microsoft Natasha']
+      };
+
+      function readSavedVoiceName() {
+        try {
+          var raw = localStorage.getItem(VOICE_PREF_KEY);
+          if (!raw) return '__auto__';
+          var obj = JSON.parse(raw);
+          return (obj && obj.voiceName) ? String(obj.voiceName) : '__auto__';
+        } catch (e) {
+          return '__auto__';
+        }
+      }
+
+      function writeSavedVoiceName(name) {
+        try {
+          localStorage.setItem(VOICE_PREF_KEY, JSON.stringify({ voiceName: name || '__auto__' }));
+        } catch (e) {}
+      }
+
+      function isCleanEnglishVoice(v) {
+        if (!v || !v.lang) return false;
+        var lang = v.lang.toLowerCase().replace('_', '-');
+        if (lang.indexOf('en') !== 0) return false;
+        if (BLOCKED_VOICE_RE.test(v.name || '')) return false;
+        return true;
+      }
+
+      function qualityBonus(name) {
+        var n = String(name || '');
+        if (/Premium/i.test(n)) return 300;
+        if (/Enhanced/i.test(n)) return 240;
+        if (/Natural|Neural/i.test(n)) return 200;
+        if (/Google/i.test(n)) return 120;
+        return 0;
+      }
+
+      function scoreVoiceForLang(v, normLang) {
+        var vLang = (v.lang || '').toLowerCase().replace('_', '-');
+        var vName = v.name || '';
+        var score = qualityBonus(vName);
+        if (vLang === normLang) score += 1000;
+        else if (vLang.indexOf('en-us') === 0 || vLang.indexOf('en-gb') === 0 || vLang.indexOf('en-au') === 0) score += 20;
+
+        var list = PRIORITY_LISTS[normLang] || PRIORITY_LISTS['en-us'];
+        for (var i = 0; i < list.length; i++) {
+          if (vName.toLowerCase().indexOf(list[i].toLowerCase()) !== -1) {
+            score += (160 - i * 12);
+            break;
+          }
+        }
+        if (v.localService) score += 8;
+        return score;
+      }
+
+      function getCleanVoices() {
+        if (!cachedVoices.length && 'speechSynthesis' in window) {
+          cachedVoices = window.speechSynthesis.getVoices() || [];
+        }
+        return cachedVoices.filter(isCleanEnglishVoice);
+      }
+
+      function pickAutoVoice(targetLang) {
+        var clean = getCleanVoices();
+        if (!clean.length) return null;
+        var norm = (targetLang || 'en-US').toLowerCase().replace('_', '-');
+        if (norm !== 'en-us' && norm !== 'en-gb' && norm !== 'en-au') norm = 'en-us';
+        var best = null;
+        var bestScore = -1;
+        clean.forEach(function(v) {
+          var s = scoreVoiceForLang(v, norm);
+          if (s > bestScore) {
+            bestScore = s;
+            best = v;
+          }
+        });
+        return best;
+      }
+
+      function pickVoice(targetLang) {
+        var clean = getCleanVoices();
+        if (!clean.length) return null;
+        var saved = readSavedVoiceName();
+        if (saved && saved !== '__auto__') {
+          var pinned = clean.find(function(v) { return v.name === saved; });
+          if (pinned) return pinned;
+        }
+        return pickAutoVoice(targetLang);
+      }
+
+      function renderVoiceBar() {
+        var sel = document.getElementById('voice-select');
+        var lbl = document.getElementById('voice-current-label');
+        var bar = document.getElementById('voice-bar');
+        if (!('speechSynthesis' in window)) {
+          if (bar) bar.style.display = 'none';
+          return;
+        }
+        var clean = getCleanVoices();
+        if (!clean.length) {
+          if (lbl) lbl.textContent = '系統預設英文語音';
+          if (sel) sel.innerHTML = '<option value="__auto__">自動挑選自然人聲</option>';
+          return;
+        }
+        var sorted = clean.slice().sort(function(a, b) {
+          var sa = Math.max(scoreVoiceForLang(a, 'en-us'), scoreVoiceForLang(a, 'en-gb'), scoreVoiceForLang(a, 'en-au'));
+          var sb = Math.max(scoreVoiceForLang(b, 'en-us'), scoreVoiceForLang(b, 'en-gb'), scoreVoiceForLang(b, 'en-au'));
+          return sb - sa;
+        });
+        var saved = readSavedVoiceName();
+        var autoUS = pickAutoVoice('en-US');
+        var autoGB = pickAutoVoice('en-GB');
+        if (sel) {
+          var opts = '<option value="__auto__">自動挑選（美／英自然人聲）</option>';
+          sorted.forEach(function(v) {
+            var tag = v.lang ? (' [' + v.lang + ']') : '';
+            var selected = (saved === v.name) ? ' selected' : '';
+            opts += '<option value="' + v.name.replace(/"/g, '&quot;') + '"' + selected + '>' + v.name.replace(/</g, '&lt;') + tag + '</option>';
+          });
+          sel.innerHTML = opts;
+          if (saved !== '__auto__' && !sorted.some(function(v) { return v.name === saved; })) {
+            sel.value = '__auto__';
+          } else {
+            sel.value = saved;
+          }
+        }
+        if (lbl) {
+          if (saved !== '__auto__') {
+            var pv = sorted.find(function(v) { return v.name === saved; });
+            if (pv) {
+              lbl.textContent = '已指定：' + pv.name + ' (' + pv.lang + ')';
+              return;
+            }
+          }
+          var parts = [];
+          if (autoUS) parts.push('美 ' + autoUS.name);
+          if (autoGB && (!autoUS || autoGB.name !== autoUS.name)) parts.push('英 ' + autoGB.name);
+          lbl.textContent = parts.length ? ('目前抓到：' + parts.join(' ｜ ')) : '系統預設英文語音';
+        }
+      }
 
       function refreshVoices() {
         if (!('speechSynthesis' in window)) return;
         cachedVoices = window.speechSynthesis.getVoices() || [];
+        renderVoiceBar();
       }
       if ('speechSynthesis' in window) {
         refreshVoices();
         if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
           window.speechSynthesis.onvoiceschanged = refreshVoices;
         }
+        setTimeout(refreshVoices, 400);
       }
 
-      function pickVoice(targetLang) {
-        if (!cachedVoices.length) refreshVoices();
-        if (!cachedVoices.length) return null;
-        var norm = (targetLang || 'en-US').toLowerCase().replace('_', '-');
-        var preferredNames = norm.indexOf('en-gb') === 0
-          ? ['Daniel', 'Martha', 'Serena', 'Google UK English Female', 'Google UK English Male', 'Microsoft Sonia', 'Microsoft Libby', 'Arthur']
-          : ['Samantha', 'Ava', 'Alex', 'Nicky', 'Allison', 'Google US English', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Guy'];
+      window.onVoiceSelectChange = function(val) {
+        writeSavedVoiceName(val || '__auto__');
+        renderVoiceBar();
+      };
 
-        var exact = cachedVoices.filter(function(v) {
-          return v.lang && v.lang.toLowerCase().replace('_', '-') === norm && !noveltyRe.test(v.name || '');
-        });
-        for (var i = 0; i < preferredNames.length; i++) {
-          for (var j = 0; j < exact.length; j++) {
-            if ((exact[j].name || '').indexOf(preferredNames[i]) !== -1) return exact[j];
-          }
-        }
-        if (exact.length) return exact[0];
-
-        var prefix = norm.split('-')[0];
-        var fallback = cachedVoices.filter(function(v) {
-          return v.lang && v.lang.toLowerCase().indexOf(prefix) === 0 && !noveltyRe.test(v.name || '');
-        });
-        return fallback.length ? fallback[0] : null;
-      }
+      window.testSelectedVoice = function() {
+        if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+        var synth = window.speechSynthesis;
+        if (synth.speaking || synth.pending) synth.cancel();
+        var chosen = pickVoice('en-US');
+        var utter = new SpeechSynthesisUtterance("Hello! Let's read together.");
+        utter.lang = (chosen && chosen.lang) ? chosen.lang : 'en-US';
+        utter.rate = 1.0;
+        if (chosen) utter.voice = chosen;
+        synth.speak(utter);
+      };
 
       function clearSpeakingState(btn) {
         if (clearTimer) {
@@ -1364,9 +1736,9 @@
 
         var targetLang = btn.dataset.lang || 'en-US';
         var utter = new SpeechSynthesisUtterance(text);
-        utter.lang = targetLang;
-        utter.rate = 1.0;
         var chosen = pickVoice(targetLang);
+        utter.lang = (chosen && chosen.lang) ? chosen.lang : targetLang;
+        utter.rate = 1.0;
         if (chosen) utter.voice = chosen;
 
         activeBtn = btn;

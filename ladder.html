@@ -1300,60 +1300,28 @@
         </div>
         <div class="top-tools">
           <div class="top-actions">
-            <button type="button" class="usage-toggle" id="btnUsageGuide" onclick="toggleUsageGuide()">＋ 打卡紀錄怎麼存？加到桌面、換手機與還原教學</button>
+            <button type="button" class="usage-toggle" id="btnUsageGuide" data-help-toggle data-closed-label="＋ 使用與備份指南（手機桌面・書架・單字野餐籃・足跡）" data-open-label="－ 收合使用與備份指南" onclick="toggleBrainBitesHelp()">＋ 使用與備份指南（手機桌面・書架・單字野餐籃・足跡）</button>
             <button class="btn btn-sm" onclick="openBday()">生日設定</button>
             <a class="btn btn-sm" id="btnDemoEntry" style="text-decoration:none;color:var(--amber);border-color:#E2C49A;background:#FFFBF5;" href="./ladder.html?demo=1#footprint">看範本（2 年足跡）</a>
           </div>
           <div class="backup-subrow">
             <span class="backup-hint" id="backupHint"></span>
-            <button type="button" class="italic-act" onclick="exportJson()">下載備份</button>
+            <button type="button" class="italic-act" onclick="exportJson()">下載備份(JSON)</button>
             <span style="color:var(--wood);">／</span>
-            <button type="button" class="italic-act" onclick="document.getElementById('impFile').click()">還原備份</button>
+            <button type="button" class="italic-act" onclick="document.getElementById('impFile').click()">還原JSON</button>
+            <span style="color:var(--wood);">｜</span>
+            <button type="button" class="italic-act" onclick="exportFootprintCsv()">匯出足跡CSV</button>
+            <span style="color:var(--wood);">／</span>
+            <button type="button" class="italic-act" onclick="document.getElementById('impCsvFile').click()">匯入CSV</button>
             <input type="file" id="impFile" accept=".json" style="display:none" onchange="importJson(event)">
+            <input type="file" id="impCsvFile" accept=".csv,text/csv" style="display:none" onchange="importFootprintCsv(event)">
           </div>
         </div>
       </div>
       <h1>備料櫃與閱讀足跡</h1>
       <p class="subtitle">放鬆心情和孩子溫馨共讀，順便感受學習英文的樂趣</p>
 
-      <div class="usage-guide" id="usageGuide" aria-label="打卡紀錄使用與備份教學">
-        <div class="usage-head">
-          <strong>開始記錄前，花 1 分鐘看懂紀錄存哪裡、怎麼備份與還原：</strong>
-          <button type="button" class="btn btn-sm" onclick="toggleUsageGuide()">收合</button>
-        </div>
-        <div class="usage-grid">
-          <div class="usage-card">
-            <h4><span class="usage-num">1</span>紀錄存在哪裡？會被別人看到嗎？</h4>
-            <p>所有打卡、生活筆記、孩子生日與移出書單，都<strong>只存在你目前打開這個網頁的手機／電腦瀏覽器裡</strong>，不會上傳雲端、免註冊帳號，網站作者也看不到。日後網站上架新導讀頁時，只會更新書單與講義連結，不會蓋掉你的舊紀錄。</p>
-          </div>
-          <div class="usage-card">
-            <h4><span class="usage-num">2</span>太久沒開會不見嗎？（必看！）</h4>
-            <p>如果只用 iPhone Safari 一般分頁開著、且<strong>超過 7 天沒點開</strong>，系統有可能自動清掉本機資料。<strong>建議先「加到手機主畫面」</strong>（iPhone Safari 點底部「分享 → 加入主畫面」；Android Chrome 點右上角「⋮ → 加到主畫面」），從桌面圖示開啟就能長久保留。</p>
-          </div>
-          <div class="usage-card">
-            <h4><span class="usage-num">3</span>怎麼下載備份？（建議每月底一次）</h4>
-            <ol>
-              <li>點本頁右上角斜體字<strong>「下載備份」</strong>（檔名會是 brainbites_footprint_日期.json）。</li>
-              <li><strong>iPhone</strong>：點「下載」後，檔案會存在內建的<strong>「檔案」App →「下載項目」</strong>（或點 Safari 網址列旁的向下箭頭即可看到）。</li>
-              <li><strong>Android／電腦</strong>：檔案會自動存進<strong>「下載（Downloads）」</strong>資料夾。</li>
-              <li>把這個小檔分享傳到<strong>自己的 LINE 一人群組</strong>或雲端硬碟，全程只要 5 秒。</li>
-            </ol>
-          </div>
-          <div class="usage-card">
-            <h4><span class="usage-num">4</span>換手機或紀錄不見，怎麼「還原備份」？</h4>
-            <ol>
-              <li><strong>先把備份檔存回這支新手機</strong>：去 LINE 一人群組點開之前的 .json 檔 → iPhone 點右上角「分享 → <strong>儲存到檔案</strong>」；Android 點「下載」。</li>
-              <li>用 Safari / Chrome 打開本頁（建議先加到桌面），點本頁右上角斜體字<strong>「還原備份」</strong>（不用按右鍵，也不用到瀏覽器設定裡找）。</li>
-              <li>畫面會自動跳出選檔視窗：iPhone 點<strong>「選擇檔案」</strong>、Android／電腦進<strong>「下載項目」</strong>，點一下那個 .json 檔。</li>
-              <li>完成！系統會把檔案內容<strong>讀回這支手機的網頁裡</strong>，歷年足跡與書單瞬間全數恢復。</li>
-            </ol>
-          </div>
-        </div>
-        <div class="usage-tip">
-          <span><strong>小提醒：</strong>若是從 LINE 或 IG 裡點開連結，請先點右下角「使用預設瀏覽器開啟（Safari / Chrome）」再開始記錄，避免內建視窗關掉後紀錄被清空。</span>
-          <button type="button" class="btn btn-sm btn-forest" onclick="exportJson()">立刻下載備份</button>
-        </div>
-      </div>
+      <div id="shared-help-guide" aria-label="使用與備份指南"></div>
     </header>
 
     <div class="main-tabs">
@@ -4775,14 +4743,7 @@
     function closeBday() { document.getElementById('bdayModal').classList.remove('show'); }
     function saveBday() { state.birthday = document.getElementById('bdayInp').value; save(); closeBday(); renderPeriod(); toast('已更新本機生日'); }
 
-    function toggleUsageGuide() {
-      const box = document.getElementById('usageGuide');
-      const btn = document.getElementById('btnUsageGuide');
-      const open = box.classList.toggle('open');
-      btn.textContent = open
-        ? '－ 收合打卡與備份教學'
-        : '＋ 打卡紀錄怎麼存？加到桌面、換手機與還原教學';
-    }
+    function toggleUsageGuide() { if (typeof window.toggleBrainBitesHelp === 'function') window.toggleBrainBitesHelp(); }
 
     function renderBackupHint() {
       const el = document.getElementById('backupHint');
@@ -4832,6 +4793,100 @@
       r.readAsText(f); ev.target.value = '';
     }
 
+    function fpCsvEscape(val) {
+      const s = String(val === undefined || val === null ? '' : val);
+      return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+    }
+
+    function parseFpCsvRows(text) {
+      const s = String(text || '').replace(/^\uFEFF/, '');
+      const rows = [];
+      let row = [], cur = '', inQ = false;
+      for (let i = 0; i < s.length; i++) {
+        const ch = s[i];
+        if (inQ) {
+          if (ch === '"') {
+            if (i + 1 < s.length && s[i + 1] === '"') { cur += '"'; i++; }
+            else inQ = false;
+          } else cur += ch;
+        } else {
+          if (ch === '"') inQ = true;
+          else if (ch === ',') { row.push(cur); cur = ''; }
+          else if (ch === '\r') { if (i + 1 < s.length && s[i + 1] === '\n') i++; row.push(cur); rows.push(row); row = []; cur = ''; }
+          else if (ch === '\n') { row.push(cur); rows.push(row); row = []; cur = ''; }
+          else cur += ch;
+        }
+      }
+      if (cur.length || row.length) { row.push(cur); rows.push(row); }
+      return rows.filter(r => r.some(c => String(c || '').trim() !== ''));
+    }
+
+    function exportFootprintCsv() {
+      const logs = Array.isArray(state.logs) ? state.logs : [];
+      if (!logs.length) { toast('目前還沒有共讀足跡可以匯出'); return; }
+      state.lastBackupAt = new Date().toISOString().slice(0, 10);
+      save();
+      renderBackupHint();
+      const sorted = logs.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+      const out = ['Date,Book,Modes,Note'];
+      sorted.forEach(l => {
+        const modesStr = Array.isArray(l.modes) ? l.modes.join(';') : String(l.modes || '');
+        out.push([l.date || '', l.book || '', modesStr, l.note || ''].map(fpCsvEscape).join(','));
+      });
+      const csvContent = '\uFEFF' + out.join('\r\n') + '\r\n';
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `brainbites_footprint_${state.lastBackupAt}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      toast(`已匯出 ${sorted.length} 筆共讀足跡 CSV（UTF-8 BOM）`);
+    }
+
+    function importFootprintCsv(ev) {
+      const f = ev.target.files && ev.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          const rows = parseFpCsvRows(r.result || '');
+          if (rows.length < 2) { toast('CSV 裡沒有讀到有效足跡'); return; }
+          const hdrs = rows[0].map(h => String(h || '').replace(/^\uFEFF/, '').trim());
+          const pick = (obj, keys) => {
+            for (const k of keys) {
+              if (obj[k] !== undefined && String(obj[k]).trim() !== '') return String(obj[k]).trim();
+            }
+            return '';
+          };
+          state.logs = Array.isArray(state.logs) ? state.logs : [];
+          const seen = new Set(state.logs.map(l => `${String(l.date || '').trim()}||${String(l.book || '').trim()}||${String(l.note || '').trim()}`));
+          let added = 0;
+          let maxId = state.logs.reduce((m, l) => Math.max(m, Number(l.id) || 0), 1000);
+          for (let i = 1; i < rows.length; i++) {
+            const obj = {};
+            hdrs.forEach((h, idx) => { obj[h] = rows[i][idx] !== undefined ? rows[i][idx] : ''; });
+            const date = pick(obj, ['Date', 'date', '日期']) || todayISO();
+            const book = pick(obj, ['Book', 'book', '書名']);
+            const modesRaw = pick(obj, ['Modes', 'modes', '模式', '共讀方式']);
+            const note = pick(obj, ['Note', 'note', '心得', '筆記']);
+            if (!book && !note) continue;
+            const key = `${date}||${book}||${note}`;
+            if (seen.has(key)) continue;
+            seen.add(key);
+            const modes = modesRaw ? modesRaw.split(/[;,、|/]+/).map(x => x.trim()).filter(Boolean) : [];
+            state.logs.push({ id: ++maxId, date, book, modes, note });
+            added++;
+          }
+          state.logs.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+          save(); renderAll();
+          toast(added > 0 ? `已匯入 ${added} 筆共讀足跡（重複項目已自動略過）` : '這份 CSV 的足跡原本都已存在囉！');
+        } catch (e) { toast('CSV 格式解析失敗'); }
+      };
+      r.readAsText(f, 'utf-8'); ev.target.value = '';
+    }
+
     function renderAll() {
       renderMetrics();
       renderBackupHint();
@@ -4873,5 +4928,6 @@
     if (window.location.hash === '#footprint') switchTab('footprint');
     renderAll();
   </script>
+<script src="./assets/brand/help_guide.js"></script>
 </body>
 </html>
