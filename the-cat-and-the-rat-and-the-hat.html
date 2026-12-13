@@ -32,7 +32,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-14",
   "learningResourceType": "Reading Guide",
   "educationalUse": "Parent-child shared reading & classroom teaching",
   "author": {
@@ -98,6 +98,7 @@
       --tag-C2: #9A3F2B;
       --tag-domain: #5B21B6;
       --tag-uk: #5C574F;
+      --tag-us: #5C574F;
 
       --font-zh: 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', sans-serif;
       --font-en: 'Inter', 'Calibri', 'Segoe UI', sans-serif;
@@ -205,21 +206,22 @@
       font-family: var(--font-zh);
       font-size: 13.5px;
       font-weight: 700;
-      color: var(--brand-amber);
+      color: var(--color-muted);
       background: #FFFDF9;
-      border: 1px solid #E2C49A;
+      border: 1px solid #DDD5C7;
       padding: 7px 14px;
       border-radius: 999px;
       cursor: pointer;
       transition: background 0.15s, border-color 0.15s, color 0.15s;
     }
     .shelf-toggle-btn:hover {
-      background: var(--brand-amber-soft);
-      border-color: var(--brand-amber);
+      background: var(--brand-sage-soft);
+      border-color: var(--brand-sage);
+      color: var(--brand-sage);
     }
     .shelf-toggle-btn.saved {
-      background: var(--brand-amber);
-      border-color: var(--brand-amber);
+      background: var(--brand-sage);
+      border-color: var(--brand-sage);
       color: #FFFFFF;
     }
     .brand-link {
@@ -777,6 +779,20 @@
       gap: 6px;
       margin: 12px 0;
     }
+    /* Vocab category filter stays pinned right under the sticky quick-jump bar */
+    .sec-vocab .filter-bar {
+      position: sticky;
+      top: calc(var(--qj-h, 52px) + 4px);
+      z-index: 55;
+      align-items: center;
+      margin: 12px -8px 8px;
+      padding: 7px 8px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(45, 58, 48, 0.06);
+    }
     .filter-btn {
       background: var(--bg-stripe);
       border: 1px solid var(--border-light);
@@ -1000,8 +1016,105 @@
     .tag-C2 { color: var(--tag-C2); }
     .tag-主題 { color: var(--tag-domain); }
     .tag-英式 { color: var(--tag-uk); }
+    .tag-美式 { color: var(--tag-us); }
     .ipa-cell { font-family: var(--font-en); color: var(--color-muted); white-space: nowrap; }
     .quote-cell { font-family: var(--font-en); color: var(--color-en); font-style: italic; }
+
+    .yt-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .yt-lic-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .yt-lic-ok {
+      background: var(--bg-science);
+      color: var(--color-science);
+      border: 1px solid #B7D2C3;
+    }
+    .yt-lic-warn {
+      background: #FDF4E9;
+      color: var(--color-phonics);
+      border: 1px solid #EBCFB8;
+    }
+    .yt-perm-note {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      color: var(--color-muted);
+    }
+    .yt-actions {
+      margin-bottom: 10px;
+    }
+    .yt-watch-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: var(--color-lang);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 7px;
+      transition: opacity 0.15s;
+    }
+    .yt-watch-btn:hover { opacity: 0.9; }
+    .yt-ts-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .yt-ts-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      background: #FFFFFF;
+      color: var(--color-lang);
+      border: 1px solid #C8D7E4;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .yt-ts-pill span {
+      font-family: var(--font-en);
+      color: var(--color-muted);
+      font-size: 12px;
+    }
+    .yt-ts-pill:hover {
+      background: var(--color-lang);
+      color: #FFFFFF;
+      border-color: var(--color-lang);
+    }
+    .yt-ts-pill:hover span { color: #E2ECF4; }
+
+    .sel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .sel-card {
+      background: #FFFDF8;
+      border: 1px solid #E6D8BE;
+      border-left: 4px solid var(--brand-amber);
+      border-radius: 9px;
+      padding: 12px 14px;
+    }
+    .sel-card-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      margin-bottom: 5px;
+    }
 
     .refs-list {
       font-size: 13.5px;
@@ -1249,7 +1362,7 @@
   <div class="container" id="top">
     <div class="top-nav no-print">
       <a class="back-link no-print" href="./index.html">&larr; 回到阿嚼的備料櫃</a>
-      <button type="button" class="shelf-toggle-btn no-print" data-book-id="the-cat-and-the-rat-and-the-hat" onclick="toggleGuideShelf()">&#9734; 收進書架</button>
+      <button type="button" class="shelf-toggle-btn no-print" data-book-id="the-cat-and-the-rat-and-the-hat" onclick="toggleGuideShelf()">🍚 收進書架</button>
     </div>
 
     <nav class="quick-jump-bar no-print" aria-label="快速跳轉至字彙表與統整表"><span class="qj-label">快速跳轉</span><div class="qj-links"><a class="qj-pill qj-vocab" href="#summary-vocab">字彙總表（17）</a><a class="qj-pill qj-science" href="#summary-science">科普統整表</a><a class="qj-pill qj-phonics" href="#summary-phonics">自然拼讀總表</a><a class="qj-pill qj-printables" href="#summary-printables">A4 教具（2 頁）</a></div></nav>
@@ -1265,7 +1378,7 @@
         <div class="hero-info">
           <div class="hero-top-row">
             <div class="hero-eyebrow">BRAINBITES PANTRY｜繪本共讀備料單</div>
-            <div class="hero-update-pill">Last Updated: 2026-12-10</div>
+            <div class="hero-update-pill">Last Updated: 2026-12-14</div>
           </div>
           <h1>The Cat and the Rat and the Hat 貓、老鼠和帽子</h1>
           <p class="hero-meta">作者：Em Lynas（艾姆・萊納斯）｜繪者：Matt Hunt（麥特・杭特）</p>
@@ -1279,7 +1392,7 @@
 
     <div class="guide-shelf-bar no-print" aria-label="加入我的書架">
       <span>家裡有這本書或想一起共讀嗎？收進「我的書架」，回首頁就能隨時管理專屬書單，並分享到 LINE 或 IG：</span>
-      <button type="button" class="shelf-toggle-btn" id="guide-shelf-btn" data-book-id="the-cat-and-the-rat-and-the-hat" onclick="toggleGuideShelf()">&#9734; 收進書架</button>
+      <button type="button" class="shelf-toggle-btn" id="guide-shelf-btn" data-book-id="the-cat-and-the-rat-and-the-hat" onclick="toggleGuideShelf()">🍚 收進書架</button>
     </div>
 
     <nav class="print-toolbar no-print" aria-label="A4 列印工具">
@@ -1295,6 +1408,8 @@
       <p style="margin:0; font-size:15px;">一隻大黑貓原本安逸地坐在地墊（mat）上玩耍、睡覺與做夢；這時，一隻戴著漂亮大紅帽（hat）的老鼠（rat）走過，貓咪一見鍾情大喊「我想要那頂帽子！」，於是在地墊上展開瘋狂追逐與你爭我奪，直到雙雙精疲力竭。沒想到此時飛來一隻繫著華麗領巾（fancy cravat）的蝙蝠（bat），蝙蝠也看上了那頂大紅帽！蝙蝠像特技演員（acrobat）般在空中旋轉並故意甩動華麗領巾引誘牠們，貓咪與老鼠立刻見異思遷，把帽子丟在一旁改搶領巾、甚至一屁股把對方坐扁（splat）。當貓鼠為了領巾搶成一團時，聰明的蝙蝠早已舒舒服服地窩進大紅帽裡玩耍、睡覺與做夢——等貓咪和老鼠回過神來，帽子早就被蝙蝠獨佔，真是名副其實的「貓鼠相爭，蝙蝠得利」！</p>
     </div>
 
+    
+
     <div class="callout callout-science sec-science"><div class="callout-title">背景文化註解：英語世界最經典的「-at 押韻啟蒙傳統」與跨文化「故事火車（累積式童謠）」的千年秘密</div><ul class="note-list"><li><strong>向百年自然拼讀名句「The cat sat on the mat」致敬：</strong>在英美英語啟蒙史上，「The cat sat on the mat（貓咪坐在地墊上）」是自 19 世紀《McGuffey Readers》到蘇斯博士《The Cat in the Hat（戴帽子的貓）》以來最著名的第一句 CVC 自然拼讀練習句。作者 Em Lynas 以這句經典短句開場，將單純的 [-at] 字族從初階的 cat / sat / mat / rat / hat / bat / that，一路升級到子音群與多音節字 splat / drat / cravat / acrobat，打造出極具音樂節奏感的拼讀神作。</li><li><strong>為什麼全世界童謠都愛「故事火車（累積式童謠 Cumulative Tale）」？：</strong>全書採用英國傳統童謠《This Is the House That Jack Built（傑克蓋的房子）》的「每翻一頁多掛一節新車廂、後面全部重複接龍」結構。這類故事在國際民俗學（ATU 民間故事分類法 2000–2100 號）中獨立成一大類——早在沒有書本的口述時代，人類就靠這套「記憶鷹架」把長故事傳唱千年！跨文化處處可見它的身影：英國有《吞下蒼蠅的老奶奶》與《聖誕節的十二天》、俄羅斯有《拔蘿蔔》、猶太逾越節晚餐傳唱四百多年的古歌謠《Had Gadya（一隻小山羊）》，台灣台語與華語念謠裡也有許多「頂真／連鎖歌」。</li><li><strong>對幼兒大腦的語言開掛機制與滾雪球喜劇張力：</strong>對 2–7 歲剛學說話或接觸英文的孩子來說，「故事火車」是絕佳的大腦訓練：(1) 工作記憶微幅加載——每輪只新增 1 個字、舊句子重複出現 5–10 次，讓孩子驚喜發現「我竟然能一口氣背出這麼長一串英文！」；(2) 無痛內化高階文法——反覆唸出「This is the... that...」其實正自然輸入英語的關係子句（Relative Clause）與因果邏輯鏈；(3) 親子合唱與喜劇反轉——大人唸新加的那一節，長長的重複車廂交給孩子接力衝刺，越唸越快、張力像滾雪球般堆到最高點，最後在首尾呼應的爆笑大反轉（開場貓睡地墊 vs. 結尾蝙蝠睡進帽子）中暢快收尾！</li></ul></div>
 
     <main>
@@ -1302,6 +1417,7 @@
       <section class="summary-section sec-science" id="summary-science"><h2><span>統整表一｜系統科普圖解與在地觀察清單</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="diagram-wrap"><img class="science-diagram-img" decoding="async" src="./assets/the-cat-and-the-rat-and-the-hat/The_Cat_And_The_Rat_And_The_Hat_diagram_public.png" alt="圖解：左側為《The Cat and the Rat and the Hat》11 組「-at 家族自然拼讀大轉盤（從 CVC、子音群到多音節韻字）」與「貓鼠相爭・蝙蝠得利」心理轉移迴路；右側剖析三大主角的真實動物學（貓咪 REM 快速動眼期夢境、蝙蝠五指翼手關節的空中特技力學與夜行棲所）。"></div><p class="diagram-caption">圖解：左側為《The Cat and the Rat and the Hat》11 組「-at 家族自然拼讀大轉盤（從 CVC、子音群到多音節韻字）」與「貓鼠相爭・蝙蝠得利」心理轉移迴路；右側剖析三大主角的真實動物學（貓咪 REM 快速動眼期夢境、蝙蝠五指翼手關節的空中特技力學與夜行棲所）。</p><h3>1. 繪本情節與自然科學原理對照表</h3><div class="table-scroll"><table class="tbl-science"><thead><tr><th style="width:18%;">階段／分類</th><th style="width:22%;">核心主題與原理</th><th style="width:40%;">真實機制與延伸解析</th><th style="width:20%;">生活對應代表</th></tr></thead><tbody><tr><td><strong>主角 1｜大黑貓 The Cat</strong></td><td><strong style="color:var(--color-science);">貓科睡眠生理與掠食視覺 Feline REM &amp; Vision</strong></td><td>貓每日睡眠 12–16 小時，具快速動眼期（REM）會做夢（dreamt，鬍鬚與肉球抽動）；視網膜桿狀細胞對移動物（大紅帽與搖擺領巾）極度敏感，易觸發追逐遊戲本能。</td><td>家貓睡眠做夢、動態視覺追逐</td></tr><tr><td><strong>主角 2｜小老鼠 The Rat</strong></td><td><strong style="color:var(--color-science);">齧齒類爆發力與靈活度 Rodent Agility</strong></td><td>鼠類後肢肌群爆發力強，能瞬間短距衝刺（dashed）與前爪精準抓握（snatched）；面對體重相差 10 倍以上的家貓重壓（splat）則毫無招架之力。</td><td>褐鼠／家鼠短距衝刺與雙手抓握</td></tr><tr><td><strong>主角 3｜小蝙蝠 The Bat</strong></td><td><strong style="color:var(--color-science);">翼手目五指飛行力學 Chiroptera Aerodynamics</strong></td><td>唯一真正會飛的哺乳動物！翅膀由延長的五根手指骨與彈性翼膜組成，具 20 多個可動關節，能像特技演員（acrobat）般在空中瞬間扭轉（twist &amp; twirl）並窩進深洞棲所（in the hat）休息。</td><td>東亞家蝠空中急轉、蝙蝠屋棲所</td></tr><tr><td><strong>語言學｜-at 字族與擬聲</strong></td><td><strong style="color:var(--color-science);">音韻覺識與語音象徵 Phonemic Awareness</strong></td><td>以固定韻尾 Rime (-at) 替換字首聲母 Onset，從單音節 CVC 延伸至三音節 acrobat；三子音群 [spl-] (splat / splash) 的唇舌爆破氣流在大腦中自然對應「壓扁飛濺」的物理意象。</td><td>11 個 -at 押韻字、splat 壓扁擬聲</td></tr><tr><td><strong>行為學｜注意力轉移戰術</strong></td><td><strong style="color:var(--color-science);">誘餌效應與漁翁得利 Decoy &amp; Third-Party Gain</strong></td><td>蝙蝠利用華麗領巾（fancy cravat）在空中高頻揮舞製造新奇視覺刺激，引發貓鼠「見異思遷」放棄大紅帽，完美演繹《戰國策》「鷸蚌相爭，漁翁得利」。</td><td>幼兒玩具爭搶心理、聲東擊西策略</td></tr></tbody></table></div><h3>2. 在地生活連結</h3><div class="table-scroll"><table class="tbl-lang"><thead><tr><th style="width:22%;">主題項目</th><th style="width:41%;">台灣哪裡看得到／體驗得到</th><th style="width:37%;">鄰近地區與國際文化對照</th></tr></thead><tbody><tr><td><strong style="color:var(--color-lang);">蝙蝠空中特技與保育館 Bat &amp; Acrobat</strong></td><td>雲林水林「黃金蝙蝠生態館」、台北市立動物園夜行館、台灣傍晚公園與河濱路燈下觀察「東亞家蝠」Z 字型翻轉捕蚊特技</td><td>日本沖繩／奄美大島狐蝠觀察、英國 Bat Conservation Trust 社區蝙蝠屋計畫</td></tr><tr><td><strong style="color:var(--color-lang);">貓咪睡眠與動態本能 Cat on the Mat</strong></td><td>新北猴硐貓村、家中或社區街貓觀察「REM 做夢鬍鬚抽動」與冬夏睡姿變化（冷天貓肉桂捲 vs. 熱天露肚皮攤平）</td><td>日本愛媛縣青島／宮城縣田代島（貓島）、英國倫敦街貓文化</td></tr><tr><td><strong style="color:var(--color-lang);">歐洲紳士領巾與服飾史 Fancy Cravat</strong></td><td>奇美博物館（台南：觀察 17–19 世紀歐洲肖像畫與騎士貴族脖子上繫的蕾絲／絲質寬領巾 Cravat）</td><td>克羅埃西亞薩格勒布「領帶博物館（Cravaticum Museum）」、英國倫敦 V&amp;A 博物館服飾展廳</td></tr></tbody></table></div></section>
       <section class="summary-section sec-phonics" id="summary-phonics"><h2><span>統整表二｜韻文與子音群自然拼讀總表</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="table-scroll"><table class="tbl-phonics"><thead><tr><th style="width:22%;">音韻／拼讀類型</th><th style="width:41%;">全書精選字群（純字母拆解，不含 IPA）</th><th style="width:37%;">手勢與帶讀引導</th></tr></thead><tbody><tr><td><strong style="color:var(--color-phonics);">核心 -at 押韻字族大滿貫（The -at Word Family）</strong></td><td>基礎 CVC 單字：<button type="button" class="speak-word speak-phonics" data-speak="cat" data-lang="en-US" title="點擊發音：cat">c-a-t (cat)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="sat" data-lang="en-US" title="點擊發音：sat">s-a-t (sat)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="mat" data-lang="en-US" title="點擊發音：mat">m-a-t (mat)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="rat" data-lang="en-US" title="點擊發音：rat">r-a-t (rat)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="hat" data-lang="en-US" title="點擊發音：hat">h-a-t (hat)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="bat" data-lang="en-US" title="點擊發音：bat">b-a-t (bat)</button><br>子音群進階字：<button type="button" class="speak-word speak-phonics" data-speak="that" data-lang="en-US" title="點擊發音：that">th-a-t (that)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="drat" data-lang="en-US" title="點擊發音：drat">dr-a-t (drat)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="splat" data-lang="en-US" title="點擊發音：splat">spl-a-t (splat)</button><br>多音節重音韻字：<button type="button" class="speak-word speak-phonics" data-speak="cravat" data-lang="en-US" title="點擊發音：cravat">cra-vat</button> /krəˈvæt/ ｜ <button type="button" class="speak-word speak-phonics" data-speak="acrobat" data-lang="en-US" title="點擊發音：acrobat">ac-ro-bat</button> /ˈæk.rə.bæt/</td><td>蝴蝶音 /æ/ 嘴型錨定與手臂滑讀法（Arm Blending）：發短母音 a /æ/ 時嘴角向兩側拉開、下巴往下放寬約兩指高；帶孩子固定右半邊「-at」尾音卡片，左邊依序替換 c / s / m / r / h / b / dr / spl，體驗像拼積木一樣瞬間變出 11 個押韻字的成就感！</td></tr><tr><td><strong style="color:var(--color-phonics);">書中短母音 /æ/ 擴充字群（Short Vowel /æ/）</strong></td><td><button type="button" class="speak-word speak-phonics" data-speak="had" data-lang="en-US" title="點擊發音：had">h-a-d (had)</button> ｜<button type="button" class="speak-word speak-phonics" data-speak="flapped" data-lang="en-US" title="點擊發音：flapped">fl-a-pped (flapped)</button><br><button type="button" class="speak-word speak-phonics" data-speak="dashed" data-lang="en-US" title="點擊發音：dashed">d-a-shed (dashed)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="snatched" data-lang="en-US" title="點擊發音：snatched">sn-a-tched (snatched)</button><br><button type="button" class="speak-word speak-phonics" data-speak="fancy" data-lang="en-US" title="點擊發音：fancy">f-a-n-cy (fancy)</button> ｜ <button type="button" class="speak-word speak-phonics" data-speak="acrobat" data-lang="en-US" title="點擊發音：acrobat">a-c-ro-b-a-t (acrobat)</button></td><td>拍腿節拍法：本書連非字尾的動詞（flapped、dashed、snatched）與形容詞（fancy）也刻意選用相同的短母音 /æ/，朗讀時每遇到 /æ/ 重拍就輕拍一下大腿，全書會像爵士鼓點一樣充滿律動。</td></tr><tr><td><strong style="color:var(--color-phonics);">雙子音群與三子音群（Consonant Blends）</strong></td><td><span class="blend-tag">[tw-]</span> <button type="button" class="speak-word speak-phonics" data-speak="twisted" data-lang="en-US" title="點擊發音：twisted">twisted</button>, <button type="button" class="speak-word speak-phonics" data-speak="twirled" data-lang="en-US" title="點擊發音：twirled">twirled</button><br><span class="blend-tag">[fl-]</span> <button type="button" class="speak-word speak-phonics" data-speak="flicked" data-lang="en-US" title="點擊發音：flicked">flicked</button>, <button type="button" class="speak-word speak-phonics" data-speak="flapped" data-lang="en-US" title="點擊發音：flapped">flapped</button><br><span class="blend-tag">[pl- / sl-]</span> <button type="button" class="speak-word speak-phonics" data-speak="played" data-lang="en-US" title="點擊發音：played">played</button>, <button type="button" class="speak-word speak-phonics" data-speak="slept" data-lang="en-US" title="點擊發音：slept">slept</button><br><span class="blend-tag">[dr- / cr-]</span> <button type="button" class="speak-word speak-phonics" data-speak="dreamt" data-lang="en-US" title="點擊發音：dreamt">dreamt</button>, <button type="button" class="speak-word speak-phonics" data-speak="drat" data-lang="en-US" title="點擊發音：drat">drat</button>, <button type="button" class="speak-word speak-phonics" data-speak="cravat" data-lang="en-US" title="點擊發音：cravat">cravat</button>, <button type="button" class="speak-word speak-phonics" data-speak="acrobat" data-lang="en-US" title="點擊發音：acrobat">acrobat</button><br><span class="blend-tag">[sn- / spl-]</span> <button type="button" class="speak-word speak-phonics" data-speak="snatched" data-lang="en-US" title="點擊發音：snatched">snatched</button>, <button type="button" class="speak-word speak-phonics" data-speak="splat" data-lang="en-US" title="點擊發音：splat">splat</button></td><td>頭韻雙連擊（Alliteration Pairs）：Unit 3 的 <span class="blend-tag">[tw-]</span> twisted &amp; twirled 與 <span class="blend-tag">[fl-]</span> flicked &amp; flapped 成對出現，帶讀時配合「轉圈圈」與「甩絲巾／拍翅膀」的肢體動作；三子音群 <span class="blend-tag">[spl-]</span> splat 則配合雙手拍墊子的爆破動作。</td></tr><tr><td><strong style="color:var(--color-phonics);">複合子音與多音節切分（Digraphs &amp; Syllables）</strong></td><td>複合子音 Digraphs：[<button type="button" class="speak-word speak-phonics" data-speak="ch" data-lang="en-US" title="點擊發音：ch">ch</button>-] <button type="button" class="speak-word speak-phonics" data-speak="chased" data-lang="en-US" title="點擊發音：chased">chased</button> ｜ [<button type="button" class="speak-word speak-phonics" data-speak="sh" data-lang="en-US" title="點擊發音：sh">sh</button>-] <button type="button" class="speak-word speak-phonics" data-speak="dashed" data-lang="en-US" title="點擊發音：dashed">dashed</button> ｜ [<button type="button" class="speak-word speak-phonics" data-speak="th" data-lang="en-US" title="點擊發音：th">th</button>-] <button type="button" class="speak-word speak-phonics" data-speak="this" data-lang="en-US" title="點擊發音：this">this</button> / <button type="button" class="speak-word speak-phonics" data-speak="that" data-lang="en-US" title="點擊發音：that">that</button> / <button type="button" class="speak-word speak-phonics" data-speak="the" data-lang="en-US" title="點擊發音：the">the</button> / <button type="button" class="speak-word speak-phonics" data-speak="with" data-lang="en-US" title="點擊發音：with">with</button> ｜ 多音節拍手切分：<button type="button" class="speak-word speak-phonics" data-speak="over" data-lang="en-US" title="點擊發音：over">o-ver</button> (2) ｜ <button type="button" class="speak-word speak-phonics" data-speak="fancy" data-lang="en-US" title="點擊發音：fancy">fan-cy</button> (2) ｜ <button type="button" class="speak-word speak-phonics" data-speak="cravat" data-lang="en-US" title="點擊發音：cravat">cra-vat</button> (2) ｜ <button type="button" class="speak-word speak-phonics" data-speak="acrobat" data-lang="en-US" title="點擊發音：acrobat">ac-ro-bat</button> (3)</td><td>拍手切音節（Clapping Syllables）：當孩子已經能輕鬆唸出單音節 bat 時，帶孩子拍兩下手唸「cra-vat」、拍三下手唸「ac-ro-bat」，讓孩子發現「原來長單字最後一拍也是我們最熟悉的 -at！」。</td></tr></tbody></table></div></section>
       <section class="summary-section sec-vocab" id="summary-vocab"><h2><span>統整表三｜CEFR B2–C2 與主題／英式詞彙總表</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="callout callout-warning" style="margin-bottom:12px;"><div class="callout-title">溫柔提醒：單字記憶本與 IPA 音標主要給家長進修與國小以上孩子使用</div><p style="margin:0; font-size:14px;">學齡前幼兒維持聽聲音、玩共讀即可，無須要求背誦單字表或音標。引導孩子辨識語音請參考上方「統整表二｜韻文與子音群自然拼讀總表」。</p></div><div class="filter-bar no-print" role="group" aria-label="詞彙分類篩選"><button type="button" class="filter-btn active" onclick="filterVocab('ALL', this)">全部（17）</button><button type="button" class="filter-btn" onclick="filterVocab('B2', this)">B2</button><button type="button" class="filter-btn" onclick="filterVocab('C1', this)">C1</button><button type="button" class="filter-btn" onclick="filterVocab('C2', this)">C2</button><button type="button" class="filter-btn" onclick="filterVocab('主題', this)">主題詞彙</button><button type="button" class="filter-btn" onclick="filterVocab('英式', this)">英式用法</button><a class="vocab-basket-link" href="./vocab.html">&#129530; 我的單字野餐籃 (<span id="vocab-basket-count">0</span>) &rarr;</a></div><div class="table-scroll"><table class="tbl-lang tbl-vocab"><thead><tr><th style="width:7%;">分類</th><th style="width:15%;">詞彙／片語</th><th style="width:16%;">IPA 與詞性</th><th style="width:26%;">中文解釋與英美差異</th><th style="width:25%;">實用搭配／例句</th><th class="no-print" style="width:11%; text-align:center;">野餐籃</th></tr></thead><tbody id="vocab-tbody"><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="slept" data-lang="en-US" title="點擊發音：slept">slept</button></td><td class="ipa-cell">/slept/ (v.)</td><td>睡覺（sleep 的過去式與過去分詞）</td><td class="quote-cell">The tired puppy slept peacefully beside my bed.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="slept" data-item-type="單字" data-meaning="睡覺（sleep 的過去式與過去分詞）" data-context="The tired puppy slept peacefully beside my bed." data-ipa="/slept/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="B2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="chased" data-lang="en-US" title="點擊發音：chased">chased</button></td><td class="ipa-cell">/tʃeɪst/ (v.)</td><td>追逐、追趕（原形 chase）</td><td class="quote-cell">Our dog chased soap bubbles across the backyard.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="chased" data-item-type="單字" data-meaning="追逐、追趕（原形 chase）" data-context="Our dog chased soap bubbles across the backyard." data-ipa="/tʃeɪst/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="B2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="all over" data-lang="en-US" title="點擊發音：all over">all over</button></td><td class="ipa-cell">/ɔːl ˈəʊ.vər/ (phr.)</td><td>到處、遍及整個表面</td><td class="quote-cell">Crayon drawings were spread all over our dining table.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="all over" data-item-type="詞塊" data-meaning="到處、遍及整個表面" data-context="Crayon drawings were spread all over our dining table." data-ipa="/ɔːl ˈəʊ.vər/ (phr.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="B2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="fancy" data-lang="en-US" title="點擊發音：fancy">fancy</button></td><td class="ipa-cell">/ˈfæn.si/ (adj.)</td><td>花俏的、別緻華麗的、高檔的</td><td class="quote-cell">She wore a fancy ribbon for the school recital.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="fancy" data-item-type="單字" data-meaning="花俏的、別緻華麗的、高檔的" data-context="She wore a fancy ribbon for the school recital." data-ipa="/ˈfæn.si/ (adj.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="B2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="twisted" data-lang="en-US" title="點擊發音：twisted">twisted</button></td><td class="ipa-cell">/ˈtwɪs.tɪd/ (v.)</td><td>扭轉、翻轉身體（原形 twist）</td><td class="quote-cell">He twisted the stubborn jam lid open.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="twisted" data-item-type="單字" data-meaning="扭轉、翻轉身體（原形 twist）" data-context="He twisted the stubborn jam lid open." data-ipa="/ˈtwɪs.tɪd/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="B2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="flapped" data-lang="en-US" title="點擊發音：flapped">flapped</button></td><td class="ipa-cell">/flæpt/ (v.)</td><td>上下拍動（翅膀）、揮動布料（原形 flap）</td><td class="quote-cell">Laundry sheets flapped loudly in the autumn wind.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="flapped" data-item-type="單字" data-meaning="上下拍動（翅膀）、揮動布料（原形 flap）" data-context="Laundry sheets flapped loudly in the autumn wind." data-ipa="/flæpt/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="B2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="B2"><td><span class="vocab-tag tag-B2">B2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="dashed" data-lang="en-US" title="點擊發音：dashed">dashed</button></td><td class="ipa-cell">/dæʃt/ (v.)</td><td>飛奔、猛衝上前（原形 dash）</td><td class="quote-cell">We dashed inside before the heavy downpour started.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="dashed" data-item-type="單字" data-meaning="飛奔、猛衝上前（原形 dash）" data-context="We dashed inside before the heavy downpour started." data-ipa="/dæʃt/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="B2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="twirled" data-lang="en-US" title="點擊發音：twirled">twirled</button></td><td class="ipa-cell">/twɜːld/ (v.)</td><td>快速旋轉、輕巧打轉（原形 twirl）</td><td class="quote-cell">The dancer twirled gracefully across the wooden stage.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="twirled" data-item-type="單字" data-meaning="快速旋轉、輕巧打轉（原形 twirl）" data-context="The dancer twirled gracefully across the wooden stage." data-ipa="/twɜːld/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="C1" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="flicked" data-lang="en-US" title="點擊發音：flicked">flicked</button></td><td class="ipa-cell">/flɪkt/ (v.)</td><td>輕快一彈、迅速甩動（原形 flick）</td><td class="quote-cell">She flicked a tiny ladybug off her sleeve.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="flicked" data-item-type="單字" data-meaning="輕快一彈、迅速甩動（原形 flick）" data-context="She flicked a tiny ladybug off her sleeve." data-ipa="/flɪkt/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="C1" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="snatched" data-lang="en-US" title="點擊發音：snatched">snatched</button></td><td class="ipa-cell">/snætʃt/ (v.)</td><td>一把搶走、迅速奪取（原形 snatch）</td><td class="quote-cell">A cheeky seagull snatched a french fry midair.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="snatched" data-item-type="單字" data-meaning="一把搶走、迅速奪取（原形 snatch）" data-context="A cheeky seagull snatched a french fry midair." data-ipa="/snætʃt/ (v.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="C1" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C1"><td><span class="vocab-tag tag-C1">C1</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="that is that" data-lang="en-US" title="點擊發音：that is that">that is that</button></td><td class="ipa-cell">(idiom)</td><td>事情就這樣定局了、到此為止啦</td><td class="quote-cell">Bedtime is at nine sharp, so that is that!</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="that is that" data-item-type="詞塊" data-meaning="事情就這樣定局了、到此為止啦" data-context="Bedtime is at nine sharp, so that is that!" data-ipa="(idiom)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="C1" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C2"><td><span class="vocab-tag tag-C2">C2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="cravat" data-lang="en-US" title="點擊發音：cravat">cravat</button></td><td class="ipa-cell">/krəˈvæt/ (n.)</td><td>男士正式寬領巾（源自 17 世紀克羅埃西亞騎兵絲巾，領帶前身）</td><td class="quote-cell">The museum portrait showed a gentleman in a silk cravat.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="cravat" data-item-type="單字" data-meaning="男士正式寬領巾（源自 17 世紀克羅埃西亞騎兵絲巾，領帶前身）" data-context="The museum portrait showed a gentleman in a silk cravat." data-ipa="/krəˈvæt/ (n.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="C2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="C2"><td><span class="vocab-tag tag-C2">C2</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="splat" data-lang="en-US" title="點擊發音：splat">splat</button></td><td class="ipa-cell">/splæt/ (n./excl.)</td><td>「啪唧！」重重壓扁或拍擊的擬聲詞</td><td class="quote-cell">The ripe tomato hit the kitchen floor making a loud splat.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="splat" data-item-type="單字" data-meaning="「啪唧！」重重壓扁或拍擊的擬聲詞" data-context="The ripe tomato hit the kitchen floor making a loud splat." data-ipa="/splæt/ (n./excl.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="C2" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="mat" data-lang="en-US" title="點擊發音：mat">mat</button></td><td class="ipa-cell">/mæt/ (n.)</td><td>小地墊、門口腳踏墊、遊戲墊</td><td class="quote-cell">Please wipe your muddy shoes on the welcome mat.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="mat" data-item-type="單字" data-meaning="小地墊、門口腳踏墊、遊戲墊" data-context="Please wipe your muddy shoes on the welcome mat." data-ipa="/mæt/ (n.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="主題" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="主題"><td><span class="vocab-tag tag-主題">主題</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="acrobat" data-lang="en-US" title="點擊發音：acrobat">acrobat</button></td><td class="ipa-cell">/ˈæk.rə.bæt/ (n.)</td><td>特技體操演員、馬戲團空中飛人</td><td class="quote-cell">The circus acrobat balanced effortlessly on one hand.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="acrobat" data-item-type="單字" data-meaning="特技體操演員、馬戲團空中飛人" data-context="The circus acrobat balanced effortlessly on one hand." data-ipa="/ˈæk.rə.bæt/ (n.)" data-accent="en-US" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="主題" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="dreamt" data-lang="en-GB" title="點擊發音：dreamt">dreamt</button></td><td class="ipa-cell">/dremt/ (v.)</td><td>做夢（dream 的英式過去式拼法；美式多用 dreamed）</td><td class="quote-cell">Last night I dreamt of sailing to a quiet island.</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="dreamt" data-item-type="單字" data-meaning="做夢（dream 的英式過去式拼法；美式多用 dreamed）" data-context="Last night I dreamt of sailing to a quiet island." data-ipa="/dremt/ (v.)" data-accent="en-GB" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="英式" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr><tr data-tag="英式"><td><span class="vocab-tag tag-英式">英式</span></td><td><button type="button" class="speak-word speak-vocab" data-speak="drat" data-lang="en-GB" title="點擊發音：drat">drat</button></td><td class="ipa-cell">/dræt/ (excl.)</td><td>[英口語] 噢，討厭、糟糕！（溫和感嘆詞；美式常說 darn）</td><td class="quote-cell">Well, drat—I left my umbrella on the bus!</td><td class="no-print vocab-basket-cell"><button type="button" class="vocab-basket-btn" data-entry="drat" data-item-type="單字" data-meaning="[英口語] 噢，討厭、糟糕！（溫和感嘆詞；美式常說 darn）" data-context="Well, drat—I left my umbrella on the bus!" data-ipa="/dræt/ (excl.)" data-accent="en-GB" data-source="The Cat and the Rat and the Hat 貓、老鼠和帽子" data-tags="英式" data-book-url="./the-cat-and-the-rat-and-the-hat.html" onclick="toggleVocabBasket(this)" title="收進我的單字野餐籃">&#129473; 收藏</button></td></tr></tbody></table></div></section>
+      
       <section class="summary-section sec-printables" id="summary-printables"><div class="printables-intro no-print"><h2><span>附錄｜A4 實寸親子互動教具（共 2 頁）</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="callout callout-science" style="margin-bottom:14px;"><div class="callout-title">列印提示：請於列印視窗選擇「實際大小 100%（Actual Size）」</div><p style="margin:0; font-size:14px;">每張教具皆依 A4 有效版心（17.0 × 25.0 cm）1:1 繪製，點選上方「只列印 A4 教具」即可只印出這 2 頁教具，不含前方講義文字與參考資料。</p></div></div><div class="printables-list"><div class="printable-page"><div class="printable-header no-print"><h3>親子互動教具（一）｜-at 家族三階拼讀遊戲指引 ＋ 21 子音真假字家長對照清單</h3><p class="printable-note no-print">含 Level 1 翻頁尋寶、Level 2 大帽子盲抽字首配全身動作（6 個核心動作）、Level 3 全部 21 子音真假字大分類，以及 q/x 初期教學備註。</p></div><img class="printable-img" decoding="async" src="./assets/the-cat-and-the-rat-and-the-hat/The_Cat_And_The_Rat_And_The_Hat_printable_01_phonics_guide.jpg" alt="親子互動教具（一）｜-at 家族三階拼讀遊戲指引 ＋ 21 子音真假字家長對照清單"></div><div class="printable-page"><div class="printable-header no-print"><h3>親子互動教具（二）｜-at 家族實寸可剪裁字卡組（2 張 -at 主卡 ＋ 分類桌牌 ＋ 21 子音與 3 彩蛋卡）</h3><p class="printable-note no-print">所有字首卡與 -at 主卡採 1:1 相同高度與字母基線對齊；Level 3 全部 15 張單子音卡統一藍框不劇透真假，讓孩子真正靠自然拼讀解碼！</p></div><img class="printable-img" decoding="async" src="./assets/the-cat-and-the-rat-and-the-hat/The_Cat_And_The_Rat_And_The_Hat_printable_02_letter_cards.jpg" alt="親子互動教具（二）｜-at 家族實寸可剪裁字卡組（2 張 -at 主卡 ＋ 分類桌牌 ＋ 21 子音與 3 彩蛋卡）"></div></div></section>
 
       <section class="summary-section refs-section">
@@ -1326,7 +1442,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・把繪本變成好吸收的知識餐盤</span>
       </div>
-      <div>Last Updated: 2026-12-10 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
+      <div>Last Updated: 2026-12-14 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>
@@ -1450,7 +1566,7 @@
           var saved = list.indexOf(id) !== -1;
           btn.classList.toggle('saved', saved);
           btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
-          btn.innerHTML = saved ? '&#9733; 已收進書架' : '&#9734; 收進書架';
+          btn.innerHTML = saved ? '🍙 已收進書架' : '🍚 收進書架';
         });
       }
       window.toggleGuideShelf = function() {
@@ -1523,7 +1639,35 @@
           row.style.display = 'none';
         }
       });
+      // If the sticky filter bar is pinned (user scrolled deep into the table),
+      // bring the top of the filtered table back right under the bar.
+      var bar = document.querySelector('.sec-vocab .filter-bar');
+      var tbl = document.querySelector('.sec-vocab .table-scroll');
+      if (bar && tbl) {
+        var barRect = bar.getBoundingClientRect();
+        var tblTop = tbl.getBoundingClientRect().top;
+        if (tblTop < barRect.bottom - 1) {
+          window.scrollTo({ top: window.pageYOffset + tblTop - barRect.bottom - 4, behavior: 'instant' });
+        }
+      }
     }
+
+    // Keep the vocab filter bar pinned directly under the sticky quick-jump bar,
+    // whose height changes when its pills wrap (mobile) or the window resizes.
+    (function syncQuickJumpHeight() {
+      var qj = document.querySelector('.quick-jump-bar');
+      var root = document.documentElement;
+      function apply() {
+        var h = qj ? Math.ceil(qj.getBoundingClientRect().height) : 0;
+        root.style.setProperty('--qj-h', h + 'px');
+      }
+      apply();
+      window.addEventListener('resize', apply);
+      window.addEventListener('load', apply);
+      if (qj && window.ResizeObserver) {
+        new ResizeObserver(apply).observe(qj);
+      }
+    })();
 
     // Built-in Web Speech API pronunciation (natural voices only, blacklist novelty/robotic voices, persistent user preference)
     (function initWordSpeech() {

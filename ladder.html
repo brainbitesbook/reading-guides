@@ -1280,7 +1280,7 @@
   <div class="wrap">
     <div class="back-home-row">
       <a class="back-home-link" href="./index.html">&larr; 回導讀總目錄（阿嚼的共讀備料櫃）</a>
-      <span style="color:var(--muted);">Updated: 2026-12-10</span>
+      <span style="color:var(--muted);">Updated: 2026-12-14</span>
     </div>
     <div class="demo-wm" id="demoWm" aria-hidden="true"></div>
     <div class="demo-float-bar" id="demoFloatBar" role="region" aria-label="範本模式提示">
@@ -1417,6 +1417,7 @@
           </div>
           <div class="tri-inner">
             <div class="tri-sub">僅符合目前閱讀階段（解碼／自主閱讀練習）</div>
+            <div id="colEyeTool" style="display:none;margin-bottom:8px;"><div class="phonics-tool" style="padding:7px 10px;background:#FDF4E9;border:1px solid #EBCFB8;border-radius:7px;font-size:12.5px;line-height:1.6;color:#5C4326;">搭配工具：玩自然發音字卡時，可開啟<a href="./phonics.html" style="color:#9A3F2B;font-weight:700;text-decoration:none;">【Phonics 拼讀發音索引 &rarr;】</a>隨時查詢嘴型與手勢。</div></div>
             <div class="book-chips" id="colEyeList"></div>
           </div>
         </div>
@@ -4074,6 +4075,8 @@
       // Swap left & right editorial stage photos
       document.getElementById('colEarImg').src = EAR_PHOTOS[state.currentEar] || EAR_PHOTOS['Ear 2'];
       document.getElementById('colEyeImg').src = EYE_PHOTOS[state.currentEye] || EYE_PHOTOS['Eye 2'];
+      const colEyeTool = document.getElementById('colEyeTool');
+      if (colEyeTool) colEyeTool.style.display = state.currentEye === 'Eye 2' ? '' : 'none';
 
       const earOnly = [], both = [], eyeOnly = [];
       getActiveBooks().forEach(b => {
@@ -4138,7 +4141,7 @@
               <span style="font-size:12px;font-weight:700;color:var(--navy);">${isOpen?'收起':'展開'}</span>
             </div>
             <div class="box-floor">
-              <div style="font-size:12px;color:var(--slate);margin-bottom:10px;">${st.desc}</div>
+              <div style="font-size:12px;color:var(--slate);margin-bottom:10px;">${st.desc}</div>${st.id === 'Eye 2' ? '<div class="phonics-tool" style="margin:-4px 0 10px;padding:7px 10px;background:#FDF4E9;border:1px solid #EBCFB8;border-radius:7px;font-size:12.5px;line-height:1.6;color:#5C4326;">搭配工具：玩自然發音字卡時，可開啟<a href="./phonics.html" style="color:#9A3F2B;font-weight:700;text-decoration:none;">【Phonics 拼讀發音索引 &rarr;】</a>隨時查詢嘴型與手勢。</div>' : ''}
               <div class="book-grid">${list.length ? list.map(renderBookStrip).join('') : '<div style="font-size:12.5px;color:var(--muted);">目前此階沒有書目。</div>'}</div>
               <div style="margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;">
                 <input id="newB-${sid}" class="inp" style="flex:1;min-width:180px;" placeholder="未來自由擴充：新增自家書名至 ${st.id}（例如 w-play story 2 醫院）">
