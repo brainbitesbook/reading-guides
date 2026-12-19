@@ -7,8 +7,9 @@
 - Usage: Free for parents, teachers, classrooms, and non-commercial sharing.
 - Attribution: Please credit 阿嚼的共讀備料櫃 (@brainbites.book) and link to https://brainbitesbook.github.io/reading-guides/ or https://www.instagram.com/brainbites.book/
 
-## Reading Guides (9 books, updated 2026-12-18)
+## Reading Guides (10 books, updated 2026-12-19)
 - [全站總書櫃（阿嚼的共讀備料櫃）](https://brainbitesbook.github.io/reading-guides/): 搜尋書目、建立「我的書架」並一鍵用 LINE 分享專屬書單。
+- [Peter Claus and the Naughty List《聖誕小子》](https://brainbitesbook.github.io/reading-guides/peter-claus-and-the-naughty-list.html): 繪本｜作者 Lawrence David｜4 單元、20 組可發音詞彙。聖誕老人的兒子彼得（Peter Claus）連續兩年登上「頑皮名單」（Naughty List）。爸媽對他的愛並未減少，但這份非黑即白的名單讓他覺得不公平。彼得決定打破傳統，開走雪橇把全世界的頑皮孩子載到北極，要求爸爸聽聽他們的說法。聖誕老人在送大家回家的路上逐一傾聽，最後提出新做法：人人偶爾都會犯錯，重點不是口頭道歉，而是用實際行動彌補。
 - [Maisy: Vehicles & Christmas (13-Book Set)《小鼠波波交通工具與聖誕節（13 冊帶讀指南）》](https://brainbitesbook.github.io/reading-guides/maisy-vehicles-and-christmas.html): 繪本｜作者 Lucy Cousins｜13 單元、101 組可發音詞彙。本指南為英國插畫家 Lucy Cousins《Maisy 小鼠波波》13 冊低幼造型硬頁套書（奇妙旅行家黃盒 6 冊、趣味交通工具綠盒 6 冊與聖誕樹單冊）專用純帶讀備料單。全套皆為生活散文短句，本頁依 13 冊分單元整理核心發音單字、6 冊「英美生活文化 vs. 台灣日常」註解、3 冊擬聲節奏亮點與英美用語對照，讓爸媽拿著任一冊就能即查即念。
 - [The Cool Bean《酷豆子》](https://brainbitesbook.github.io/reading-guides/the-cool-bean.html): 繪本｜作者 Jory John｜5 單元、42 組可發音詞彙。《The Cool Bean（酷豆子）》是《The Food Group》系列第三冊，故事舞台設定在美國小學（Beanside Elementary School）。主角是一顆自覺平凡又笨拙的鷹嘴豆（Garbanzo Bean），眼看著去年還跟自己住在同一個豆莢裡的好朋友們，如今搖身一變成了全校風靡的「酷豆子」——戴著墨鏡、彈吉他、畫超人又跳得超高。主角試圖模仿外在造型卻頻頻出糗，漸漸自我封閉。直到某天他在餐廳打翻午餐、操場跌倒、課堂發呆被全班嘲笑時，三顆原本就握有高人氣的酷豆子接連低調幫他解圍，讓他重拾連結並重新思考「酷」的意義。
 - [The Big Cheese《大起司叫我第一名》](https://brainbitesbook.github.io/reading-guides/the-big-cheese.html): 繪本｜作者 Jory John｜6 單元、26 組可發音詞彙、附 1 頁 A4 教具。主角是一塊自視甚高的橘色切達起司（Cheddar），從擁擠餐盤上的無名小凝乳一路爬上頂峰，靠著「只做自己擅長的事」連續六年稱霸村莊的起司十項全能大賽（Cheese-cathlon）。直到安靜謙遜的新鄰居 Wedge Wedgeman（一塊三角布里起司 Brie）搬來，在賽跑、西洋棋、製帽、牧羊、抹麵包到學鳥叫等項目一路完勝主角，卻始終不炫耀。經歷慘敗與情緒崩潰後，切達起司意外發現輸了並不會世界毀滅，進而學會放下完美主義、嘗試陌生的新嗜好，並享受為朋友喝采的樂趣。
@@ -22,3 +23,4 @@
 - [分階說明與日常做法](https://brainbitesbook.github.io/reading-guides/guide.html): 雙語聽力 × 閱讀分階判準、日常共讀做法、孩子訊號回應與研究依據說明。
 - [我的單字野餐籃](https://brainbitesbook.github.io/reading-guides/vocab.html): 跨繪本收藏進階單字與詞塊，支援美式／英式發音、遮罩與翻卡複習，以及 UTF-8 BOM CSV 匯入／匯出跨專案流通。
 - [Phonics 拼讀發音索引｜閱讀的 44 種基礎食材](https://brainbitesbook.github.io/reading-guides/phonics.html): A–Z 字母音、多音字母、Digraphs、R 控制母音、雙母音與字首子音群的 YouTube 公開教學影片秒數跳轉索引，附 44 音素總表與字母書寫表。
+- [百搭繪本的親子小遊戲｜共讀醬料吧](https://brainbitesbook.github.io/reading-guides/games.html): 跨繪本皆可重複遊玩的萬用親子互動小遊戲，附完整玩法步驟與可單獨一鍵列印之 A4 實寸圖卡。

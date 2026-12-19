@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>百搭繪本的親子小遊戲｜共讀醬料吧｜阿嚼的共讀備料櫃 (@brainbites.book)</title>
+  <meta name="description" content="阿嚼的共讀備料櫃（@brainbites.book）百搭繪本的親子小遊戲｜共讀醬料吧：跨繪本皆可玩的萬用親子互動遊戲，附完整玩法步驟與單獨一鍵列印 A4 圖卡。">
+  <link rel="canonical" href="https://brainbitesbook.github.io/reading-guides/games.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="阿嚼的共讀備料櫃｜BrainBites Pantry">
+  <meta property="og:title" content="百搭繪本的親子小遊戲｜共讀醬料吧">
+  <meta property="og:description" content="阿嚼的共讀備料櫃（@brainbites.book）百搭繪本的親子小遊戲｜共讀醬料吧：跨繪本皆可玩的萬用親子互動遊戲，附完整玩法步驟與單獨一鍵列印 A4 圖卡。">
+  <meta property="og:url" content="https://brainbitesbook.github.io/reading-guides/games.html">
+  <meta property="og:image" content="https://brainbitesbook.github.io/reading-guides/assets/brand/og_card.png">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      --brand-sage: #355447;
+      --brand-sage-soft: #E9F0EC;
+      --brand-amber: #B86F35;
+      --brand-amber-soft: #FDF3E4;
+      --color-lang: #2C475E;
+      --bg-lang: #EEF3F6;
+      --color-science: #2F5546;
+      --bg-science: #EDF4F0;
+      --color-text: #262421;
+      --color-muted: #5C574F;
+      --bg-page: #FAF7F0;
+      --bg-stripe: #F6F2EA;
+      --border-light: #E4DDD0;
+      --border-table: #C7BEB0;
+      --color-white: #FFFFFF;
+      --font-zh: 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', sans-serif;
+      --font-en: 'Inter', 'Calibri', 'Segoe UI', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html {
+      overflow-x: clip;
+      max-width: 100%;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      max-width: 100%;
+      font-family: var(--font-zh);
+      color: var(--color-text);
+      background: var(--bg-page);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    button, a { touch-action: manipulation; }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      text-decoration: none;
+      background: #FFFDF9;
+      border: 1px solid #DDD5C7;
+      padding: 7px 14px;
+      border-radius: 8px;
+      box-shadow: 0 1px 2px rgba(45, 58, 48, 0.05);
+    }
+    .back-link:hover {
+      border-color: var(--brand-sage);
+      background: var(--brand-sage-soft);
+    }
+
+    .hero {
+      position: relative;
+      background: var(--color-white);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 24px 26px 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 6px rgba(45, 58, 48, 0.05);
+    }
+    .hero-with-mascot { margin-top: 66px; }
+    .hero-mascot-link {
+      position: absolute;
+      top: -64px;
+      right: 18px;
+      display: block;
+      z-index: 2;
+    }
+    .hero-mascot {
+      width: 92px;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 3px 6px rgba(45, 58, 48, 0.14));
+      transition: transform 0.2s ease;
+    }
+    .hero-mascot-link:hover .hero-mascot { transform: translateY(-2px); }
+    .eyebrow {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--brand-amber);
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      line-height: 1.3;
+      color: var(--color-lang);
+    }
+    .hero-sub {
+      margin: 0 0 14px;
+      font-size: 15px;
+      color: var(--color-muted);
+    }
+    .idea-details {
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      background: #FFFDF9;
+      overflow: hidden;
+    }
+    .idea-details summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 11px 16px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .idea-details summary::-webkit-details-marker { display: none; }
+    .idea-details[open] summary {
+      border-bottom: 1px solid var(--border-light);
+      background: var(--brand-sage-soft);
+    }
+    .idea-body {
+      padding: 14px 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .idea-card {
+      background: var(--color-white);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .idea-card h3 {
+      margin: 0 0 6px;
+      font-size: 14.5px;
+      color: var(--color-lang);
+    }
+    .idea-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--color-muted);
+      line-height: 1.6;
+    }
+
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 240, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(45, 58, 48, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .bar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .bar-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--color-muted);
+      margin-right: 4px;
+    }
+    .filter-pill {
+      font-family: var(--font-zh);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-lang);
+      background: var(--color-white);
+      border: 1px solid #CFD8E0;
+      border-radius: 999px;
+      padding: 5px 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-pill:hover {
+      background: var(--bg-lang);
+      border-color: var(--color-lang);
+    }
+    .filter-pill.active {
+      background: var(--color-lang);
+      color: #FFFFFF;
+      border-color: var(--color-lang);
+    }
+    .qj-pill {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--brand-sage);
+      background: var(--brand-sage-soft);
+      border: 1px solid #C9DBD2;
+      border-radius: 999px;
+      padding: 4px 11px;
+      text-decoration: none;
+    }
+    .qj-pill:hover {
+      background: var(--brand-sage);
+      color: #FFFFFF;
+      border-color: var(--brand-sage);
+    }
+
+    .game-card {
+      background: var(--color-white);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(45, 58, 48, 0.05);
+      scroll-margin-top: 112px;
+    }
+    .game-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .meta-pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--bg-stripe);
+      color: var(--color-muted);
+      border: 1px solid var(--border-light);
+    }
+    .meta-cat {
+      background: var(--brand-amber-soft);
+      color: #8A4F1F;
+      border-color: #EBCBA6;
+    }
+    .game-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 2px solid var(--border-light);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .game-title-row h2 {
+      margin: 0;
+      font-size: 21px;
+      color: var(--color-lang);
+      line-height: 1.35;
+    }
+    .back-top-link {
+      flex-shrink: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--color-muted);
+      text-decoration: none;
+    }
+    .back-top-link:hover { color: var(--brand-sage); }
+    .game-summary {
+      margin: 0 0 14px;
+      font-size: 15px;
+      color: var(--color-text);
+    }
+    .step-list {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    .step-list li {
+      margin-bottom: 8px;
+      font-size: 14.5px;
+    }
+    .sub-heading {
+      margin: 14px 0 8px;
+      font-size: 15.5px;
+      color: var(--color-science);
+    }
+    .table-scroll {
+      overflow-x: auto;
+      margin-bottom: 14px;
+    }
+    .tbl-game {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .tbl-game th, .tbl-game td {
+      border: 1px solid var(--border-table);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .tbl-game th {
+      background: var(--bg-science);
+      color: var(--color-science);
+      font-weight: 700;
+    }
+    .tbl-game tbody tr:nth-child(even) { background: var(--bg-stripe); }
+    .tip-box {
+      background: var(--bg-science);
+      border: 1px solid #CFE0D7;
+      border-left: 4px solid var(--color-science);
+      border-radius: 8px;
+      padding: 12px 15px;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .pr-wrap {
+      background: #FFFDF9;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+    .pr-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .pr-bar-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-science);
+    }
+    .btn-print-game {
+      font-family: var(--font-zh);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--brand-sage);
+      border: 1px solid var(--brand-sage);
+      border-radius: 8px;
+      padding: 7px 14px;
+      cursor: pointer;
+    }
+    .btn-print-game:hover { background: #294338; }
+    .pr-fig {
+      margin: 0 0 12px;
+    }
+    .pr-fig:last-child { margin-bottom: 0; }
+    .pr-fig-head {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    .pr-note {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--color-muted);
+    }
+    .pr-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+    }
+    .rec-books {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-light);
+    }
+    .rec-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-muted);
+    }
+    .rec-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .book-chip {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-lang);
+      background: var(--bg-lang);
+      border: 1px solid #C5D3DF;
+      border-radius: 999px;
+      padding: 4px 12px;
+      text-decoration: none;
+    }
+    .book-chip:hover {
+      background: var(--color-lang);
+      color: #FFFFFF;
+    }
+
+    .print-sheets-pool { display: none; }
+
+    .site-footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--color-muted);
+    }
+    .brand-link img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+    .site-footer a { color: var(--brand-sage); text-decoration: none; font-weight: 600; }
+    .site-footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 640px) {
+      .hero { padding: 18px 16px; }
+      .hero-with-mascot { margin-top: 58px; }
+      .hero-mascot { width: 74px; }
+      .hero-mascot-link { top: -54px; right: 12px; }
+      .hero h1 { font-size: 21px; }
+      .game-card { padding: 16px 14px; }
+      .game-title-row h2 { font-size: 18.5px; }
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+    @media print {
+      body { background: #FFFFFF !important; }
+      .no-print { display: none !important; }
+      body[data-print-game] .container { display: none !important; }
+      body[data-print-game] .print-sheets-pool { display: block !important; }
+      body[data-print-game] .print-sheet { display: none !important; }
+      body[data-print-game] .print-sheet.active-print-sheet {
+        display: block !important;
+        page-break-after: always;
+        break-after: page;
+        text-align: center;
+      }
+      body[data-print-game] .print-sheet.active-print-sheet:last-of-type {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      body[data-print-game] .print-sheet img {
+        max-width: 100%;
+        max-height: 265mm;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="container">
+    <nav class="top-nav no-print" aria-label="頁首導覽">
+      <a class="back-link" href="./index.html">&larr; 回到共讀備料櫃</a>
+    </nav>
+
+    <header class="hero hero-with-mascot">
+      <a class="hero-mascot-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="點我逛逛阿嚼的 IG @brainbites.book"><img class="hero-mascot" src="./assets/brand/mascot_sitting_web.png" alt="阿嚼紙團吉祥物（點擊前往 @brainbites.book）"></a>
+      <div class="eyebrow">brainbites.book ｜ 共讀互動工具・跨書百搭</div>
+      <h1>百搭繪本的親子小遊戲｜共讀醬料吧</h1>
+      <p class="hero-sub">繪本是主菜，遊戲是提味的醬料——不綁死特定一本書，今天配這本、明天配那本都能端出來玩。每款皆附完整玩法與可單獨列印的 A4 圖卡。</p>
+      <details class="idea-details">
+        <summary><span>+ 為什麼叫「共讀醬料吧」？怎麼搭配使用？</span></summary>
+        <div class="idea-body">
+          <div class="idea-card">
+            <h3>1. 繪本是主菜，遊戲是提味醬料</h3>
+            <p>有些親子遊戲並不只屬於單一本繪本——就像火鍋店的醬料吧，沙茶、蒜泥、蔥花隨時都能沾，不論今天讀哪一本書都能端出來互動。</p>
+          </div>
+          <div class="idea-card">
+            <h3>2. 單一維護，繪本與遊戲頁同步</h3>
+            <p>凡是某本繪本講義有搭配到這裡的遊戲，在該書頁面一樣會完整展開並支援一鍵列印；想單純找今晚要玩的遊戲，直接點開這裡即可。</p>
+          </div>
+          <div class="idea-card">
+            <h3>3. 單款一鍵列印 A4 圖卡</h3>
+            <p>每款遊戲下方都有獨立的「列印此遊戲 A4」按鈕，只會印出該遊戲的實寸圖卡，列印時請選「實際大小 100%（Actual Size）」。</p>
+          </div>
+        </div>
+      </details>
+    </header>
+
+    <nav class="sticky-bar no-print" aria-label="遊戲分類與快速跳轉">
+      <div class="bar-row">
+        <span class="bar-label">分類篩選</span>
+        <button type="button" class="filter-pill active" onclick="filterGames('ALL', this)">全部（2）</button><button type="button" class="filter-pill" onclick="filterGames('情緒與挫折', this)">情緒與挫折</button><button type="button" class="filter-pill" onclick="filterGames('肢體與表情', this)">肢體與表情</button>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">快速跳轉</span>
+        <a class="qj-pill" href="#oops-and-lose-rock-paper-scissors">Oops 富翁 ＆ 輸拳比賽</a><a class="qj-pill" href="#slow-motion-mirror-acting">小演員訓練班：慢動作鏡子遊戲</a>
+      </div>
+    </nav>
+
+    <main id="games-list">
+      <section class="game-card" id="oops-and-lose-rock-paper-scissors" data-cat="情緒與挫折"><div class="game-head"><div class="game-meta"><span class="meta-pill meta-cat">情緒與挫折</span><span class="meta-pill">適齡：4 歲以上（大班～國小）</span><span class="meta-pill">道具：零道具（可選印 A4 紀錄卡）</span></div><div class="game-title-row"><h2>Oops 富翁 ＆ 輸拳比賽（Misère Game）</h2><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></div></div><p class="game-summary">兩款零門檻的低風險練習：透過輪流分享「剛試、還沒做好」的小失誤，搭配源自數學博弈論的「比輸猜拳（Misère）」，讓孩子在笑聲中練習把輸贏與犯錯去威脅化。</p><ul class="step-list"><li><strong>玩法一｜Oops 富翁（Oops Millionaire）：</strong>大人與孩子輪流分享今天一件「剛試、還沒做好」的小事（例如倒水灑出來、拼圖拼錯邊、烤吐司烤焦一點點），每分享一件就獲得一個 Oops 紀錄，收集最多 Oops 的人就是今天的「Oops 富翁」。把犯錯從「羞愧」轉成「我有在嘗試」的勳章。</li><li><strong>玩法二｜輸拳比賽（Misère Game｜零道具）：</strong>源自數學博弈論的經典「比輸規則（Misère，法文：比輸）」。一人先出拳停在空中，另一人在 2 秒內出「會輸給對方」的拳才算過關（石頭輸剪刀、剪刀輸布、布輸石頭），熟練後互換角色。</li></ul><div class="tip-box"><strong>給大人的小提醒：</strong>輸拳比賽不是擺爛，而是透過抑制控制（inhibitory control）克制想贏的本能，把「輸」從情緒威脅直接反轉成策略目標；大人一樣容易出錯，雙方站在同一個起跑線，最容易在笑聲中卸下勝負心。</div><div class="pr-wrap"><div class="pr-bar no-print"><span class="pr-bar-title">A4 實寸圖卡（共 1 頁，請選「實際大小 100%」列印）</span><button type="button" class="btn-print-game no-print" onclick="printSingleGame('oops-and-lose-rock-paper-scissors')">列印此遊戲 A4（1 頁）</button></div><figure class="pr-fig"><div class="pr-fig-head no-print"><strong>親子反套路小遊戲 A4 圖卡（Oops 富翁＆輸拳比賽）</strong><p class="pr-note no-print">依 A4 有效版心 1:1 繪製，列印時請選擇「實際大小 100%（Actual Size）」。</p></div><img class="pr-img" src="./assets/games/The_Big_Cheese_printable_games.jpg" alt="親子反套路小遊戲 A4 圖卡（Oops 富翁＆輸拳比賽）" loading="lazy"></figure></div><div class="rec-books no-print"><span class="rec-label">推薦搭配繪本</span><div class="rec-links"><a class="book-chip" href="./the-big-cheese.html">The Big Cheese（起司大王） &rarr;</a></div></div></section><section class="game-card" id="slow-motion-mirror-acting" data-cat="肢體與表情"><div class="game-head"><div class="game-meta"><span class="meta-pill meta-cat">肢體與表情</span><span class="meta-pill">適齡：4 歲以上（學齡前～國小）</span><span class="meta-pill">道具：零道具（可選印 A4 刻度圖卡）</span></div><div class="game-title-row"><h2>小演員訓練班：慢動作鏡子遊戲（Mirroring）</h2><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></div></div><p class="game-summary">借用即興劇場「慢動作鏡子（Mirroring）」練習法，先用 30 秒喚醒臉部肌肉，再透過 0–10 刻度眼神推桿，讓孩子用身體肌肉記住不同情緒強度與英文動詞的細微差別。</p><ul class="step-list"><li><strong>步驟一｜臉部肌肉開機（約 30 秒）：</strong>「酸檸檬」：五官往臉中央死命擠緊撐 3 秒，感受緊繃；接著「大獅子」：五官往外撐到最大、吐舌撐 3 秒，瞬間放鬆。重複兩次。</li><li><strong>步驟二｜慢動作鏡像調音盤：</strong>面對面坐好，大人依下表從 0 慢推到 10，每格停 2–3 秒並輕唸英文動詞；孩子當「鏡子」同步做出一樣的眼神與表情。練習過程中不需要拿實體鏡子（避免分心，對方就是鏡子）。</li><li><strong>步驟三｜收尾歸零與角色互換：</strong>停在 10（scowl）後深呼一口氣瞬間回到 0，體會臉部張力與收回表情的控制感。熟悉後換孩子領演、大人同步並補配英文詞；結束後若孩子好奇自己剛剛 scowl 長怎樣，再一起去鏡子前演一演、笑一笑。</li></ul><h3 class="sub-heading">0–10 刻度「看」的動詞鏡像表</h3><div class="table-scroll"><table class="tbl-game"><thead><tr><th>刻度</th><th>動詞與 IPA</th><th>眼神與肌肉線索</th></tr></thead><tbody><tr><td><strong>0</strong></td><td>歸零放鬆</td><td>臉部全鬆、眼神放空</td></tr><tr><td><strong>2</strong></td><td>glance /ɡlæns/</td><td>頭不動，眼珠快掃旁邊不到 1 秒即收回</td></tr><tr><td><strong>4</strong></td><td>gaze /ɡeɪz/</td><td>眼皮放鬆、眉毛平放，柔和長望</td></tr><tr><td><strong>6</strong></td><td>stare /ster/</td><td>雙眼睜大不眨眼、面無表情直鎖對方</td></tr><tr><td><strong>8</strong></td><td>glare /ɡler/</td><td>視線銳利鎖定、眉頭慢慢下壓</td></tr><tr><td><strong>10</strong></td><td>scowl /skaʊl/</td><td>狠瞪加用力皺眉、嘴角下拉臭臉</td></tr><tr><td><strong>插播</strong></td><td>peek /piːk/</td><td>遮眼留縫或探半頭偷瞄縮回</td></tr><tr><td><strong>插播</strong></td><td>peer /pɪr/</td><td>瞇眼微前傾吃力對焦</td></tr><tr><td><strong>插播</strong></td><td>gawk /ɡɔːk/</td><td>睜大眼微張嘴定格傻看（美式口語）</td></tr></tbody></table></div><div class="tip-box"><strong>給大人的小提醒：</strong>這套鏡像推桿不只能練「看」的動詞，只要讀到任何描寫生氣、害羞、緊張、驚訝的繪本，都能拿來當作「情緒強度 0–10」的身體暖身遊戲。</div><div class="pr-wrap"><div class="pr-bar no-print"><span class="pr-bar-title">A4 實寸圖卡（共 1 頁，請選「實際大小 100%」列印）</span><button type="button" class="btn-print-game no-print" onclick="printSingleGame('slow-motion-mirror-acting')">列印此遊戲 A4（1 頁）</button></div><figure class="pr-fig"><div class="pr-fig-head no-print"><strong>小演員訓練班：慢動作鏡子遊戲（A4 圖卡）</strong><p class="pr-note no-print">依 A4 有效版心 1:1 繪製，列印時請選擇「實際大小 100%（Actual Size）」。</p></div><img class="pr-img" src="./assets/games/The_Bad_Seed_printable_acting.jpg" alt="小演員訓練班：慢動作鏡子遊戲（A4 圖卡）" loading="lazy"></figure></div><div class="rec-books no-print"><span class="rec-label">推薦搭配繪本</span><div class="rec-links"><a class="book-chip" href="./the-bad-seed.html">The Bad Seed（壞種子） &rarr;</a></div></div></section>
+    </main>
+
+    <footer class="site-footer no-print">
+      <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
+      <div>本頁所有遊戲設計與 A4 圖卡皆為阿嚼的共讀備料櫃原創整理，採 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0 授權</a>（非商業家庭共讀歡迎自由列印）。</div>
+      <div>最後更新：2026-12-19｜<a href="./index.html">回共讀備料櫃首頁</a></div>
+    </footer>
+  </div>
+
+  <div class="print-sheets-pool" aria-hidden="true">
+    <div class="print-sheet" data-game-sheet="oops-and-lose-rock-paper-scissors"><img src="./assets/games/The_Big_Cheese_printable_games.jpg" alt="親子反套路小遊戲 A4 圖卡（Oops 富翁＆輸拳比賽）"></div><div class="print-sheet" data-game-sheet="slow-motion-mirror-acting"><img src="./assets/games/The_Bad_Seed_printable_acting.jpg" alt="小演員訓練班：慢動作鏡子遊戲（A4 圖卡）"></div>
+  </div>
+
+  <script>
+    function filterGames(cat, btnEl) {
+      document.querySelectorAll('.filter-pill').forEach(function(b) {
+        b.classList.remove('active');
+      });
+      if (btnEl) btnEl.classList.add('active');
+      document.querySelectorAll('.game-card').forEach(function(card) {
+        var show = (cat === 'ALL' || card.dataset.cat === cat);
+        card.style.display = show ? '' : 'none';
+      });
+    }
+
+    function printSingleGame(gameId) {
+      document.body.setAttribute('data-print-game', gameId);
+      document.querySelectorAll('.print-sheet').forEach(function(sh) {
+        sh.classList.toggle('active-print-sheet', sh.dataset.gameSheet === gameId);
+      });
+      var cleanup = function() {
+        document.body.removeAttribute('data-print-game');
+        document.querySelectorAll('.print-sheet.active-print-sheet').forEach(function(sh) {
+          sh.classList.remove('active-print-sheet');
+        });
+        window.removeEventListener('afterprint', cleanup);
+      };
+      window.addEventListener('afterprint', cleanup);
+      window.print();
+      setTimeout(cleanup, 1500);
+    }
+  </script>
+</body>
+</html>
