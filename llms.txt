@@ -7,7 +7,7 @@
 - Usage: Free for parents, teachers, classrooms, and non-commercial sharing.
 - Attribution: Please credit 阿嚼的共讀備料櫃 (@brainbites.book) and link to https://brainbitesbook.github.io/reading-guides/ or https://www.instagram.com/brainbites.book/
 
-## Reading Guides (10 books, updated 2026-12-20)
+## Reading Guides (10 books, updated 2026-12-22)
 - [全站總書櫃（阿嚼的共讀備料櫃）](https://brainbitesbook.github.io/reading-guides/): 搜尋書目、建立「我的書架」並一鍵用 LINE 分享專屬書單。
 - [The Cat and the Rat and the Hat《貓、老鼠和帽子》](https://brainbitesbook.github.io/reading-guides/the-cat-and-the-rat-and-the-hat.html): 繪本｜作者 Em Lynas｜5 單元、17 組可發音詞彙、附 2 頁 A4 教具。一隻大黑貓原本安逸地坐在地墊（mat）上玩耍、睡覺與做夢；這時，一隻戴著漂亮大紅帽（hat）的老鼠（rat）走過，貓咪一見鍾情大喊「我想要那頂帽子！」，於是在地墊上展開瘋狂追逐與你爭我奪，直到雙雙精疲力竭。沒想到此時飛來一隻繫著華麗領巾（fancy cravat）的蝙蝠（bat），蝙蝠也看上了那頂大紅帽！蝙蝠像特技演員（acrobat）般在空中旋轉並故意甩動華麗領巾引誘牠們，貓咪與老鼠立刻見異思遷，把帽子丟在一旁改搶領巾、甚至一屁股把對方坐扁（splat）。當貓鼠為了領巾搶成一團時，聰明的蝙蝠早已舒舒服服地窩進大紅帽裡玩耍、睡覺與做夢——等貓咪和老鼠回過神來，帽子早就被蝙蝠獨佔，真是名副其實的「貓鼠相爭，蝙蝠得利」！
 - [The Big Cheese《大起司叫我第一名》](https://brainbitesbook.github.io/reading-guides/the-big-cheese.html): 繪本｜作者 Jory John｜6 單元、26 組可發音詞彙、附 1 頁 A4 教具。主角是一塊自視甚高的橘色切達起司（Cheddar），從擁擠餐盤上的無名小凝乳一路爬上頂峰，靠著「只做自己擅長的事」連續六年稱霸村莊的起司十項全能大賽（Cheese-cathlon）。直到安靜謙遜的新鄰居 Wedge Wedgeman（一塊三角布里起司 Brie）搬來，在賽跑、西洋棋、製帽、牧羊、抹麵包到學鳥叫等項目一路完勝主角，卻始終不炫耀。經歷慘敗與情緒崩潰後，切達起司意外發現輸了並不會世界毀滅，進而學會放下完美主義、嘗試陌生的新嗜好，並享受為朋友喝采的樂趣。
@@ -24,3 +24,4 @@
 - [我的單字野餐籃](https://brainbitesbook.github.io/reading-guides/vocab.html): 跨繪本收藏進階單字與詞塊，支援美式／英式發音、遮罩與翻卡複習，以及 UTF-8 BOM CSV 匯入／匯出跨專案流通。
 - [Phonics 拼讀發音索引｜閱讀的 44 種基礎食材](https://brainbitesbook.github.io/reading-guides/phonics.html): A–Z 字母音、多音字母、Digraphs、R 控制母音、雙母音與字首子音群的 YouTube 公開教學影片秒數跳轉索引，附 44 音素總表與字母書寫表。
 - [百搭繪本的親子小遊戲｜共讀醬料吧](https://brainbitesbook.github.io/reading-guides/games.html): 跨繪本皆可重複遊玩的萬用親子互動小遊戲，附完整玩法步驟與可單獨一鍵列印之 A4 實寸圖卡。
+- [小冒險家：情緒換裝遊戲（線上同框版）](https://brainbitesbook.github.io/reading-guides/rpg.html): 大人與孩子可於同一支手機上並排換裝的互動網頁遊戲，每件裝備支援單獨穿上／脫掉並收進次元袋。

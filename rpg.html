@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KCLF2MCZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小冒險家：情緒換裝遊戲（線上同框版）｜阿嚼的共讀備料櫃 (@brainbites.book)</title>
+  <meta name="description" content="阿嚼的共讀備料櫃（@brainbites.book）小冒險家情緒換裝遊戲：大人與孩子在同一支手機上並排換裝，把情緒與行為變成可穿脫的裝備與次元袋。">
+  <link rel="canonical" href="https://brainbitesbook.github.io/reading-guides/rpg.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="小冒險家：情緒換裝遊戲（線上同框版）">
+  <meta property="og:description" content="阿嚼的共讀備料櫃（@brainbites.book）小冒險家情緒換裝遊戲：大人與孩子在同一支手機上並排換裝，把情緒與行為變成可穿脫的裝備與次元袋。">
+  <style>
+    :root {
+      --brand-sage: #355447;
+      --brand-sage-soft: #E9F0EC;
+      --brand-amber: #B86F35;
+      --brand-amber-soft: #FDF3E4;
+      --color-lang: #2C475E;
+      --bg-lang: #EEF3F6;
+      --color-text: #262421;
+      --color-muted: #5C574F;
+      --bg-page: #FAF7F0;
+      --bg-stripe: #F4EFE5;
+      --border-light: #DFD7C8;
+      --color-white: #FFFFFF;
+      --font-zh: 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', sans-serif;
+      --font-en: 'Inter', 'Calibri', 'Segoe UI', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      max-width: 100%;
+      font-family: var(--font-zh);
+      color: var(--color-text);
+      background: var(--bg-page);
+      line-height: 1.5;
+      font-size: 15px;
+      -webkit-text-size-adjust: 100%;
+    }
+    button, a, input { touch-action: manipulation; font-family: inherit; }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 12px 12px 48px;
+    }
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      background: #FFFDF9;
+      border: 1px solid #D8CFC0;
+      padding: 6px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .nav-btn:hover { background: var(--brand-sage-soft); }
+    .title-bar {
+      background: var(--color-white);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(45, 58, 48, 0.05);
+    }
+    .title-bar h1 {
+      margin: 0 0 4px;
+      font-size: 19px;
+      color: var(--color-lang);
+    }
+    .title-bar p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--color-muted);
+    }
+
+    /* Side-by-side dual player stage (no tab switching!) */
+    .stage-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 240, 0.96);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      padding: 6px 0;
+    }
+    .hero-card {
+      background: var(--color-white);
+      border: 2px solid var(--border-light);
+      border-radius: 12px;
+      padding: 8px;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .hero-card.active {
+      border-color: var(--brand-amber);
+      box-shadow: 0 0 0 3px rgba(184, 111, 53, 0.18);
+      background: #FFFCF6;
+    }
+    .hero-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+    .hero-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--color-lang);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .active-dot {
+      display: none;
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--brand-amber);
+      color: #FFFFFF;
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+    .hero-card.active .active-dot { display: inline-block; }
+
+    .doll-stage-wrap {
+      display: flex;
+      justify-content: center;
+      padding: 2px 0 0;
+    }
+    .doll-stage {
+      position: relative;
+      width: 66%;
+      max-width: 122px;
+      aspect-ratio: 240 / 610;
+      margin: 0 auto;
+    }
+    @media (min-width: 600px) {
+      .doll-stage { width: 58%; max-width: 152px; }
+      .hero-card { padding: 12px; }
+      .hero-name { font-size: 15px; }
+    }
+    .doll-base {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 8px;
+      display: block;
+      background: #FFFFFF;
+      position: relative;
+      z-index: 1;
+    }
+    .doll-layers {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .doll-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      pointer-events: none;
+    }
+    .doll-layer.layer-cloak { z-index: 2; }
+    .doll-layer.layer-boots { z-index: 3; }
+    .doll-layer.layer-helmet { z-index: 4; }
+
+    .worn-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3px;
+      min-height: 18px;
+      justify-content: center;
+      margin: 3px 0 4px;
+    }
+    .worn-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 10px;
+      font-weight: 700;
+      color: #355447;
+      background: #E9F0EC;
+      border: 1px solid #C6D8CE;
+      border-radius: 999px;
+      padding: 1px 6px;
+      cursor: pointer;
+    }
+    .worn-chip:hover { background: #DCE7E1; }
+    .worn-chip-x { color: #9A3F2B; font-weight: 900; }
+
+    .slot-row-bottom {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      margin-top: 2px;
+    }
+    .mini-slot {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      border: 1.5px dashed #C7BEB0;
+      border-radius: 6px;
+      background: #FCFBF7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+      padding: 0;
+    }
+    .mini-slot.filled {
+      border-style: solid;
+      border-color: var(--brand-sage);
+      background: #FFFFFF;
+    }
+    .mini-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .mini-slot-empty {
+      font-size: 9.5px;
+      color: #8C8579;
+      text-align: center;
+      line-height: 1.1;
+      padding: 2px;
+    }
+    .mini-x {
+      position: absolute;
+      top: 1px;
+      right: 1px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: rgba(154, 63, 43, 0.9);
+      color: #FFFFFF;
+      font-size: 9px;
+      line-height: 14px;
+      text-align: center;
+      font-weight: 700;
+    }
+    .hero-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      border-top: 1px dashed var(--border-light);
+      padding-top: 5px;
+    }
+    .bag-btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--color-lang);
+      background: var(--bg-lang);
+      border: 1px solid #C6D3DE;
+      border-radius: 7px;
+      padding: 4px 6px;
+      cursor: pointer;
+    }
+    .bag-btn img { width: 18px; height: 15px; border-radius: 3px; object-fit: cover; }
+    .clear-btn {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--color-muted);
+      background: var(--bg-stripe);
+      border: 1px solid var(--border-light);
+      border-radius: 7px;
+      padding: 4px 7px;
+      cursor: pointer;
+    }
+
+    /* Turn hint */
+    .turn-hint {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #8A4F1F;
+      background: var(--brand-amber-soft);
+      border: 1px solid #EBCBA6;
+      border-radius: 8px;
+      padding: 7px 10px;
+      margin-bottom: 10px;
+    }
+
+    /* Slot filter pills */
+    .slot-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .slot-pill {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--color-lang);
+      background: var(--color-white);
+      border: 1px solid #CFD8E0;
+      border-radius: 999px;
+      padding: 5px 11px;
+      cursor: pointer;
+    }
+    .slot-pill.active {
+      background: var(--color-lang);
+      color: #FFFFFF;
+      border-color: var(--color-lang);
+    }
+
+    /* Equipment tray grid */
+    .tray-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    @media (min-width: 560px) {
+      .tray-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    }
+    @media (min-width: 760px) {
+      .tray-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .item-card {
+      background: var(--color-white);
+      border: 1.5px solid var(--border-light);
+      border-radius: 10px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      align-items: center;
+      text-align: center;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .item-card.is-worn {
+      border-color: var(--brand-sage);
+      background: #F4F9F6;
+    }
+    .item-slot-tag {
+      align-self: flex-start;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--color-muted);
+      background: var(--bg-stripe);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .item-img {
+      width: 78px;
+      height: 78px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #FCFBF7;
+    }
+    .item-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--color-text);
+      line-height: 1.25;
+    }
+    .item-en {
+      font-size: 11px;
+      color: var(--color-muted);
+      font-family: var(--font-en);
+    }
+    .item-custom-input {
+      width: 100%;
+      font-size: 12px;
+      padding: 5px 7px;
+      border: 1px solid #C7BEB0;
+      border-radius: 6px;
+      background: #FFFDF9;
+    }
+    .toggle-btn {
+      width: 100%;
+      margin-top: auto;
+      font-size: 12.5px;
+      font-weight: 800;
+      border-radius: 7px;
+      padding: 6px 8px;
+      border: 1px solid var(--brand-sage);
+      background: var(--brand-sage);
+      color: #FFFFFF;
+      cursor: pointer;
+    }
+    .toggle-btn.worn {
+      background: #FFFFFF;
+      color: #9A3F2B;
+      border-color: #C98B7C;
+    }
+    .toggle-btn:hover { opacity: 0.92; }
+
+    /* Bag modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(38, 36, 33, 0.5);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      width: 100%;
+      max-width: 460px;
+      max-height: 82vh;
+      overflow-y: auto;
+      background: var(--color-white);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+    .modal-head h2 {
+      margin: 0;
+      font-size: 17px;
+      color: var(--color-lang);
+    }
+    .modal-close {
+      font-size: 14px;
+      font-weight: 700;
+      border: 1px solid var(--border-light);
+      background: var(--bg-stripe);
+      color: var(--color-text);
+      border-radius: 7px;
+      padding: 4px 10px;
+      cursor: pointer;
+    }
+    .bag-empty {
+      text-align: center;
+      color: var(--color-muted);
+      font-size: 14px;
+      padding: 20px 8px;
+    }
+    .bag-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .bag-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid var(--border-light);
+      border-radius: 9px;
+      padding: 7px 9px;
+      background: #FFFDF9;
+    }
+    .bag-row img { width: 42px; height: 42px; object-fit: contain; border-radius: 6px; }
+    .bag-row-info { flex: 1; min-width: 0; }
+    .bag-row-title { font-size: 13.5px; font-weight: 700; }
+    .bag-row-slot { font-size: 11px; color: var(--color-muted); }
+    .bag-rewear {
+      font-size: 12px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--brand-sage);
+      border: none;
+      border-radius: 6px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+    .bag-del {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--color-muted);
+      background: var(--bg-stripe);
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      padding: 5px 8px;
+      cursor: pointer;
+    }
+
+    .site-footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--color-muted);
+    }
+    .brand-link img { height: 32px; width: auto; display: block; }
+    .site-footer a { color: var(--brand-sage); font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top-nav" aria-label="頁首導覽">
+      <a class="nav-btn" href="./games.html">&larr; 回到親子小遊戲（共讀醬料吧）</a>
+      <a class="nav-btn" href="./games.html#rpg-externalization-cards">列印 A4 紙本版</a>
+    </nav>
+
+    <header class="title-bar">
+      <h1>小冒險家：情緒換裝遊戲（兩人同框版）</h1>
+      <p>點上方任一位主角就能換他登場；頭盔、披風、靴子會直接對齊穿在角色身上（點標籤或卡片即可脫下收進次元袋），其餘裝備整齊放在下方 6 格。</p>
+    </header>
+
+    <section class="stage-grid" id="stage-grid" aria-label="雙人主角換裝區">
+      <div class="hero-card active" id="hero-A" onclick="selectPlayer('A')">
+        <div class="hero-head">
+          <span class="hero-name">主角 A<span class="active-dot">換裝中</span></span>
+        </div>
+        <div class="doll-stage-wrap">
+          <div class="doll-stage">
+            <img class="doll-base" src="./assets/rpg/hero_boy.webp" alt="主角 A">
+            <div class="doll-layers" id="layers-A"></div>
+          </div>
+        </div>
+        <div class="worn-chips" id="worn-chips-A"></div>
+        <div class="slot-row-bottom" id="slots-A-bottom"></div>
+        <div class="hero-foot">
+          <button type="button" class="bag-btn" onclick="event.stopPropagation(); openBag('A')">
+            <img src="./assets/rpg/bag.webp" alt="">次元袋 (<span id="bag-cnt-A">0</span>)
+          </button>
+          <button type="button" class="clear-btn" onclick="event.stopPropagation(); clearPlayer('A')">全脫</button>
+        </div>
+      </div>
+
+      <div class="hero-card" id="hero-B" onclick="selectPlayer('B')">
+        <div class="hero-head">
+          <span class="hero-name">主角 B<span class="active-dot">換裝中</span></span>
+        </div>
+        <div class="doll-stage-wrap">
+          <div class="doll-stage">
+            <img class="doll-base" src="./assets/rpg/hero_girl.webp" alt="主角 B">
+            <div class="doll-layers" id="layers-B"></div>
+          </div>
+        </div>
+        <div class="worn-chips" id="worn-chips-B"></div>
+        <div class="slot-row-bottom" id="slots-B-bottom"></div>
+        <div class="hero-foot">
+          <button type="button" class="bag-btn" onclick="event.stopPropagation(); openBag('B')">
+            <img src="./assets/rpg/bag.webp" alt="">次元袋 (<span id="bag-cnt-B">0</span>)
+          </button>
+          <button type="button" class="clear-btn" onclick="event.stopPropagation(); clearPlayer('B')">全脫</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="turn-hint" id="turn-hint">目前正在幫「主角 A」換裝｜點每張卡片的按鈕即可單獨穿上／脫掉</div>
+
+    <div class="slot-bar" role="group" aria-label="裝備部位篩選">
+      <button type="button" class="slot-pill active" data-slot="ALL" onclick="filterSlot('ALL')">全部</button><button type="button" class="slot-pill" data-slot="helmet" onclick="filterSlot('helmet')">頭盔</button><button type="button" class="slot-pill" data-slot="cloak" onclick="filterSlot('cloak')">披風</button><button type="button" class="slot-pill" data-slot="shield" onclick="filterSlot('shield')">盾牌</button><button type="button" class="slot-pill" data-slot="sword" onclick="filterSlot('sword')">劍</button><button type="button" class="slot-pill" data-slot="boots" onclick="filterSlot('boots')">靴子</button><button type="button" class="slot-pill" data-slot="bow" onclick="filterSlot('bow')">弓箭</button><button type="button" class="slot-pill" data-slot="amulet" onclick="filterSlot('amulet')">項鍊</button><button type="button" class="slot-pill" data-slot="potion" onclick="filterSlot('potion')">藥水</button><button type="button" class="slot-pill" data-slot="scroll" onclick="filterSlot('scroll')">地圖／捲軸</button>
+    </div>
+
+    <main class="tray-grid" id="tray-grid"></main>
+
+    <footer class="site-footer">
+      <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
+      <div>本遊戲所有狀態僅存於你的裝置瀏覽器，不回傳任何資料｜<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>｜更新：2026-12-22</div>
+      <div style="font-size:12px; opacity:0.8;">本網站使用 Google Analytics 匿名瀏覽統計，以協助改善內容。</div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="bag-modal" onclick="closeBag()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h2 id="bag-modal-title">次元袋（Bag of Holding）</h2>
+        <button type="button" class="modal-close" onclick="closeBag()">關閉</button>
+      </div>
+      <p style="margin:0 0 10px; font-size:12.5px; color:var(--color-muted);">暫時脫下的裝備都在這裡——它還在，但不需要一直掛在身上。隨時可以點「再穿上」換回去。</p>
+      <div id="bag-modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    var ITEMS = [{"id": "helmet_forgetful", "slot": "helmet", "slot_zh": "頭盔", "zh": "忘東忘西", "en": "Forgetful", "img": "helmet_forgetful.webp", "custom": false}, {"id": "helmet_curious", "slot": "helmet", "slot_zh": "頭盔", "zh": "好奇想試試", "en": "Curious", "img": "helmet_curious.webp", "custom": false}, {"id": "helmet_listener", "slot": "helmet", "slot_zh": "頭盔", "zh": "聽別人說完", "en": "Good Listener", "img": "helmet_listener.webp", "custom": false}, {"id": "cloak_grumpy", "slot": "cloak", "slot_zh": "披風", "zh": "脾氣冒出來", "en": "Grumpy", "img": "cloak_grumpy.webp", "custom": false}, {"id": "cloak_scared", "slot": "cloak", "slot_zh": "披風", "zh": "有點怕怕的", "en": "Scared", "img": "cloak_scared.webp", "custom": false}, {"id": "cloak_lazy", "slot": "cloak", "slot_zh": "披風", "zh": "偷懶一下", "en": "Lazy", "img": "cloak_lazy.webp", "custom": false}, {"id": "cloak_help", "slot": "cloak", "slot_zh": "披風", "zh": "找人靠一下", "en": "Ask for Help", "img": "cloak_help.webp", "custom": false}, {"id": "shield_tough", "slot": "shield", "slot_zh": "盾牌", "zh": "硬撐裝沒事", "en": "Acting Tough", "img": "shield_tough.webp", "custom": false}, {"id": "shield_sharing", "slot": "shield", "slot_zh": "盾牌", "zh": "分享或讓步", "en": "Sharing", "img": "shield_sharing.webp", "custom": false}, {"id": "shield_standup", "slot": "shield", "slot_zh": "盾牌", "zh": "幫人擋一下", "en": "Stand Up", "img": "shield_standup.webp", "custom": false}, {"id": "sword_jump", "slot": "sword", "slot_zh": "劍", "zh": "先衝再說", "en": "Jump Right In", "img": "sword_jump.webp", "custom": false}, {"id": "sword_idea", "slot": "sword", "slot_zh": "劍", "zh": "想出怪點子", "en": "Wild Idea", "img": "sword_idea.webp", "custom": false}, {"id": "sword_speakup", "slot": "sword", "slot_zh": "劍", "zh": "開口說不行", "en": "Speak Up", "img": "sword_speakup.webp", "custom": false}, {"id": "bow_sharp", "slot": "bow", "slot_zh": "弓箭", "zh": "話講太衝", "en": "Sharp Words", "img": "bow_sharp.webp", "custom": false}, {"id": "bow_stepback", "slot": "bow", "slot_zh": "弓箭", "zh": "先退後看一眼", "en": "Step Back", "img": "bow_stepback.webp", "custom": false}, {"id": "bow_askwhy", "slot": "bow", "slot_zh": "弓箭", "zh": "問個為什麼", "en": "Ask Why", "img": "bow_askwhy.webp", "custom": false}, {"id": "boots_messy", "slot": "boots", "slot_zh": "靴子", "zh": "弄亂東西", "en": "Messy", "img": "boots_messy.webp", "custom": false}, {"id": "boots_amends", "slot": "boots", "slot_zh": "靴子", "zh": "做錯後補救", "en": "Make Amends", "img": "boots_amends.webp", "custom": false}, {"id": "boots_helpful", "slot": "boots", "slot_zh": "靴子", "zh": "幫人一個忙", "en": "Helpful", "img": "boots_helpful.webp", "custom": false}, {"id": "boots_tryagain", "slot": "boots", "slot_zh": "靴子", "zh": "失敗再試一次", "en": "Try Again", "img": "boots_tryagain.webp", "custom": false}, {"id": "amulet_labeled", "slot": "amulet", "slot_zh": "項鍊", "zh": "被貼上標籤", "en": "Labeled", "img": "amulet_labeled.webp", "custom": false}, {"id": "amulet_embarrassed", "slot": "amulet", "slot_zh": "項鍊", "zh": "覺得丟臉", "en": "Embarrassed", "img": "amulet_embarrassed.webp", "custom": false}, {"id": "amulet_stuck", "slot": "amulet", "slot_zh": "項鍊", "zh": "卡住不動", "en": "Stuck", "img": "amulet_stuck.webp", "custom": false}, {"id": "amulet_unfair", "slot": "amulet", "slot_zh": "項鍊", "zh": "覺得不公平", "en": "Feels Unfair", "img": "amulet_unfair.webp", "custom": false}, {"id": "potion_breather", "slot": "potion", "slot_zh": "藥水", "zh": "深呼吸藥水", "en": "Take a Breather", "img": "potion_breather.webp", "custom": false}, {"id": "scroll_pause", "slot": "scroll", "slot_zh": "地圖／捲軸", "zh": "暫停捲軸", "en": "Pause Scroll", "img": "scroll_pause.webp", "custom": false}, {"id": "potion_perspective", "slot": "potion", "slot_zh": "藥水", "zh": "換個角度藥水", "en": "Fresh Perspective", "img": "potion_perspective.webp", "custom": false}, {"id": "scroll_map", "slot": "scroll", "slot_zh": "地圖／捲軸", "zh": "求助燈火地圖", "en": "Ask-for-Help Map", "img": "scroll_map.webp", "custom": false}, {"id": "custom_potion", "slot": "potion", "slot_zh": "藥水", "zh": "自訂日月藥水", "en": "Custom", "img": "custom_potion.webp", "custom": true}, {"id": "custom_book", "slot": "scroll", "slot_zh": "地圖／捲軸", "zh": "自訂魔法書", "en": "Custom", "img": "custom_book.webp", "custom": true}];
+    var SLOTS = [["helmet", "頭盔"], ["cloak", "披風"], ["shield", "盾牌"], ["sword", "劍"], ["boots", "靴子"], ["bow", "弓箭"], ["amulet", "項鍊"], ["potion", "藥水"], ["scroll", "地圖／捲軸"]];
+    var ITEM_MAP = {};
+    ITEMS.forEach(function(it) { ITEM_MAP[it.id] = it; });
+
+    var WEAR_SLOTS = ['cloak', 'boots', 'helmet'];
+    var BOTTOM_SLOTS = ['shield', 'sword', 'bow', 'amulet', 'potion', 'scroll'];
+    var SLOT_NAME = {};
+    SLOTS.forEach(function(s) { SLOT_NAME[s[0]] = s[1]; });
+
+    var STORAGE_KEY = 'brainbites_rpg_state_v1';
+    var state = loadState();
+    var currentSlotFilter = 'ALL';
+
+    function defaultState() {
+      return {
+        active: 'A',
+        players: {
+          A: { worn: {}, bag: [] },
+          B: { worn: {}, bag: [] }
+        },
+        customText: {
+          custom_potion: '',
+          custom_book: ''
+        }
+      };
+    }
+
+    function loadState() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        var s = JSON.parse(raw);
+        if (!s || !s.players || !s.players.A || !s.players.B) return defaultState();
+        if (!s.customText) s.customText = { custom_potion: '', custom_book: '' };
+        return s;
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function playerLabel(pid) {
+      return pid === 'A' ? '主角 A' : '主角 B';
+    }
+
+    function selectPlayer(pid) {
+      state.active = pid;
+      saveState();
+      renderAll();
+    }
+
+    function addToBag(p, itemId) {
+      if (itemId && p.bag.indexOf(itemId) === -1) {
+        p.bag.push(itemId);
+      }
+    }
+
+    function removeFromBag(p, itemId) {
+      p.bag = p.bag.filter(function(id) { return id !== itemId; });
+    }
+
+    function toggleItem(itemId) {
+      var item = ITEM_MAP[itemId];
+      if (!item) return;
+      var p = state.players[state.active];
+      var slot = item.slot;
+      if (p.worn[slot] === itemId) {
+        // Already worn -> take off into Bag of Holding
+        delete p.worn[slot];
+        addToBag(p, itemId);
+      } else {
+        // If another item occupies this slot, move it gently into Bag of Holding
+        var prev = p.worn[slot];
+        if (prev) addToBag(p, prev);
+        p.worn[slot] = itemId;
+        removeFromBag(p, itemId);
+      }
+      saveState();
+      renderAll();
+    }
+
+    function unequipSlot(pid, slot) {
+      var p = state.players[pid];
+      var prev = p.worn[slot];
+      if (!prev) {
+        // Tapping an empty slot selects that hero and filters tray to that slot!
+        state.active = pid;
+        currentSlotFilter = slot;
+        saveState();
+        renderAll();
+        return;
+      }
+      delete p.worn[slot];
+      addToBag(p, prev);
+      saveState();
+      renderAll();
+    }
+
+    function clearPlayer(pid) {
+      var p = state.players[pid];
+      Object.keys(p.worn).forEach(function(slot) {
+        addToBag(p, p.worn[slot]);
+      });
+      p.worn = {};
+      saveState();
+      renderAll();
+    }
+
+    function filterSlot(slot) {
+      currentSlotFilter = slot;
+      document.querySelectorAll('.slot-pill').forEach(function(b) {
+        b.classList.toggle('active', b.dataset.slot === slot);
+      });
+      renderTray();
+    }
+
+    function updateCustomText(itemId, val) {
+      state.customText[itemId] = val;
+      saveState();
+      renderHero('A');
+      renderHero('B');
+    }
+
+    function getItemDisplayTitle(item) {
+      if (item.custom && state.customText[item.id]) {
+        return state.customText[item.id];
+      }
+      return item.zh;
+    }
+
+    function makeMiniSlotHtml(pid, slot) {
+      var itemId = state.players[pid].worn[slot];
+      if (itemId && ITEM_MAP[itemId]) {
+        var it = ITEM_MAP[itemId];
+        var label = esc(getItemDisplayTitle(it));
+        return '<button type="button" class="mini-slot filled" title="' + label + '（點一下脫下收進次元袋）" ' +
+          'onclick="event.stopPropagation(); unequipSlot(\'' + pid + '\', \'' + slot + '\')">' +
+          '<img src="./assets/rpg/' + esc(it.img) + '" alt="' + label + '">' +
+          '<span class="mini-x">&times;</span></button>';
+      }
+      var emptyLabel = esc(SLOT_NAME[slot]).replace('／', '／<br>');
+      return '<button type="button" class="mini-slot" title="點一下幫他選' + esc(SLOT_NAME[slot]) + '" ' +
+        'onclick="event.stopPropagation(); unequipSlot(\'' + pid + '\', \'' + slot + '\')">' +
+        '<span class="mini-slot-empty">' + emptyLabel + '</span></button>';
+    }
+
+    function makeWearLayerHtml(pid, slot) {
+      var itemId = state.players[pid].worn[slot];
+      if (!itemId || !ITEM_MAP[itemId]) return '';
+      var it = ITEM_MAP[itemId];
+      var folder = (pid === 'A') ? 'boy' : 'girl';
+      return '<img class="doll-layer layer-' + slot + '" src="./assets/rpg/layers/' + folder + '/' + esc(it.img) + '" alt="' + esc(getItemDisplayTitle(it)) + '">';
+    }
+
+    function makeWornChipsHtml(pid) {
+      var worn = state.players[pid].worn;
+      var order = ['helmet', 'cloak', 'boots'];
+      return order.map(function(slot) {
+        var itemId = worn[slot];
+        if (!itemId || !ITEM_MAP[itemId]) return '';
+        var it = ITEM_MAP[itemId];
+        return '<button type="button" class="worn-chip" title="點一下脫掉' + esc(it.zh) + '（收進次元袋）" ' +
+          'onclick="event.stopPropagation(); unequipSlot(\'' + pid + '\', \'' + slot + '\')">' +
+          esc(SLOT_NAME[slot]) + ' <span class="worn-chip-x">&times;</span></button>';
+      }).join('');
+    }
+
+    function renderHero(pid) {
+      var card = document.getElementById('hero-' + pid);
+      card.classList.toggle('active', state.active === pid);
+      document.getElementById('layers-' + pid).innerHTML = WEAR_SLOTS.map(function(s) { return makeWearLayerHtml(pid, s); }).join('');
+      document.getElementById('worn-chips-' + pid).innerHTML = makeWornChipsHtml(pid);
+      document.getElementById('slots-' + pid + '-bottom').innerHTML = BOTTOM_SLOTS.map(function(s) { return makeMiniSlotHtml(pid, s); }).join('');
+      document.getElementById('bag-cnt-' + pid).textContent = state.players[pid].bag.length;
+    }
+
+    function renderTray() {
+      var grid = document.getElementById('tray-grid');
+      var activeWorn = state.players[state.active].worn;
+      var list = ITEMS.filter(function(it) {
+        return currentSlotFilter === 'ALL' || it.slot === currentSlotFilter;
+      });
+      grid.innerHTML = list.map(function(it) {
+        var isWorn = activeWorn[it.slot] === it.id;
+        var customInput = it.custom
+          ? '<input type="text" class="item-custom-input" placeholder="寫具體事件，例如：睡前拖拉" value="' + esc(state.customText[it.id] || '') + '" oninput="updateCustomText(\'' + it.id + '\', this.value)">'
+          : '';
+        return '<div class="item-card' + (isWorn ? ' is-worn' : '') + '">' +
+          '<span class="item-slot-tag">' + esc(it.slot_zh) + '</span>' +
+          '<img class="item-img" src="./assets/rpg/' + esc(it.img) + '" alt="' + esc(it.zh) + '" loading="lazy">' +
+          '<div class="item-title">' + esc(it.zh) + '</div>' +
+          '<div class="item-en">' + esc(it.en) + '</div>' +
+          customInput +
+          '<button type="button" class="toggle-btn' + (isWorn ? ' worn' : '') + '" onclick="toggleItem(\'' + it.id + '\')">' +
+          (isWorn ? '− 脫掉（收進次元袋）' : '+ 穿上') +
+          '</button></div>';
+      }).join('');
+    }
+
+    function renderAll() {
+      renderHero('A');
+      renderHero('B');
+      document.getElementById('turn-hint').textContent =
+        '目前正在幫「' + playerLabel(state.active) + '」換裝｜點每張卡片的按鈕即可單獨穿上／脫掉';
+      document.querySelectorAll('.slot-pill').forEach(function(b) {
+        b.classList.toggle('active', b.dataset.slot === currentSlotFilter);
+      });
+      renderTray();
+    }
+
+    var openBagPlayer = 'A';
+    function openBag(pid) {
+      openBagPlayer = pid;
+      document.getElementById('bag-modal-title').textContent = playerLabel(pid) + '的次元袋';
+      renderBagBody();
+      document.getElementById('bag-modal').classList.add('open');
+    }
+    function closeBag() {
+      document.getElementById('bag-modal').classList.remove('open');
+    }
+    function rewearFromBag(pid, itemId) {
+      var item = ITEM_MAP[itemId];
+      if (!item) return;
+      var p = state.players[pid];
+      var prev = p.worn[item.slot];
+      if (prev && prev !== itemId) addToBag(p, prev);
+      p.worn[item.slot] = itemId;
+      removeFromBag(p, itemId);
+      saveState();
+      renderAll();
+      renderBagBody();
+    }
+    function deleteFromBag(pid, itemId) {
+      removeFromBag(state.players[pid], itemId);
+      saveState();
+      renderAll();
+      renderBagBody();
+    }
+    function renderBagBody() {
+      var body = document.getElementById('bag-modal-body');
+      var bag = state.players[openBagPlayer].bag;
+      if (!bag.length) {
+        body.innerHTML = '<div class="bag-empty">次元袋目前是空的！脫下來的裝備會自動收進這裡。</div>';
+        return;
+      }
+      body.innerHTML = '<div class="bag-list">' + bag.map(function(id) {
+        var it = ITEM_MAP[id];
+        if (!it) return '';
+        return '<div class="bag-row">' +
+          '<img src="./assets/rpg/' + esc(it.img) + '" alt="">' +
+          '<div class="bag-row-info"><div class="bag-row-title">' + esc(getItemDisplayTitle(it)) + '</div>' +
+          '<div class="bag-row-slot">' + esc(it.slot_zh) + '</div></div>' +
+          '<button type="button" class="bag-rewear" onclick="rewearFromBag(\'' + openBagPlayer + '\', \'' + id + '\')">再穿上</button>' +
+          '<button type="button" class="bag-del" onclick="deleteFromBag(\'' + openBagPlayer + '\', \'' + id + '\')">移除</button>' +
+          '</div>';
+      }).join('') + '</div>';
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
