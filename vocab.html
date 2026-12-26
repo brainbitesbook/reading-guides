@@ -36,7 +36,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-23",
+  "dateModified": "2026-12-26",
   "author": {
     "@type": "Organization",
     "name": "阿嚼的共讀備料櫃 (@brainbites.book)",
@@ -76,7 +76,7 @@
     html, body {
       margin: 0;
       padding: 0;
-      overflow-x: hidden;
+      overflow-x: clip;
       font-family: var(--font-zh);
       color: var(--color-text);
       background-color: var(--bg-page);
@@ -912,19 +912,51 @@
       .fc-front-main { font-size: 23px; }
     }
   </style>
+  <link rel="stylesheet" href="./assets/brand/site_nav.css">
 </head>
 <body>
-  <div class="container">
-    <div class="top-nav">
-      <a class="back-link" href="./index.html">&larr; 回到阿嚼的備料櫃</a>
-      <a class="top-sub-link" href="./ladder.html">聽讀分階備料箱 &rarr;</a>
+  <header class="bb-site-nav no-print" id="bb-site-nav" role="banner">
+    <nav class="bb-site-nav-inner" aria-label="全站主導覽">
+      <a class="bb-nav-btn bb-nav-home" href="./index.html">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><img class="bb-nav-badge" src="./assets/brand/badge_round_navy.png" alt=""></span>
+        <span class="bb-nav-label">首頁</span>
+      </a>
+      <button type="button" class="bb-nav-btn bb-nav-top-btn" data-bb-top>
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg></span>
+        <span class="bb-nav-label">回頂端</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-more-btn" data-bb-more-btn aria-expanded="false" aria-controls="bb-nav-more-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></span>
+        <span class="bb-nav-label">更多</span>
+      </button>
+    </nav>
+    <div class="bb-nav-panel" id="bb-nav-more-panel" role="region" aria-label="更多頁面選單">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>快速前往</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <ul class="bb-nav-menu-list">
+          <li><a class="bb-nav-menu-link" href="./ladder.html#footprint"><span>共讀日常與足跡（打卡）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./ladder.html"><span>聽讀分階備料箱</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./guide.html"><span>分階說明與日常做法</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./phonics.html"><span>Phonics 拼讀索引</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./games.html"><span>親子小遊戲</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link is-current" href="./vocab.html" aria-current="page"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">目前頁面</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./outing.html"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </div>
     </div>
-
+  </header>
+  <div class="bb-nav-backdrop no-print" id="bb-nav-backdrop" aria-hidden="true"></div>
+  <script src="./assets/brand/site_nav.js" defer></script>
+  <div class="container">
     <header class="hero hero-with-mascot">
       <a class="hero-mascot-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="點我逛逛阿嚼的 IG @brainbites.book"><img class="hero-mascot" src="./assets/brand/mascot_sitting_web.png" alt="阿嚼紙團吉祥物（點擊前往 @brainbites.book）"></a>
       <div class="hero-top-row">
         <div class="hero-eyebrow">BRAINBITES PANTRY｜個人詞彙記憶與跨專案流通</div>
-        <div class="hero-update-pill">Last Updated: 2026-12-23</div>
+        <div class="hero-update-pill">Last Updated: 2026-12-26</div>
       </div>
       <h1>&#129530; 我的單字野餐籃</h1>
       <p class="hero-desc">
@@ -1092,7 +1124,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・阿嚼的共讀備料櫃</span>
       </div>
-      <div>Last Updated: 2026-12-23 ｜ 單字資料存於本機瀏覽器，支援 CSV 備份與跨專案流通</div>
+      <div>Last Updated: 2026-12-26 ｜ 單字資料存於本機瀏覽器，支援 CSV 備份與跨專案流通</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>

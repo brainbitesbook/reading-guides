@@ -38,7 +38,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-23",
+  "dateModified": "2026-12-26",
   "learningResourceType": "Reading Guide",
   "educationalUse": "Parent-child shared reading & classroom teaching",
   "author": {
@@ -1380,17 +1380,69 @@
       table { font-size: 9.2pt; }
     }
   </style>
+  <link rel="stylesheet" href="./assets/brand/site_nav.css">
 </head>
 <body>
+  <header class="bb-site-nav no-print" id="bb-site-nav" role="banner">
+    <nav class="bb-site-nav-inner has-jump" aria-label="全站主導覽">
+      <a class="bb-nav-btn bb-nav-home" href="./index.html">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><img class="bb-nav-badge" src="./assets/brand/badge_round_navy.png" alt=""></span>
+        <span class="bb-nav-label">首頁</span>
+      </a>
+      <button type="button" class="bb-nav-btn bb-nav-jump-btn" data-bb-jump-btn aria-expanded="false" aria-controls="bb-nav-jump-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="14" y2="12"></line><line x1="4" y1="18" x2="14" y2="18"></line><polyline points="17 14 20 17 17 20"></polyline></svg></span>
+        <span class="bb-nav-label">章節跳轉</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-top-btn" data-bb-top>
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg></span>
+        <span class="bb-nav-label">回頂端</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-more-btn" data-bb-more-btn aria-expanded="false" aria-controls="bb-nav-more-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></span>
+        <span class="bb-nav-label">更多</span>
+      </button>
+    </nav>
+    <div class="bb-nav-panel" id="bb-nav-jump-panel" role="region" aria-label="本頁章節跳轉">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>本頁章節跳轉</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <div class="bb-nav-jump-list">
+          <a class="bb-nav-jump-pill" href="#summary-vocab">字彙總表（42）</a>
+          <a class="bb-nav-jump-pill" href="#summary-science">科普統整表</a>
+          <a class="bb-nav-jump-pill" href="#summary-phonics">自然拼讀總表</a>
+          <a class="bb-nav-jump-pill" href="#summary-reflection">獨立思辨專章</a>
+        </div>
+      </div>
+    </div>
+    <div class="bb-nav-panel" id="bb-nav-more-panel" role="region" aria-label="更多頁面選單">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>快速前往</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <ul class="bb-nav-menu-list">
+          <li><a class="bb-nav-menu-link" href="./ladder.html#footprint"><span>共讀日常與足跡（打卡）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./ladder.html"><span>聽讀分階備料箱</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./guide.html"><span>分階說明與日常做法</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./phonics.html"><span>Phonics 拼讀索引</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./games.html"><span>親子小遊戲</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./vocab.html"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./outing.html"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="bb-nav-backdrop no-print" id="bb-nav-backdrop" aria-hidden="true"></div>
+  <script src="./assets/brand/site_nav.js" defer></script>
   
 
   <div class="container" id="top">
-    <div class="top-nav no-print">
-      <a class="back-link no-print" href="./index.html">&larr; 回到阿嚼的備料櫃</a>
+    <div class="top-nav no-print" style="justify-content:flex-end;">
       <button type="button" class="shelf-toggle-btn no-print" data-book-id="the-cool-bean" onclick="toggleGuideShelf()">🍚 收進書架</button>
     </div>
-
-    <nav class="quick-jump-bar no-print" aria-label="快速跳轉至字彙表與統整表"><span class="qj-label">快速跳轉</span><div class="qj-links"><a class="qj-pill qj-vocab" href="#summary-vocab">字彙總表（42）</a><a class="qj-pill qj-science" href="#summary-science">科普統整表</a><a class="qj-pill qj-phonics" href="#summary-phonics">自然拼讀總表</a><a class="qj-pill qj-science" href="#summary-reflection">獨立思辨專章</a></div></nav>
 
     
 
@@ -1403,7 +1455,7 @@
         <div class="hero-info">
           <div class="hero-top-row">
             <div class="hero-eyebrow">BRAINBITES PANTRY｜繪本共讀備料單</div>
-            <div class="hero-update-pill">Last Updated: 2026-12-23</div>
+            <div class="hero-update-pill">Last Updated: 2026-12-26</div>
           </div>
           <h1>The Cool Bean 酷豆子</h1>
           <p class="hero-meta">作者：Jory John（喬里・約翰）｜繪者：Pete Oswald（皮特・奧瓦德）</p>
@@ -1468,7 +1520,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・把繪本變成好吸收的知識餐盤</span>
       </div>
-      <div>Last Updated: 2026-12-23 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
+      <div>Last Updated: 2026-12-26 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>

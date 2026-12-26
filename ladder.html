@@ -1281,12 +1281,50 @@
     .brand-logo-link { display: inline-flex; align-items: center; text-decoration: none; transition: opacity 0.15s; }
     .brand-logo-link:hover { opacity: 0.82; }
 </style>
+  <link rel="stylesheet" href="./assets/brand/site_nav.css">
 </head>
 <body>
+  <header class="bb-site-nav no-print" id="bb-site-nav" role="banner">
+    <nav class="bb-site-nav-inner" aria-label="全站主導覽">
+      <a class="bb-nav-btn bb-nav-home" href="./index.html">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><img class="bb-nav-badge" src="./assets/brand/badge_round_navy.png" alt=""></span>
+        <span class="bb-nav-label">首頁</span>
+      </a>
+      <button type="button" class="bb-nav-btn bb-nav-top-btn" data-bb-top>
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg></span>
+        <span class="bb-nav-label">回頂端</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-more-btn" data-bb-more-btn aria-expanded="false" aria-controls="bb-nav-more-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></span>
+        <span class="bb-nav-label">更多</span>
+      </button>
+    </nav>
+    <div class="bb-nav-panel" id="bb-nav-more-panel" role="region" aria-label="更多頁面選單">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>快速前往</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <ul class="bb-nav-menu-list">
+          <li><a class="bb-nav-menu-link" href="./ladder.html#footprint"><span>共讀日常與足跡（打卡）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link is-current" href="./ladder.html" aria-current="page"><span>聽讀分階備料箱</span><span class="bb-nav-menu-arrow" aria-hidden="true">目前頁面</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./guide.html"><span>分階說明與日常做法</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./phonics.html"><span>Phonics 拼讀索引</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./games.html"><span>親子小遊戲</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./vocab.html"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./outing.html"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="bb-nav-backdrop no-print" id="bb-nav-backdrop" aria-hidden="true"></div>
+  <script src="./assets/brand/site_nav.js" defer></script>
+
   <div class="wrap">
     <div class="back-home-row">
       <a class="back-home-link" href="./index.html">&larr; 回導讀總目錄（阿嚼的共讀備料櫃）</a>
-      <span style="color:var(--muted);">Updated: 2026-12-23</span>
+      <span style="color:var(--muted);">Updated: 2026-12-26</span>
     </div>
     <div class="demo-wm" id="demoWm" aria-hidden="true"></div>
     <div class="demo-float-bar" id="demoFloatBar" role="region" aria-label="範本模式提示">
@@ -1349,6 +1387,7 @@
     <!-- TAB 1: 3-COL EDITORIAL DESK + FRIDGE + BIG BOXES    -->
     <!-- =================================================== -->
     <main id="viewLadder">
+      <div class="pick-book-cta-row" style="display:flex;justify-content:flex-end;margin:0 0 10px;"><a class="btn btn-sm" href="./index.html#search-input" style="text-decoration:none;background:#EEF4F0;color:#2D4A3E;border-color:#C9DBD2;font-weight:700;">從這裡看介紹、挑繪本 &rarr;</a></div>
       <section class="tracks-panel">
         <div class="track-row">
           <div class="track-lbl">
