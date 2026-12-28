@@ -1,0 +1,2020 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>《Best Counting Book Ever》數感共讀｜brainbites.book</title>
+  <meta name="description" content="陪孩子一起跟著小兔子逛一圈，輕鬆看懂幼兒數感里程碑，怎麼陪才不扼殺對數學的興趣。給喜歡數學、也給覺得自己數學不好的家長。">
+  <meta property="og:title" content="《Best Counting Book Ever》數感共讀">
+  <meta property="og:description" content="給所有家長的數感小故事與自我驗收：不教英文、不刷算式，把數感放回餐桌與共讀裡。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://brainbitesbook.github.io/reading-guides/number-sense.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <link rel="stylesheet" href="./assets/brand/site_nav.css">
+  <style>
+    :root {
+      --navy: #142F56;
+      --forest: #1B4D3E;
+      --brick: #8C2D19;
+      --amber: #B45309;
+      --body: #1A1A1A;
+      --muted: #475569;
+      --paper: #FFFDF8;
+      --cream: #F6F1E6;
+      --cream-deep: #ECE5D5;
+      --box-blue: #EEF3F8;
+      --box-green: #EDF5F0;
+      --box-amber: #FDF6E7;
+      --box-red: #FDF2F2;
+      --grid: #CBD5E1;
+      --row-alt: #F8FAFC;
+      --line: #E2DACB;
+      --radius: 14px;
+      --radius-sm: 10px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--cream);
+      color: var(--body);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-shell {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    /* Brand Bar */
+    .top-brand-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 15px;
+    }
+    .brand-logo {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+    .special-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FFF3DB;
+      color: #8A4B08;
+      border: 1px solid #E9C788;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 28px 26px 24px;
+      box-shadow: 0 6px 22px rgba(20, 47, 86, 0.06);
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      margin-bottom: 18px;
+    }
+    .hero-text { flex: 1; min-width: 0; }
+    .hero-eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--forest);
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+    }
+    .hero-card h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4.2vw, 31px);
+      line-height: 1.28;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .hero-book-ref {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 14px;
+      font-style: italic;
+    }
+    .hero-lead {
+      margin: 0 0 14px;
+      font-size: 16px;
+      color: var(--body);
+    }
+    .hero-note {
+      display: inline-block;
+      background: var(--box-green);
+      border-left: 3.5px solid var(--forest);
+      padding: 8px 13px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14px;
+      color: #1F3E32;
+      margin: 0;
+    }
+    .hero-cover-wrap {
+      display: none;
+      width: 146px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 18px rgba(20, 47, 86, 0.14);
+      background: #fff;
+    }
+    .hero-cover-wrap.is-loaded { display: block; }
+    .hero-cover-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Dual-Track Mode Switcher */
+    .mode-switcher-wrap {
+      position: sticky;
+      top: 58px;
+      z-index: 40;
+      margin: 0 0 20px;
+      padding: 6px;
+      background: rgba(255, 253, 248, 0.96);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 4px 16px rgba(20, 47, 86, 0.08);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .mode-tab {
+      appearance: none;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 12px;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.3;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      text-align: center;
+    }
+    .mode-tab small {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+    .mode-tab:hover {
+      background: var(--cream);
+      color: var(--navy);
+    }
+    .mode-tab.is-active {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(20, 47, 86, 0.22);
+    }
+    .mode-tab[data-mode="deep"].is-active {
+      background: var(--forest);
+      box-shadow: 0 3px 10px rgba(27, 77, 62, 0.22);
+    }
+
+    .track-panel { display: none; }
+    .track-panel.is-active { display: block; }
+
+    /* Generic Cards */
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 3px 12px rgba(20, 47, 86, 0.04);
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      line-height: 1.35;
+      color: var(--navy);
+    }
+    .card h3 {
+      margin: 20px 0 8px;
+      font-size: 16.5px;
+      color: var(--forest);
+    }
+    .card p { margin: 0 0 12px; }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul, .card ol {
+      margin: 8px 0 12px;
+      padding-left: 22px;
+    }
+    .card li { margin-bottom: 6px; }
+
+    /* Section Header */
+    .sec-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--amber);
+      margin-bottom: 4px;
+    }
+
+    /* Milestones Map Grid */
+    .milestone-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .ms-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: #FFFEFA;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .ms-item:hover {
+      transform: translateY(-2px);
+      border-color: var(--navy);
+      box-shadow: 0 5px 14px rgba(20, 47, 86, 0.08);
+    }
+    .ms-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .ms-body { min-width: 0; flex: 1; }
+    .ms-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .ms-age {
+      display: inline-block;
+      margin-top: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--forest);
+      background: var(--box-green);
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+    .ms-check {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+    .muted-tip {
+      margin-top: 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Keep Joy: Agreements + Pitfalls */
+    .agree-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 12px 0 18px;
+    }
+    .agree-box {
+      background: var(--box-green);
+      border: 1px solid #CBE0D3;
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+    .agree-box strong {
+      display: block;
+      color: var(--forest);
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+    .agree-box span {
+      font-size: 13.5px;
+      color: #243830;
+      line-height: 1.55;
+      display: block;
+    }
+
+    .pitfall-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .pitfall-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+    .pf-dont {
+      background: var(--box-red);
+      border-left: 3.5px solid var(--brick);
+      border-radius: 0 8px 8px 0;
+      padding: 10px 13px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .pf-do {
+      background: var(--box-blue);
+      border-left: 3.5px solid var(--navy);
+      border-radius: 0 8px 8px 0;
+      padding: 10px 13px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .pf-tag {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 800;
+      margin-bottom: 2px;
+      letter-spacing: 0.03em;
+    }
+    .pf-dont .pf-tag { color: var(--brick); }
+    .pf-do .pf-tag { color: var(--navy); }
+
+    /* Story Cards */
+    .story-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--amber);
+      border-radius: var(--radius);
+      padding: 24px 24px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(20, 47, 86, 0.045);
+    }
+    .story-card.accent-navy { border-left-color: var(--navy); }
+    .story-card.accent-forest { border-left-color: var(--forest); }
+    .story-card.accent-brick { border-left-color: var(--brick); }
+
+    .story-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .story-badge {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--navy);
+      background: var(--box-blue);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .story-age {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--forest);
+      background: var(--box-green);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .story-card h2 {
+      margin: 4px 0 8px;
+      font-size: 21px;
+      line-height: 1.32;
+      color: var(--navy);
+    }
+    .story-scene {
+      font-size: 15px;
+      color: var(--muted);
+      background: var(--cream);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin: 0 0 16px;
+    }
+    .story-card h3 {
+      margin: 18px 0 6px;
+      font-size: 16px;
+      color: var(--navy);
+    }
+
+    /* Callout boxes inside stories */
+    .callout {
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      margin: 14px 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+    .callout-title {
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: block;
+    }
+    .callout-home {
+      background: var(--box-amber);
+      border-left: 4px solid var(--amber);
+    }
+    .callout-home .callout-title { color: #8A4B08; }
+    .callout-watch {
+      background: var(--box-green);
+      border-left: 4px solid var(--forest);
+    }
+    .callout-watch .callout-title { color: var(--forest); }
+    .callout-science {
+      background: var(--box-blue);
+      border-left: 4px solid var(--navy);
+    }
+    .callout-science .callout-title { color: var(--navy); }
+    .callout-warn {
+      background: var(--box-red);
+      border-left: 4px solid var(--brick);
+    }
+    .callout-warn .callout-title { color: var(--brick); }
+
+    /* Inline SVG Diagram Box */
+    .diagram-box {
+      margin: 16px 0;
+      padding: 14px 12px 10px;
+      background: #FFFEFA;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      text-align: center;
+    }
+    .diagram-box svg {
+      width: 100%;
+      max-width: 640px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .diagram-cap {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Interactive Mini-Demos */
+    .demo-box {
+      margin: 16px 0;
+      padding: 16px;
+      background: #F4F7FB;
+      border: 1px solid #C8D6E8;
+      border-radius: 12px;
+    }
+    .demo-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .demo-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .demo-stage {
+      background: #FFFFFF;
+      border: 1px dashed #B5C4D8;
+      border-radius: 10px;
+      min-height: 112px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      margin-bottom: 10px;
+      font-size: 15px;
+      color: var(--muted);
+      text-align: center;
+    }
+    .demo-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn-demo {
+      appearance: none;
+      border: 1px solid var(--navy);
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 8px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: opacity 0.14s ease, transform 0.1s ease;
+    }
+    .btn-demo:hover { opacity: 0.92; }
+    .btn-demo:active { transform: scale(0.98); }
+    .btn-demo.secondary {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+    .btn-demo.secondary.is-selected {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #FFFFFF;
+    }
+    .demo-feedback {
+      font-size: 13.5px;
+      color: var(--forest);
+      font-weight: 700;
+      margin-left: auto;
+    }
+
+    /* Cookie Split Demo */
+    .split-plates {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+    .plate {
+      background: var(--cream);
+      border: 2px solid #D8CBB3;
+      border-radius: 999px;
+      padding: 12px 18px;
+      min-width: 132px;
+      min-height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .cookie-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #D08A3C;
+      border: 2px solid #8A5218;
+      box-shadow: inset -2px -2px 0 rgba(0,0,0,0.12);
+      display: inline-block;
+    }
+    .split-eq {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+      width: 100%;
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    .story-next {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--line);
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .story-next a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .story-next a:hover { text-decoration: underline; }
+
+    /* CTA Banner to switch track */
+    .bridge-banner {
+      background: linear-gradient(135deg, #1B4D3E 0%, #142F56 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .bridge-banner h3 {
+      margin: 0 0 4px;
+      color: #FFFFFF;
+      font-size: 18px;
+    }
+    .bridge-banner p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.92;
+    }
+    .btn-bridge {
+      appearance: none;
+      border: none;
+      background: #FFF3DB;
+      color: #6B3B06;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-bridge:hover { background: #FFFFFF; }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid var(--grid);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.55;
+      min-width: 520px;
+    }
+    th {
+      background: var(--navy);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    td {
+      padding: 10px 12px;
+      border-top: 1px solid var(--grid);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: var(--row-alt); }
+    .term-en {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    /* Interactive Quiz Cards */
+    .quiz-toolbar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .quiz-item {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #FFFEFA;
+      padding: 15px 16px;
+      margin-bottom: 12px;
+    }
+    .quiz-q-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .quiz-stage {
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .quiz-page {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--amber);
+    }
+    .quiz-prompt {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--body);
+    }
+    .quiz-toggle {
+      appearance: none;
+      border: 1px solid var(--forest);
+      background: #FFFFFF;
+      color: var(--forest);
+      border-radius: 8px;
+      padding: 5px 12px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .quiz-toggle:hover {
+      background: var(--box-green);
+    }
+    .quiz-ans {
+      display: none;
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--box-green);
+      border-left: 3.5px solid var(--forest);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    .quiz-item.is-open .quiz-ans { display: block; }
+
+    /* Checklist */
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #FFFEFA;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease;
+    }
+    .check-item:has(input:checked) {
+      background: var(--box-green);
+      border-color: #B7D6C3;
+    }
+    .check-item input {
+      margin-top: 5px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--forest);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .check-status {
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--forest);
+      min-height: 1.4em;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .site-footer a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .site-footer a:hover { text-decoration: underline; }
+
+    /* Responsive */
+    @media (max-width: 680px) {
+      .hero-card {
+        flex-direction: column;
+        padding: 20px 18px;
+      }
+      .hero-cover-wrap {
+        width: 118px;
+      }
+      .milestone-grid {
+        grid-template-columns: 1fr;
+      }
+      .agree-grid {
+        grid-template-columns: 1fr;
+      }
+      .pitfall-row {
+        grid-template-columns: 1fr;
+      }
+      .card, .story-card {
+        padding: 18px 16px;
+      }
+      .mode-tab {
+        font-size: 13.5px;
+        padding: 9px 8px;
+      }
+      .demo-feedback {
+        margin-left: 0;
+        width: 100%;
+      }
+    }
+
+    @media print {
+      body { background: #FFFFFF; }
+      .mode-switcher-wrap, .demo-controls, .quiz-toolbar, .bridge-banner, .no-print {
+        display: none !important;
+      }
+      .track-panel { display: block !important; }
+      .quiz-ans { display: block !important; }
+      .card, .story-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="bb-site-nav no-print" id="bb-site-nav" role="banner">
+    <nav class="bb-site-nav-inner has-jump" aria-label="全站主導覽">
+      <a class="bb-nav-btn bb-nav-home" href="./index.html">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><img class="bb-nav-badge" src="./assets/brand/badge_round_navy.png" alt=""></span>
+        <span class="bb-nav-label">首頁</span>
+      </a>
+      <button type="button" class="bb-nav-btn bb-nav-jump-btn" data-bb-jump-btn aria-expanded="false" aria-controls="bb-nav-jump-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="14" y2="12"></line><line x1="4" y1="18" x2="14" y2="18"></line><polyline points="17 14 20 17 17 20"></polyline></svg></span>
+        <span class="bb-nav-label">章節跳轉</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-top-btn" data-bb-top>
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg></span>
+        <span class="bb-nav-label">回頂端</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-more-btn" data-bb-more-btn aria-expanded="false" aria-controls="bb-nav-more-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></span>
+        <span class="bb-nav-label">更多</span>
+      </button>
+    </nav>
+    <div class="bb-nav-panel" id="bb-nav-jump-panel" role="region" aria-label="本頁章節跳轉">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>本頁章節跳轉</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <div class="bb-nav-jump-list">
+          <a class="bb-nav-jump-pill" href="#top-overview">從哪裡開始</a>
+          <a class="bb-nav-jump-pill" href="#milestones">里程碑地圖</a>
+          <a class="bb-nav-jump-pill" href="#keep-joy">怎麼陪不扼殺興趣</a>
+          <a class="bb-nav-jump-pill" href="#story-1">1. 一共幾隻</a>
+          <a class="bb-nav-jump-pill" href="#story-2">2. 多一隻</a>
+          <a class="bb-nav-jump-pill" href="#story-3">3. 8 是誰和誰</a>
+          <a class="bb-nav-jump-pill" href="#story-4">4. 先說故事</a>
+          <a class="bb-nav-jump-pill" href="#story-5">5. 減法三面孔</a>
+          <a class="bb-nav-jump-pill" href="#story-6">6. 校車與螢火蟲</a>
+          <a class="bb-nav-jump-pill" href="#handbook">完整原理與自我驗收</a>
+        </div>
+      </div>
+    </div>
+    <div class="bb-nav-panel" id="bb-nav-more-panel" role="region" aria-label="更多頁面選單">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>快速前往</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <ul class="bb-nav-menu-list">
+          <li><a class="bb-nav-menu-link" href="./ladder.html#footprint"><span>共讀日常與足跡（打卡）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./ladder.html"><span>聽讀分階備料箱</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./guide.html"><span>分階說明與日常做法</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./phonics.html"><span>Phonics 拼讀索引</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./games.html"><span>親子小遊戲</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./vocab.html"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./outing.html"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link is-current" href="./number-sense.html" aria-current="page"><span>數感特別版（小兔子數一數）</span><span class="bb-nav-menu-arrow" aria-hidden="true">目前頁面</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="bb-nav-backdrop no-print" id="bb-nav-backdrop" aria-hidden="true"></div>
+  <script src="./assets/brand/site_nav.js" defer></script>
+  <main class="page-shell" id="top-overview">
+    <div class="top-brand-bar">
+      <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">
+        <img class="brand-logo" src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book">
+      </a>
+      <span class="special-pill">特別版｜純數感共讀・不教英文</span>
+    </div>
+
+    <section class="hero-card">
+      <div class="hero-text">
+        <div class="hero-eyebrow">親子共讀特別版｜Richard Scarry 斯凱瑞</div>
+        <h1>《Best Counting Book Ever》數感共讀</h1>
+        <p class="hero-book-ref" style="font-style:normal;color:#1B4D3E;font-weight:700;">數感特別版｜看懂里程碑，陪出興趣不扼殺</p>
+        <p class="hero-lead">
+          小兔 Willy 一整天走到哪數到哪：兔子、卡車、派、拖把，最後數到一百隻螢火蟲。
+          我們跟著他逛一圈，順便聊聊<strong>數感</strong>：對「有多少、誰比較多、可以怎麼分」的感覺。
+        </p>
+        <p class="hero-note">
+          數感不是背到 100，也不是算得快。<strong>覺得自己數學不好的大人，一樣陪得來</strong>——我們只需要跟孩子一起看、一起玩，不急著考他。
+        </p>
+      </div>
+      <div class="hero-cover-wrap" data-isbns="9780593813638,9780394829241,9781402772177,9780001382206" data-fallback-cover="https://images.penguinrandomhouse.com/cover/9780593813638" aria-hidden="true">
+        <img class="hero-cover-img" alt="Richard Scarry’s Best Counting Book Ever 原版封面" loading="lazy">
+      </div>
+    </section>
+
+    <div class="mode-switcher-wrap" role="tablist" aria-label="閱讀模式切換">
+      <button type="button" class="mode-tab is-active" data-mode="story" role="tab" aria-selected="true" aria-controls="panel-story">
+        輕鬆看：6 篇小故事
+        <small>里程碑 × 不踩雷陪伴 × 小遊戲</small>
+      </button>
+      <button type="button" class="mode-tab" data-mode="deep" role="tab" aria-selected="false" aria-controls="panel-deep">
+        想多懂一點：原理手冊
+        <small>核心概念 × 教具對照 × 自我驗收</small>
+      </button>
+    </div>
+
+    <!-- ==================== TAB 1: RELAXED STORIES ==================== -->
+    <div class="track-panel is-active" id="panel-story" role="tabpanel">
+
+      <section class="card" id="milestones">
+        <span class="sec-kicker">從哪一篇開始</span>
+        <h2>數感里程碑地圖（粗略參考）</h2>
+        <p>點任何一張卡，就能直接跳到那一篇小故事。你可以先看看孩子現在走到哪一格，從那裡玩起就好。</p>
+        <div class="milestone-grid">
+          <a class="ms-item" href="#story-1">
+            <span class="ms-num">1</span>
+            <div class="ms-body">
+              <div class="ms-title">一共幾隻？</div>
+              <span class="ms-age">參考 2–4 歲</span>
+              <div class="ms-check">生活中順便看看：拿得出 3 支湯匙嗎？</div>
+            </div>
+          </a>
+          <a class="ms-item" href="#story-2">
+            <span class="ms-num">2</span>
+            <div class="ms-body">
+              <div class="ms-title">多一隻，要從頭數嗎？</div>
+              <span class="ms-age">參考 3–5 歲</span>
+              <div class="ms-check">生活中順便看看：3 個再放 1 個，要重數嗎？</div>
+            </div>
+          </a>
+          <a class="ms-item" href="#story-3">
+            <span class="ms-num">3</span>
+            <div class="ms-body">
+              <div class="ms-title">8 是誰和誰？</div>
+              <span class="ms-age">參考 4–6 歲</span>
+              <div class="ms-check">生活中順便看看：5 塊餅乾能怎麼分？</div>
+            </div>
+          </a>
+          <a class="ms-item" href="#story-4">
+            <span class="ms-num">4</span>
+            <div class="ms-body">
+              <div class="ms-title">先說故事，再看算式</div>
+              <span class="ms-age">參考 4–6 歲</span>
+              <div class="ms-check">生活中順便看看：能用玩具演出「2 加 1」嗎？</div>
+            </div>
+          </a>
+          <a class="ms-item" href="#story-5">
+            <span class="ms-num">5</span>
+            <div class="ms-body">
+              <div class="ms-title">減法的三種面孔</div>
+              <span class="ms-age">參考 4–7 歲</span>
+              <div class="ms-check">生活中順便看看：知道誰多幾個嗎？</div>
+            </div>
+          </a>
+          <a class="ms-item" href="#story-6">
+            <span class="ms-num">6</span>
+            <div class="ms-body">
+              <div class="ms-title">校車和螢火蟲</div>
+              <span class="ms-age">參考 5–7 歲以上</span>
+              <div class="ms-check">生活中順便看看：會把 10 個綁成一捆嗎？</div>
+            </div>
+          </a>
+        </div>
+        <p class="muted-tip">年齡只是參考，每個孩子快慢不同。還做不到，就退回上一篇玩——今天只要挑一頁，或在餐桌上數一次碗，就算開始了。</p>
+      </section>
+
+      <section class="card" id="keep-joy">
+        <span class="sec-kicker">最重要的事</span>
+        <h2>怎麼陪，才不會扼殺對數學的興趣</h2>
+        <p>先守住三個讓大人輕鬆的約定：</p>
+        <div class="agree-grid">
+          <div class="agree-box">
+            <strong>一次玩一頁就好</strong>
+            <span>孩子想翻走，就讓他翻。共讀不是上課，留著好奇心比數完更重要。</span>
+          </div>
+          <div class="agree-box">
+            <strong>數錯沒關係</strong>
+            <span>你指著再慢慢數一次，讓他看見「怎麼數」，不用先急著糾正。</span>
+          </div>
+          <div class="agree-box">
+            <strong>說出你自己的數法</strong>
+            <span>「我看到這裡 2 個，那裡 1 個，所以是 3 個。」大人邊想邊說，就是最好的示範。</span>
+          </div>
+        </div>
+
+        <h3>五個容易不小心踩到的雷</h3>
+        <div class="pitfall-list">
+          <div class="pitfall-row">
+            <div class="pf-dont"><span class="pf-tag">少說一句</span>把共讀變成抽考：「快點說，這裡有幾隻？」</div>
+            <div class="pf-do"><span class="pf-tag">改這樣陪</span>當成一起找：「我們來幫小兔子點名看看有幾隻。」</div>
+          </div>
+          <div class="pitfall-row">
+            <div class="pf-dont"><span class="pf-tag">少說一句</span>催促「快一點」，或看到他伸手指就叫他把手收起來。</div>
+            <div class="pf-do"><span class="pf-tag">改這樣陪</span>他還需要手指時，就讓他用——手指本來就是很棒的橋。</div>
+          </div>
+          <div class="pitfall-row">
+            <div class="pf-dont"><span class="pf-tag">少說一句</span>在孩子面前貼標籤：「媽媽／爸爸小時候數學就很爛。」</div>
+            <div class="pf-do"><span class="pf-tag">改這樣陪</span>示範正常卡關：「欸，我也要想一下，我們擺出來看看！」</div>
+          </div>
+          <div class="pitfall-row">
+            <div class="pf-dont"><span class="pf-tag">少說一句</span>急著搶跑：「別數了，趕快把數字寫熟、算式背起來。」</div>
+            <div class="pf-do"><span class="pf-tag">改這樣陪</span>先把「摸得到的數量」玩熟，數字和算式放在最後。</div>
+          </div>
+          <div class="pitfall-row">
+            <div class="pf-dont"><span class="pf-tag">少說一句</span>數錯時馬上打斷：「不對！重新數！」</div>
+            <div class="pf-do"><span class="pf-tag">改這樣陪</span>平靜陪他再走一次：「好像有點擠，我們一個一個點點看。」</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story 1 -->
+      <article class="story-card accent-navy" id="story-1">
+        <div class="story-head">
+          <span class="story-badge">第 1 篇｜數感小故事</span>
+          <span class="story-age">參考年齡 2–4 歲</span>
+        </div>
+        <h2>兔子排排站：一共幾隻？</h2>
+        <p class="story-scene">翻到 1 到 10 的總複習頁，小兔們排好隊了：一隻、兩隻、三隻，隊伍越來越長。今天只看前三組就好。</p>
+
+        <h3>會念，還不一定會數</h3>
+        <p>很多孩子能很順地念「1、2、3、4、5」，像唱歌一樣。這叫<strong>唱數</strong>，是很好的開始。</p>
+        <p>接下來要練的是：<strong>指一隻、念一個數，不跳過也不重複</strong>（一對一對應）。你可以輕輕握著他的手指，一起慢慢點過去。</p>
+
+        <h3>最後那個數，很特別</h3>
+        <p>點完三隻兔子，用手在頁面上畫一個大圈：「一共有 3 隻！」</p>
+        <p>「3」不只是第三隻兔子，也代表<strong>這整組有幾隻</strong>（基數原則）。你問「有幾隻？」，他又從頭數一次，也很正常。等他數完，你幫他圈起來再說一次就好。</p>
+
+        <div class="diagram-box">
+          <svg viewBox="0 0 560 128" role="img" aria-label="唱數點過三個圓點後圈起來代表整組共有 3 個">
+            <rect x="8" y="8" width="544" height="112" rx="12" fill="#FFFDF8" stroke="#E2DACB"/>
+            <!-- Group 1: Order -->
+            <text x="140" y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">衣服號碼：排隊的順序</text>
+            <circle cx="88" cy="70" r="21" fill="#EEF3F8" stroke="#142F56" stroke-width="2"/>
+            <text x="88" y="76" text-anchor="middle" font-size="16" font-weight="800" fill="#142F56">1</text>
+            <circle cx="140" cy="70" r="21" fill="#EEF3F8" stroke="#142F56" stroke-width="2"/>
+            <text x="140" y="76" text-anchor="middle" font-size="16" font-weight="800" fill="#142F56">2</text>
+            <circle cx="192" cy="70" r="21" fill="#FDE6C4" stroke="#B45309" stroke-width="2.5"/>
+            <text x="192" y="76" text-anchor="middle" font-size="16" font-weight="800" fill="#8A4B08">3</text>
+            <text x="192" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#8A4B08">牠是「3 號」</text>
+
+            <line x1="278" y1="24" x2="278" y2="104" stroke="#CBD5E1" stroke-dasharray="5 4"/>
+
+            <!-- Group 2: Cardinality -->
+            <text x="418" y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#1B4D3E">用手圈起來：整組有幾個</text>
+            <rect x="314" y="42" width="208" height="56" rx="28" fill="#EDF5F0" stroke="#1B4D3E" stroke-width="2.5" stroke-dasharray="6 4"/>
+            <circle cx="364" cy="70" r="19" fill="#FFFFFF" stroke="#1B4D3E" stroke-width="2"/>
+            <circle cx="418" cy="70" r="19" fill="#FFFFFF" stroke="#1B4D3E" stroke-width="2"/>
+            <circle cx="472" cy="70" r="19" fill="#FFFFFF" stroke="#1B4D3E" stroke-width="2"/>
+            <text x="418" y="114" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1B4D3E">這裡「一共有 3 隻！」</text>
+          </svg>
+          <div class="diagram-cap">兔子衣服上的號碼是排隊順序，孩子指著問時，可以跟「這裡有 3 隻」分開講。</div>
+        </div>
+
+        <div class="callout callout-home">
+          <span class="callout-title">家裡就有：幫忙擺餐具</span>
+          吃飯前說：「幫我拿 2 支湯匙。」拿對了，下次試 3 支。拿了一大把也沒關係，一起數出需要的幾支，其餘放回去。用<strong>長得一樣的湯匙</strong>，孩子比較不會忙著挑顏色，可以專心看「幾個」。
+        </div>
+
+        <div class="callout callout-watch">
+          <span class="callout-title">順便看看</span>
+          他拿得出幾個？今天能拿 2 個，過一陣子能拿 3 個，就是進步。每個孩子快慢不同，年齡只是參考。
+        </div>
+
+        <div class="story-next">
+          <span>下一篇：多了一隻，要不要從頭數？</span>
+          <a href="#story-2">前往第 2 篇 &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Story 2 -->
+      <article class="story-card accent-forest" id="story-2">
+        <div class="story-head">
+          <span class="story-badge">第 2 篇｜數感小故事</span>
+          <span class="story-age">參考年齡 3–5 歲</span>
+        </div>
+        <h2>多了一隻，要不要從頭數？</h2>
+        <p class="story-scene">還是 1 到 10 的總複習頁。這次看兔子隊伍怎麼變：1 隻、2 隻、3 隻，每一組都比前一組多一個夥伴。</p>
+
+        <h3>多一個，就是下一個數</h3>
+        <p>先只看 3 隻那一組：「這裡有 3 隻。如果再來一隻呢？」等他想一想，再看旁邊 4 隻那一組。</p>
+        <p>知道 3 多 1 個就是 4，不用從頭數，這以後就會變成加法的起點。他如果還是從 1 開始數，就陪他數，慢慢來。</p>
+
+        <h3>不用數，也看得出來</h3>
+        <p>用兩隻手遮住旁邊，只露出 2 隻或 3 隻兔子，看一眼就蓋起來：「剛剛有幾隻？」少少幾個東西，<strong>一眼就知道數量</strong>，這叫<strong>瞬識</strong>——你現在也可以自己玩一次：</p>
+
+        <div class="demo-box" id="subitize-demo">
+          <div class="demo-head">
+            <span class="demo-title">大人也玩玩看：瞬識閃示小遊戲（0.8 秒）</span>
+          </div>
+          <div class="demo-stage" id="subitize-stage">按下面按鈕，圓點會閃 0.8 秒後躲起來，感受「不用數就看得出幾個」。</div>
+          <div class="demo-controls">
+            <button type="button" class="btn-demo" id="subitize-flash-btn">閃示一組圓點</button>
+            <button type="button" class="btn-demo secondary" data-guess="2">2 個</button>
+            <button type="button" class="btn-demo secondary" data-guess="3">3 個</button>
+            <button type="button" class="btn-demo secondary" data-guess="4">4 個</button>
+            <button type="button" class="btn-demo secondary" data-guess="5">5 個</button>
+            <span class="demo-feedback" id="subitize-feedback"></span>
+          </div>
+        </div>
+
+        <div class="callout callout-science">
+          <span class="callout-title">科普時間：嬰兒也有數感嗎？</span>
+          嬰兒很早就看得出「一堆」和「兩倍那麼多的一堆」不一樣。這是數感的雛形，但離真正懂「3」還有好幾年的路，所以真的不用急。
+        </div>
+
+        <div class="callout callout-home">
+          <span class="callout-title">家裡就有：樓梯和手心</span>
+          <strong>走樓梯：</strong>「現在第 3 階，再走一階是第幾階？」走上去，答案就在腳底下。<br>
+          <strong>猜一猜：</strong>手心放 2 到 3 個同款同色的大積木，打開一下再合起來。長得一樣，孩子才不會忙著看顏色；物件要大到吞不下去。
+        </div>
+
+        <div class="callout callout-watch">
+          <span class="callout-title">順便看看</span>
+          盤裡有 3 個，當著他的面再放 1 個，他是從頭數，還是直接說 4？兩種都沒關係，只是讓你知道他走到哪裡。
+        </div>
+
+        <div class="story-next">
+          <span>下一篇：貓媽媽的派飛起來了！</span>
+          <a href="#story-3">前往第 3 篇 &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Story 3 -->
+      <article class="story-card accent-amber" id="story-3">
+        <div class="story-head">
+          <span class="story-badge">第 3 篇｜數感小故事</span>
+          <span class="story-age">參考年齡 4–6 歲</span>
+        </div>
+        <h2>派飛起來了：8 是誰和誰？</h2>
+        <p class="story-scene">貓媽媽的烤箱出狀況，8 個派飛到半空中：5 個焦了，3 個剛剛好。</p>
+
+        <h3>一個數，可以拆成兩堆</h3>
+        <p>先指焦的：「這邊 5 個。」再指金黃色的：「這邊 3 個。」最後用手全部圈起來：「一共 8 個。」知道<strong>整體裡面藏著部分</strong>，以後的加法和減法都從這裡來。</p>
+        <p>下一頁的拖把可以再玩一次：紅的 5 支、綠的 2 支、黃的 2 支，一共 9 支。</p>
+
+        <div class="diagram-box">
+          <svg viewBox="0 0 560 120" role="img" aria-label="8 個派可以分成 5 個焦的與 3 個剛好的">
+            <rect x="8" y="8" width="544" height="104" rx="12" fill="#FFFDF8" stroke="#E2DACB"/>
+            <rect x="28" y="24" width="246" height="54" rx="27" fill="#F2EBE3" stroke="#5C4033" stroke-width="2"/>
+            <circle cx="62" cy="51" r="14" fill="#4A2F23"/>
+            <circle cx="104" cy="51" r="14" fill="#4A2F23"/>
+            <circle cx="146" cy="51" r="14" fill="#4A2F23"/>
+            <circle cx="188" cy="51" r="14" fill="#4A2F23"/>
+            <circle cx="230" cy="51" r="14" fill="#4A2F23"/>
+            <text x="151" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#4A2F23">焦掉的：5 個</text>
+
+            <text x="294" y="57" text-anchor="middle" font-size="22" font-weight="800" fill="#142F56">+</text>
+
+            <rect x="314" y="24" width="166" height="54" rx="27" fill="#FDF6E7" stroke="#B45309" stroke-width="2"/>
+            <circle cx="355" cy="51" r="14" fill="#E6A13C" stroke="#B45309" stroke-width="1.5"/>
+            <circle cx="397" cy="51" r="14" fill="#E6A13C" stroke="#B45309" stroke-width="1.5"/>
+            <circle cx="439" cy="51" r="14" fill="#E6A13C" stroke="#B45309" stroke-width="1.5"/>
+            <text x="397" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#8A4B08">剛好的：3 個</text>
+
+            <text x="513" y="57" text-anchor="middle" font-size="18" font-weight="800" fill="#1B4D3E">= 8</text>
+            <text x="513" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#1B4D3E">全部</text>
+          </svg>
+          <div class="diagram-cap">同一個總數 8，裡面藏著 5 和 3。</div>
+        </div>
+
+        <h3>畫面太熱鬧怎麼辦</h3>
+        <p>水花、煙、豬消防員都很好看，也很容易分心。可以用<strong>兩張白紙</strong>遮住其他地方，只留下派。孩子眼前的干擾少了，比較容易看「幾個」。想看熱鬧的時候，再把紙拿開。</p>
+
+        <div class="demo-box">
+          <div class="demo-head">
+            <span class="demo-title">在家這樣玩：5 塊餅乾分兩盤，總數有變嗎？</span>
+          </div>
+          <div class="demo-stage" id="split-stage"></div>
+          <div class="demo-controls">
+            <button type="button" class="btn-demo secondary" data-split="5">5 和 0</button>
+            <button type="button" class="btn-demo secondary is-selected" data-split="3">3 和 2</button>
+            <button type="button" class="btn-demo secondary" data-split="4">4 和 1</button>
+            <button type="button" class="btn-demo secondary" data-split="2">2 和 3</button>
+            <button type="button" class="btn-demo secondary" data-split="1">1 和 4</button>
+          </div>
+        </div>
+
+        <div class="callout callout-watch">
+          <span class="callout-title">順便看看</span>
+          換了分法，他知不知道總數還是 5？不確定也沒關係，合起來再數一次就好。
+        </div>
+
+        <div class="story-next">
+          <span>下一篇：圖怎麼變成算式？</span>
+          <a href="#story-4">前往第 4 篇 &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Story 4 -->
+      <article class="story-card accent-navy" id="story-4">
+        <div class="story-head">
+          <span class="story-badge">第 4 篇｜數感小故事</span>
+          <span class="story-age">參考年齡 4–6 歲</span>
+        </div>
+        <h2>先說故事，再看算式</h2>
+        <p class="story-scene">翻到書末的加法頁：3 隻小豬拿著冰淇淋，旁邊又有 2 隻。先用手遮住左邊的算式。</p>
+
+        <h3>看圖說故事</h3>
+        <p>「原本有 3 隻小豬，又來了 2 隻，現在幾隻？」說完再把手移開：<code>3 + 2 = 5</code>。符號就像把剛剛的故事記下來。</p>
+
+        <h3>實物、圖、符號，一步一步</h3>
+        <p>先用摸得到的東西，再看圖，最後才是數字算式。孩子卡住時，往前退一步就好。</p>
+
+        <div class="diagram-box">
+          <svg viewBox="0 0 560 112" role="img" aria-label="從具體實物到圖像再到抽象算式三步驟">
+            <rect x="8" y="8" width="160" height="96" rx="12" fill="#FDF6E7" stroke="#B45309" stroke-width="1.8"/>
+            <text x="88" y="32" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8A4B08">1. 具體實物</text>
+            <text x="88" y="56" text-anchor="middle" font-size="13" fill="#475569">積木、湯匙、餅乾</text>
+            <text x="88" y="80" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8A4B08">真的拿在手上玩</text>
+
+            <path d="M174 56 L194 56" stroke="#142F56" stroke-width="2.5"/>
+            <polygon points="194,50 206,56 194,62" fill="#142F56"/>
+
+            <rect x="210" y="8" width="150" height="96" rx="12" fill="#EDF5F0" stroke="#1B4D3E" stroke-width="1.8"/>
+            <text x="285" y="32" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1B4D3E">2. 圖像</text>
+            <circle cx="251" cy="56" r="6" fill="#1B4D3E"/>
+            <circle cx="268" cy="56" r="6" fill="#1B4D3E"/>
+            <circle cx="285" cy="56" r="6" fill="#1B4D3E"/>
+            <circle cx="308" cy="56" r="6" fill="#D08A3C"/>
+            <circle cx="325" cy="56" r="6" fill="#D08A3C"/>
+            <text x="285" y="82" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1B4D3E">圓點、繪本插圖</text>
+
+            <path d="M366 56 L386 56" stroke="#142F56" stroke-width="2.5"/>
+            <polygon points="386,50 398,56 386,62" fill="#142F56"/>
+
+            <rect x="402" y="8" width="150" height="96" rx="12" fill="#EEF3F8" stroke="#142F56" stroke-width="1.8"/>
+            <text x="477" y="32" text-anchor="middle" font-size="13.5" font-weight="800" fill="#142F56">3. 抽象符號</text>
+            <text x="477" y="61" text-anchor="middle" font-size="19" font-weight="800" fill="#142F56">3 + 2 = 5</text>
+            <text x="477" y="82" text-anchor="middle" font-size="12.5" font-weight="700" fill="#142F56">故事的簡短筆記</text>
+          </svg>
+          <div class="diagram-cap">卡住不是笨，只是跳太快了。往左退一步，立刻就懂。</div>
+        </div>
+
+        <div class="callout callout-home">
+          <span class="callout-title">家裡就有：編一個算術故事</span>
+          你說「2 加 1」，請他用玩偶演出來：2 隻小熊在野餐，又來了 1 隻。接著交換，讓他出題、你來演。編得出故事，代表算式對他有意思。
+        </div>
+
+        <div class="callout callout-watch">
+          <span class="callout-title">順便看看</span>
+          他看到算式馬上念出答案時，可以問「你怎麼知道的？」聽他用自己的話說，說不出來就一起擺一次。
+        </div>
+
+        <div class="story-next">
+          <span>下一篇：餅乾少了，減法來了。</span>
+          <a href="#story-5">前往第 5 篇 &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Story 5 -->
+      <article class="story-card accent-brick" id="story-5">
+        <div class="story-head">
+          <span class="story-badge">第 5 篇｜數感小故事</span>
+          <span class="story-age">參考年齡 4–7 歲</span>
+        </div>
+        <h2>派少了幾個？減法有三種面孔</h2>
+        <p class="story-scene">回到 8 個派那一頁。書上沒有教減法，不過 5 個焦掉的派，剛好可以拿來玩。</p>
+
+        <div class="diagram-box">
+          <svg viewBox="0 0 600 138" role="img" aria-label="減法三種面孔：拿走、整體與部分、比較對齊">
+            <!-- Face 1 -->
+            <rect x="8" y="8" width="184" height="122" rx="10" fill="#FDF2F2" stroke="#D9B4B4"/>
+            <text x="100" y="30" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8C2D19">1. 拿走</text>
+            <circle cx="48" cy="60" r="9" fill="#E6A13C"/>
+            <circle cx="72" cy="60" r="9" fill="#E6A13C"/>
+            <circle cx="96" cy="60" r="9" fill="#E6A13C"/>
+            <circle cx="120" cy="60" r="9" fill="#CBD5E1"/>
+            <line x1="112" y1="52" x2="128" y2="68" stroke="#8C2D19" stroke-width="2"/>
+            <circle cx="144" cy="60" r="9" fill="#CBD5E1"/>
+            <line x1="136" y1="52" x2="152" y2="68" stroke="#8C2D19" stroke-width="2"/>
+            <text x="100" y="92" text-anchor="middle" font-size="12" fill="#475569">蓋掉吃掉的，剩幾個？</text>
+            <text x="100" y="113" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8C2D19">最容易看懂</text>
+
+            <!-- Face 2 -->
+            <rect x="208" y="8" width="184" height="122" rx="10" fill="#FDF6E7" stroke="#E5CCA0"/>
+            <text x="300" y="30" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8A4B08">2. 整體與部分</text>
+            <circle cx="248" cy="60" r="9" fill="#4A2F23"/>
+            <circle cx="272" cy="60" r="9" fill="#4A2F23"/>
+            <circle cx="296" cy="60" r="9" fill="#4A2F23"/>
+            <circle cx="320" cy="60" r="9" fill="#E6A13C"/>
+            <circle cx="344" cy="60" r="9" fill="#E6A13C"/>
+            <text x="300" y="92" text-anchor="middle" font-size="12" fill="#475569">沒拿走，另一邊幾個？</text>
+            <text x="300" y="113" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8A4B08">全部 - 一部分 = 另一部分</text>
+
+            <!-- Face 3 -->
+            <rect x="408" y="8" width="184" height="122" rx="10" fill="#EEF3F8" stroke="#BCCBDD"/>
+            <text x="500" y="30" text-anchor="middle" font-size="13.5" font-weight="800" fill="#142F56">3. 比較</text>
+            <circle cx="448" cy="50" r="8" fill="#4A2F23"/>
+            <circle cx="472" cy="50" r="8" fill="#4A2F23"/>
+            <circle cx="496" cy="50" r="8" fill="#4A2F23"/>
+            <circle cx="520" cy="50" r="8" fill="#4A2F23" stroke="#8C2D19" stroke-width="2"/>
+            <circle cx="544" cy="50" r="8" fill="#4A2F23" stroke="#8C2D19" stroke-width="2"/>
+            <line x1="448" y1="58" x2="448" y2="66" stroke="#94A3B8"/>
+            <line x1="472" y1="58" x2="472" y2="66" stroke="#94A3B8"/>
+            <line x1="496" y1="58" x2="496" y2="66" stroke="#94A3B8"/>
+            <circle cx="448" cy="74" r="8" fill="#E6A13C"/>
+            <circle cx="472" cy="74" r="8" fill="#E6A13C"/>
+            <circle cx="496" cy="74" r="8" fill="#E6A13C"/>
+            <text x="500" y="99" text-anchor="middle" font-size="11.5" fill="#475569">配不到對的，就是多出來的</text>
+            <text x="500" y="117" text-anchor="middle" font-size="11.5" font-weight="700" fill="#142F56">通常比較難，慢慢來</text>
+          </svg>
+        </div>
+
+        <ul>
+          <li><strong>拿走：</strong>用手或小紙片把焦派蓋住：「8 個派，拿走 5 個焦的，剩幾個？」</li>
+          <li><strong>整體與部分：</strong>什麼都不蓋：「全部 8 個，焦的有 5 個，沒焦的有幾個？」沒有東西被拿走，一樣可以用減法想。</li>
+          <li><strong>比較：</strong>「焦的比好的多幾個？」用手指一一配對，配不到的就是多出來的。</li>
+        </ul>
+
+        <div class="callout callout-home">
+          <span class="callout-title">家裡就有：餅乾和湯匙</span>
+          吃點心時玩拿走：5 塊吃掉 2 塊。擺餐具時玩比較：湯匙和碗各排一列，看誰多。<strong>一天玩一種就好。</strong>
+        </div>
+
+        <div class="callout callout-watch">
+          <span class="callout-title">順便看看</span>
+          哪一種問法他聽得懂？聽不懂的，把東西排出來一起看。
+        </div>
+
+        <div class="story-next">
+          <span>下一篇：校車來了，還有一百隻螢火蟲。</span>
+          <a href="#story-6">前往第 6 篇 &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Story 6 -->
+      <article class="story-card accent-forest" id="story-6">
+        <div class="story-head">
+          <span class="story-badge">第 6 篇｜數感小故事</span>
+          <span class="story-age">參考年齡 5–7 歲以上</span>
+        </div>
+        <h2>校車和螢火蟲：一群一群地看</h2>
+        <p class="story-scene">30 個孩子坐 6 台校車回家，每台載 5 個。晚上，100 隻螢火蟲在天上等著。</p>
+
+        <h3>一台車，當成一組</h3>
+        <p>先看一台車：「裡面有 5 個小朋友。」這時「一車」就是一個<strong>單位</strong>。再看兩台，就是 10 個。把幾個當成一組來數，叫<strong>群組</strong>。車身上的 5、10、15，是數到這台一共幾個人；司機不算，可以找找看有幾位。</p>
+
+        <h3>滿十，就綁成一捆</h3>
+        <p>螢火蟲排成的「1」有兩直排，每排 10 隻。用手指圈一排：「10 隻！」十個一變成一個十，這是<strong>十進位</strong>的起點。</p>
+
+        <div class="diagram-box">
+          <svg viewBox="0 0 560 118" role="img" aria-label="10 根散吸管綁成一捆十，加上 3 根單支等於 13">
+            <rect x="8" y="8" width="544" height="102" rx="12" fill="#FFFDF8" stroke="#E2DACB"/>
+            <!-- 10 loose sticks -->
+            <g fill="#E6A13C" stroke="#8A4B08" stroke-width="1">
+              <rect x="34" y="28" width="8" height="52" rx="3"/>
+              <rect x="48" y="28" width="8" height="52" rx="3"/>
+              <rect x="62" y="28" width="8" height="52" rx="3"/>
+              <rect x="76" y="28" width="8" height="52" rx="3"/>
+              <rect x="90" y="28" width="8" height="52" rx="3"/>
+              <rect x="104" y="28" width="8" height="52" rx="3"/>
+              <rect x="118" y="28" width="8" height="52" rx="3"/>
+              <rect x="132" y="28" width="8" height="52" rx="3"/>
+              <rect x="146" y="28" width="8" height="52" rx="3"/>
+              <rect x="160" y="28" width="8" height="52" rx="3"/>
+            </g>
+            <text x="101" y="99" text-anchor="middle" font-size="12.5" font-weight="700" fill="#475569">10 個一</text>
+
+            <path d="M188 54 L222 54" stroke="#1B4D3E" stroke-width="2.5"/>
+            <polygon points="222,48 234,54 222,60" fill="#1B4D3E"/>
+            <text x="208" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1B4D3E">綁起來</text>
+
+            <!-- Bundle of 10 -->
+            <g fill="#1B4D3E" stroke="#113429" stroke-width="1">
+              <rect x="260" y="26" width="10" height="54" rx="3"/>
+              <rect x="272" y="26" width="10" height="54" rx="3"/>
+              <rect x="284" y="26" width="10" height="54" rx="3"/>
+              <rect x="296" y="26" width="10" height="54" rx="3"/>
+              <rect x="308" y="26" width="10" height="54" rx="3"/>
+            </g>
+            <rect x="255" y="48" width="68" height="10" rx="4" fill="#8C2D19"/>
+            <text x="289" y="99" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1B4D3E">1 捆（十）</text>
+
+            <text x="352" y="60" text-anchor="middle" font-size="22" font-weight="800" fill="#142F56">+</text>
+
+            <!-- 3 loose -->
+            <g fill="#E6A13C" stroke="#8A4B08" stroke-width="1">
+              <rect x="380" y="28" width="10" height="52" rx="3"/>
+              <rect x="398" y="28" width="10" height="52" rx="3"/>
+              <rect x="416" y="28" width="10" height="52" rx="3"/>
+            </g>
+            <text x="403" y="99" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8A4B08">3 支</text>
+
+            <text x="492" y="61" text-anchor="middle" font-size="22" font-weight="800" fill="#142F56">= 13</text>
+            <text x="492" y="99" text-anchor="middle" font-size="12" font-weight="700" fill="#142F56">1 捆又 3 支</text>
+          </svg>
+        </div>
+
+        <h3>好多好多，猜一猜</h3>
+        <p>整片 100 隻不用一隻隻數。說說「大概有多少」就很好，這就是<strong>估計</strong>。</p>
+
+        <div class="callout callout-home">
+          <span class="callout-title">家裡就有：捆吸管</span>
+          把吸管或筷子 10 支用橡皮筋綁成一捆，數數看「幾捆又幾支」。大人在旁陪著，橡皮筋收好。
+        </div>
+
+        <div class="callout callout-watch">
+          <span class="callout-title">順便看看</span>
+          從一捆吸管裡抽出來重數，或直接說 10，都可以。
+        </div>
+      </article>
+
+      <div class="bridge-banner">
+        <div>
+          <h3>小故事說完了！</h3>
+          <p>如果你想看背後的原理、教具對照，或用 6 個情境題考考自己，歡迎切換過去。</p>
+        </div>
+        <button type="button" class="btn-bridge" data-switch-mode="deep">看原理與自我驗收 &rarr;</button>
+      </div>
+    </div>
+
+    <!-- ==================== TAB 2: DEEP HANDBOOK ==================== -->
+    <div class="track-panel" id="panel-deep" role="tabpanel">
+
+      <section class="card" id="handbook">
+        <span class="sec-kicker">家長原理手冊</span>
+        <h2>幼兒數感：原理、教具與家長自我驗收</h2>
+        <p>這份講義談數感（Number Sense），要回答兩個問題：<strong>你看得懂孩子卡在哪裡嗎？你知道接下來拿什麼、怎麼做嗎？</strong>先讀原理和教具，再翻開書考自己。</p>
+      </section>
+
+      <section class="card">
+        <h2>一、六個數感概念</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>概念</th>
+                <th>白話說明</th>
+                <th>怎麼看孩子會了沒</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>一對一對應</strong><span class="term-en">One-to-one Correspondence</span></td>
+                <td>一個東西只數一次，配一個數詞</td>
+                <td>手指和嘴巴同步，不漏不重</td>
+              </tr>
+              <tr>
+                <td><strong>基數原則</strong><span class="term-en">Cardinality Principle, CP</span></td>
+                <td>最後數到的數詞代表全部有幾個</td>
+                <td>請他「拿 4 個給我」，拿得出剛好 4 個</td>
+              </tr>
+              <tr>
+                <td><strong>瞬識</strong><span class="term-en">Subitizing</span></td>
+                <td>少量物件不用數就知道幾個</td>
+                <td>閃示 3 個點，能直接說出</td>
+              </tr>
+              <tr>
+                <td><strong>後繼函數</strong><span class="term-en">Successor Function, n+1</span></td>
+                <td>多 1 個，就是下一個數</td>
+                <td>盒裡有 5 個，再放 1 個，不重數就說 6</td>
+              </tr>
+              <tr>
+                <td><strong>部分與整體</strong><span class="term-en">Part-Part-Whole, PPW</span></td>
+                <td>一個總數可以拆成不同組合</td>
+                <td>知道 5 可以是 3 和 2，也可以是 4 和 1</td>
+              </tr>
+              <tr>
+                <td><strong>群組與位值</strong><span class="term-en">Grouping &amp; Place Value</span></td>
+                <td>把幾個當一組來數，十個一是一個十</td>
+                <td>能圈出 10 個一組，再說有幾組</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout callout-warn">
+          <span class="callout-title">關鍵提醒：會唱數不等於會數量</span>
+          能背到 30 的孩子，不一定拿得出 4 個積木。判斷起點用「<strong>拿給我 N 個</strong>」，不要只聽他背。
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>二、三個操作原則</h2>
+        <ol>
+          <li><strong>一次一個難點。</strong>練數量時，不同時要求認數字、寫字或說英文。<br><span style="color:var(--muted);font-size:14.5px;">為什麼：幼兒的工作記憶（Working Memory, WM）很有限。</span></li>
+          <li><strong>教具要乾淨。</strong>同款、同色、同大小、少裝飾。<br><span style="color:var(--muted);font-size:14.5px;">為什麼：減少視覺干擾，讓孩子注意「有幾個」，而不是顏色、造型或幫小熊演戲。</span></li>
+          <li><strong>從具體慢慢到抽象（CRA：Concrete–Representational–Abstract）。</strong>實物 → 圓點或畫圈 → 數字算式。錢幣這類「大小不代表數值」的材料放在後面。孩子卡住就退回上一層。<br><span style="color:var(--muted);font-size:14.5px;">為什麼：先摸得到數量，圖和數字才有意思可以對應。</span></li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>三、每個階段：做什麼、為什麼</h2>
+        <p>不用買教具，吃飯、收衣服、走樓梯就能練。<strong>階段看孩子的表現，不看年齡。</strong></p>
+
+        <h3>階段一：會唱數，還拿不出指定數量</h3>
+        <p style="font-size:14.5px;color:var(--muted);margin-bottom:6px;">目標：一對一對應、基數原則</p>
+        <ul>
+          <li><strong>擺碗筷：</strong>「一個人一個碗。」為什麼：一人配一個，不需要數字也能練一對一。</li>
+          <li><strong>拿水果：</strong>「給我 2 顆葡萄。」穩了再加到 3、4（葡萄要直向切開再給幼兒吃）。為什麼：拿出來比背出來更能看出他懂不懂數量。</li>
+          <li><strong>收襪子：</strong>數完用手圈一圈說「總共 4 隻」。為什麼：讓他聽懂最後一個數代表整組。</li>
+        </ul>
+
+        <h3>階段二：拿得出指定數量</h3>
+        <p style="font-size:14.5px;color:var(--muted);margin-bottom:6px;">目標：瞬識、從實物走到圖像</p>
+        <ul>
+          <li><strong>猜一猜：</strong>手心放 2 到 4 個同款同色的鈕扣，打開一秒再合起來。為什麼：時間短到來不及逐一數，會練習整組看；鈕扣長得一樣，不會分心看花色。</li>
+          <li><strong>畫購物清單：</strong>要買 3 顆蘋果，就畫 3 個圓圈。為什麼：圓圈只留下數量，是實物到數字的中間橋。</li>
+        </ul>
+
+        <h3>階段三：知道多一個就是下一個數</h3>
+        <p style="font-size:14.5px;color:var(--muted);margin-bottom:6px;">目標：後繼函數、部分與整體</p>
+        <ul>
+          <li><strong>走樓梯：</strong>「現在第 5 階，再走一階是第幾階？」為什麼：不重數就回答，才是真的懂多 1。</li>
+          <li><strong>分點心：</strong>5 塊餅乾分兩盤，問有哪些分法。為什麼：總數不變、分法改變，看得見部分與整體。</li>
+        </ul>
+
+        <h3>階段四：開始碰到兩位數</h3>
+        <p style="font-size:14.5px;color:var(--muted);margin-bottom:6px;">目標：群組和十的概念</p>
+        <ul>
+          <li><strong>綁吸管或排湯匙：</strong>滿 10 就成一組，再說「幾組又幾個」。為什麼：親手把 10 個一變成 1 個十。</li>
+          <li><strong>數零錢放後面：</strong>先懂成捆的十，再用 10 元硬幣。為什麼：硬幣的大小看不出它值 10 個 1 元。</li>
+        </ul>
+
+        <p style="font-size:13.5px;color:var(--brick);font-weight:700;">安全提醒：鈕扣、硬幣、小積木、瓶蓋等小東西只在大人陪同時使用，避免幼兒誤吞。</p>
+
+        <h3>再打三個地基：單位、減法、算術故事</h3>
+        <p style="font-size:14.5px;color:var(--muted);">孩子能拿出指定數量後再玩。這三項參考 Aharoni 的觀點，生活例子是本講義的設計。</p>
+        <ul>
+          <li><strong>單位（Unit）— 什麼東西算「1」：</strong>配襪子時先問「有幾隻？」，配好後再問「有幾雙？」同一堆東西，單位換了，數字就跟著換，是日後十進位和乘法的基礎。</li>
+          <li><strong>減法的三種意義（Subtraction）：</strong>
+            <ul>
+              <li><em>拿走（Take Away）：</em>「5 塊餅乾吃掉 2 塊，剩幾塊？」東西真的變少，最容易看懂。</li>
+              <li><em>整體與部分（Part-Whole）：</em>「5 支湯匙，2 支大的，其他是小的，小的幾支？」沒拿走東西，一樣能用減法想。</li>
+              <li><em>比較（Comparison）：</em>「你有 5 顆積木，我有 2 顆，你比我多幾顆？」排成兩列一一對齊，多出來沒配到的就是相差的量。</li>
+            </ul>
+          </li>
+          <li><strong>算術故事（Number Story）：</strong>看情境說算式（盤裡 3 顆番茄，再放 2 顆 → 3 加 2 是 5）；也反向玩「看算式編故事」（你說 4 減 1，請他用玩具演出來）。編得出來，才知道他懂算式的意思，不只是背答案。</li>
+        </ul>
+
+        <h3>想用現成教具時的對照</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>想練的概念</th>
+                <th>教具</th>
+                <th>家裡替代品</th>
+                <th>做法</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>一對一、基數</td>
+                <td>同色計數片</td>
+                <td>同款同色鈕扣或湯匙</td>
+                <td>「請給我 3 個。」放下後一起點一次確認</td>
+              </tr>
+              <tr>
+                <td>瞬識</td>
+                <td>點卡、骰子</td>
+                <td>紙上貼圓點</td>
+                <td>閃示一秒，蓋住，問幾個</td>
+              </tr>
+              <tr>
+                <td>後繼函數</td>
+                <td>1–10 直線格子板</td>
+                <td>紙條畫 10 格</td>
+                <td>骰 1 或 2，接著格子上的數往下念</td>
+              </tr>
+              <tr>
+                <td>部分與整體</td>
+                <td>雙色片、十格陣（Ten-frame）</td>
+                <td>兩色瓶蓋</td>
+                <td>固定總數，換不同分法</td>
+              </tr>
+              <tr>
+                <td>長度與比較</td>
+                <td>古氏數棒（Cuisenaire Rods）</td>
+                <td>同款樂高疊高</td>
+                <td>找兩根接起來和另一根一樣長</td>
+              </tr>
+              <tr>
+                <td>群組與位值</td>
+                <td>十進位積木（Base-ten Blocks）</td>
+                <td>吸管 10 支綁一捆</td>
+                <td>滿 10 就綁起來，數「幾捆又幾支」</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted-tip"><strong>何時往下一層：</strong>孩子不靠逐一點數就能穩定答對，或嫌擺教具太慢、能先說出答案。他還要用手指時，就讓他用。</p>
+      </section>
+
+      <section class="card" id="self-quiz">
+        <h2>四、翻開書考自己（互動情境題）</h2>
+        <p>每一關先在心裡回答兩件事：<strong>這頁可以驗證哪個概念？孩子卡住時我怎麼做？</strong>想好再點開參考做法。</p>
+        <div class="quiz-toolbar">
+          <button type="button" class="btn-demo secondary" id="quiz-expand-all">全部展開</button>
+          <button type="button" class="btn-demo secondary" id="quiz-collapse-all">全部收合</button>
+        </div>
+
+        <div class="quiz-item">
+          <div class="quiz-q-head"><span class="quiz-stage">第 1 關</span><span class="quiz-page">1 到 10 總複習</span></div>
+          <p class="quiz-prompt">孩子指著兔子數「1、2、3」，你問「所以有幾隻？」，他又從頭數一次。</p>
+          <button type="button" class="quiz-toggle">看參考做法</button>
+          <div class="quiz-ans"><strong>基數原則還沒穩。</strong>只露出一小組，數完用手圈起整組說「總共 3 隻」。回到生活裡用同款同色的鈕扣玩「給我 3 個」。注意兔子衣服上的號碼是順序，不是那一組的數量。</div>
+        </div>
+
+        <div class="quiz-item">
+          <div class="quiz-q-head"><span class="quiz-stage">第 2 關</span><span class="quiz-page">8 個派</span></div>
+          <p class="quiz-prompt">半空中的派他數成 9 個。</p>
+          <button type="button" class="quiz-toggle">看參考做法</button>
+          <div class="quiz-ans"><strong>一對一對應。</strong>不必糾正成「你數錯了」。拿 8 個鈕扣一一放在派上，再移下來排成一列重數。還能接著問部分與整體：烤焦的幾個、沒焦的幾個？（5 和 3）</div>
+        </div>
+
+        <div class="quiz-item">
+          <div class="quiz-q-head"><span class="quiz-stage">第 3 關</span><span class="quiz-page">9 支拖把</span></div>
+          <p class="quiz-prompt">他說「紅色 5、綠色 2、黃色 2」，但不知道全部幾支。</p>
+          <button type="button" class="quiz-toggle">看參考做法</button>
+          <div class="quiz-ans"><strong>部分與整體。</strong>用三色瓶蓋照樣擺出 5、2、2，推成一堆再數。總複習頁的拖把分成 5 支和 4 支兩群，可以接著問「5 再多 4 個是多少？」</div>
+        </div>
+
+        <div class="quiz-item">
+          <div class="quiz-q-head"><span class="quiz-stage">第 4 關</span><span class="quiz-page">30 個孩子</span></div>
+          <p class="quiz-prompt">他指著寫 30 的校車說「這台車上有 30 個人」。</p>
+          <button type="button" class="quiz-toggle">看參考做法</button>
+          <div class="quiz-ans"><strong>累積總數和群組。</strong>車上的號碼是「數到這台一共幾人」。先遮住其他車，確認一台載 5 個孩子，再一台一台掀開，每掀一台就放一組 5 個鈕扣。雙層巴士要上下層一起算。司機不算在 30 裡，6 台車有 6 位司機。</div>
+        </div>
+
+        <div class="quiz-item">
+          <div class="quiz-q-head"><span class="quiz-stage">第 5 關</span><span class="quiz-page">加法頁</span></div>
+          <p class="quiz-prompt">他很快念出「3 加 2 等於 5」。你怎麼知道他是算的，還是照著念？</p>
+          <button type="button" class="quiz-toggle">看參考做法</button>
+          <div class="quiz-ans"><strong>從圖到算式。</strong>遮住算式只給看圖，請他用雙色片擺出兩堆再說總數。接著比較上下兩行：多放 1 個，總數變多少？飛機那一行三架排得一樣開，看不出 2 和 1，可以用手指隔開。</div>
+        </div>
+
+        <div class="quiz-item">
+          <div class="quiz-q-head"><span class="quiz-stage">第 6 關</span><span class="quiz-page">100 隻螢火蟲</span></div>
+          <p class="quiz-prompt">他想從 1 開始一隻一隻數，數到一半亂掉了。</p>
+          <button type="button" class="quiz-toggle">看參考做法</button>
+          <div class="quiz-ans"><strong>群組與位值。</strong>停下逐隻點數。從「1」開始：它是兩直排，每排 10 隻，可以圈出兩個十。還沒有十的概念時，說「好多，大約 100 隻」就夠了。</div>
+        </div>
+      </section>
+
+      <section class="card" id="checklist">
+        <h2>五、你過關了嗎</h2>
+        <ul class="check-list" id="parent-checklist">
+          <li><label class="check-item"><input type="checkbox"><span>我分得出孩子是在唱數，還是知道數量。</span></label></li>
+          <li><label class="check-item"><input type="checkbox"><span>我能用一句話說出每一關在驗證什麼。</span></label></li>
+          <li><label class="check-item"><input type="checkbox"><span>孩子卡住時，我拿得出一個家裡的教具。</span></label></li>
+          <li><label class="check-item"><input type="checkbox"><span>我知道什麼時候退回實物，什麼時候收掉教具。</span></label></li>
+          <li><label class="check-item"><input type="checkbox"><span>孩子不想玩時，我願意停下來。</span></label></li>
+        </ul>
+        <div class="check-status" id="check-status"></div>
+      </section>
+
+      <section class="card">
+        <h2>六、上小學後會遇到的事（學齡前不用教）</h2>
+        <p>知道一下就好，本講義不展開。年齡與年級是台灣小學課綱的大致節奏（生活例子為本講義補充，概念參考阿哈羅尼《小學算術教什麼，怎麼教》）：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>概念</th>
+                <th>大約幾歲／年級</th>
+                <th>生活中的樣子</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>應用題</strong></td>
+                <td>6–7 歲（小一）</td>
+                <td>把生活裡的事說成算式，前面的「算術故事」就是起點</td>
+              </tr>
+              <tr>
+                <td><strong>分數</strong></td>
+                <td>7–9 歲（小二～小三）</td>
+                <td>一片吐司切成一樣大的兩半（小二認識幾分之一，小三學加減）</td>
+              </tr>
+              <tr>
+                <td><strong>乘法</strong></td>
+                <td>8 歲（小二上）</td>
+                <td>3 盤餃子，每盤 5 顆</td>
+              </tr>
+              <tr>
+                <td><strong>除法的兩種意義</strong></td>
+                <td>8–9 歲（小二下～小三上）</td>
+                <td>6 顆糖分給 2 人，每人幾顆？／每人給 2 顆，可分給幾人？</td>
+              </tr>
+              <tr>
+                <td><strong>小數</strong></td>
+                <td>9–10 歲（小三～小四）</td>
+                <td>飲料標籤上的 1.5 公升、身高體重的點數</td>
+              </tr>
+              <tr>
+                <td><strong>百分比（%）</strong></td>
+                <td>11 歲（小五）</td>
+                <td>果汁 100%、打 8 折、電量剩 20%</td>
+              </tr>
+              <tr>
+                <td><strong>比率</strong></td>
+                <td>11–12 歲（小五～小六）</td>
+                <td>1 杯米配幾杯水、地圖比例尺</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted-tip">這些都是上小學後才會慢慢學的，不是學前任務表。現在只要把「摸得到、看得見的數感」玩穩，長大自然接得上。</p>
+      </section>
+
+      <section class="card">
+        <h2>參考文獻</h2>
+        <ul style="font-size:13.5px;color:var(--muted);line-height:1.7;">
+          <li>Gelman, R., &amp; Gallistel, C. R. (1978). <em>The Child’s Understanding of Number.</em></li>
+          <li>Wynn, K. (1992). Children’s acquisition of the number words and the counting system. <em>Cognitive Psychology, 24</em>, 220–251.</li>
+          <li>Sarnecka, B. W., &amp; Carey, S. (2008). How counting represents number. <em>Cognition, 108</em>, 662–674.</li>
+          <li>Siegler, R. S., &amp; Ramani, G. B. (2008). Playing linear numerical board games promotes low-income children’s numerical development. <em>Developmental Science, 11</em>, 655–661.</li>
+          <li>Laski, E. V., Jor’dan, J. R., Daoust, C., &amp; Murray, A. K. (2015). What makes mathematics manipulatives effective? <em>SAGE Open, 5</em>(2).</li>
+          <li>Aharoni, R.《小學算術教什麼，怎麼教：家長須知，也是教師指南》（李國偉譯，天下文化，2018）。</li>
+        </ul>
+      </section>
+
+      <div class="bridge-banner">
+        <div>
+          <h3>想回到輕鬆版再看一次小故事？</h3>
+          <p>帶著孩子翻開書，一次玩一頁就夠了。</p>
+        </div>
+        <button type="button" class="btn-bridge" data-switch-mode="story">&larr; 回到 6 篇小故事</button>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div><a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>｜數感特別版・更新日期 2026-12-28</div>
+      <div>本頁圖解與文字採 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 非商業分享；繪本原書內頁實拍僅於 IG 分享，不存放於本網站。</div>
+    </footer>
+  </main>
+
+  <script>
+  (function() {
+    // 1. Mode Switcher (Story <-> Deep Handbook)
+    var tabs = document.querySelectorAll('.mode-tab');
+    var panels = {
+      story: document.getElementById('panel-story'),
+      deep: document.getElementById('panel-deep')
+    };
+    function setMode(mode, scrollTop) {
+      tabs.forEach(function(t) {
+        var active = t.getAttribute('data-mode') === mode;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      Object.keys(panels).forEach(function(k) {
+        if (panels[k]) panels[k].classList.toggle('is-active', k === mode);
+      });
+      if (scrollTop) {
+        var sw = document.querySelector('.mode-switcher-wrap');
+        if (sw) sw.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    tabs.forEach(function(t) {
+      t.addEventListener('click', function() {
+        setMode(t.getAttribute('data-mode'), true);
+      });
+    });
+    document.querySelectorAll('[data-switch-mode]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        setMode(btn.getAttribute('data-switch-mode'), true);
+      });
+    });
+    // Auto-switch if jumping via anchor into deep handbook or story
+    document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+      a.addEventListener('click', function() {
+        var h = a.getAttribute('href');
+        if (h === '#handbook' || h === '#self-quiz' || h === '#checklist') {
+          setMode('deep', false);
+        } else if (h.indexOf('#story-') === 0 || h === '#milestones' || h === '#keep-joy') {
+          setMode('story', false);
+        }
+      });
+    });
+
+    // 2. Subitizing Flash Demo
+    var stage = document.getElementById('subitize-stage');
+    var flashBtn = document.getElementById('subitize-flash-btn');
+    var fb = document.getElementById('subitize-feedback');
+    var patterns = {
+      2: [[38, 36], [82, 36]],
+      3: [[30, 50], [60, 22], [90, 50]],
+      4: [[38, 22], [82, 22], [38, 52], [82, 52]],
+      5: [[34, 20], [86, 20], [60, 37], [34, 54], [86, 54]]
+    };
+    var currentN = null;
+    var flashTimer = null;
+
+    function renderDotsSvg(n) {
+      var pts = patterns[n] || [];
+      var circles = pts.map(function(p) {
+        return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="10.5" fill="#142F56"/>';
+      }).join('');
+      return '<svg viewBox="0 0 120 74" width="160" height="96" role="img" aria-label="圓點閃示">' + circles + '</svg>';
+    }
+
+    if (flashBtn && stage) {
+      flashBtn.addEventListener('click', function() {
+        if (flashTimer) clearTimeout(flashTimer);
+        var choices = [2, 3, 4, 5];
+        currentN = choices[Math.floor(Math.random() * choices.length)];
+        fb.textContent = '';
+        stage.innerHTML = renderDotsSvg(currentN);
+        flashTimer = setTimeout(function() {
+          stage.textContent = '躲起來了！剛剛有幾個？直接點下面猜猜看。';
+        }, 800);
+      });
+    }
+    document.querySelectorAll('#subitize-demo [data-guess]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        if (!currentN) {
+          fb.textContent = '先按「閃示一組圓點」喔！';
+          return;
+        }
+        var g = parseInt(btn.getAttribute('data-guess'), 10);
+        if (g === currentN) {
+          fb.style.color = '#1B4D3E';
+          fb.textContent = '答對了！就是 ' + currentN + ' 個，是不是不用數就看出來了？';
+        } else {
+          fb.style.color = '#8C2D19';
+          fb.textContent = '剛剛是 ' + currentN + ' 個，再閃一次試試看。';
+        }
+        stage.innerHTML = renderDotsSvg(currentN);
+        if (flashTimer) clearTimeout(flashTimer);
+      });
+    });
+
+    // 3. Cookie Split Demo (Total always 5)
+    var splitStage = document.getElementById('split-stage');
+    var splitBtns = document.querySelectorAll('[data-split]');
+    function renderSplit(leftN) {
+      if (!splitStage) return;
+      var rightN = 5 - leftN;
+      function dots(k) {
+        if (k === 0) return '<span style="font-size:13px;color:#8C857B;">空的</span>';
+        var out = '';
+        for (var i = 0; i < k; i++) out += '<span class="cookie-dot"></span>';
+        return out;
+      }
+      splitStage.innerHTML =
+        '<div class="split-plates">' +
+          '<div class="plate" aria-label="左盤 ' + leftN + ' 塊">' + dots(leftN) + '</div>' +
+          '<strong style="font-size:20px;color:#142F56;">+</strong>' +
+          '<div class="plate" aria-label="右盤 ' + rightN + ' 塊">' + dots(rightN) + '</div>' +
+        '</div>' +
+        '<div class="split-eq">左邊 ' + leftN + ' 塊 ＋ 右邊 ' + rightN + ' 塊 ＝ 還是 5 塊！</div>';
+    }
+    splitBtns.forEach(function(b) {
+      b.addEventListener('click', function() {
+        splitBtns.forEach(function(x) { x.classList.remove('is-selected'); });
+        b.classList.add('is-selected');
+        renderSplit(parseInt(b.getAttribute('data-split'), 10));
+      });
+    });
+    renderSplit(3);
+
+    // 4. Quiz toggles
+    document.querySelectorAll('.quiz-item .quiz-toggle').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = btn.closest('.quiz-item');
+        var open = item.classList.toggle('is-open');
+        btn.textContent = open ? '收合參考做法' : '看參考做法';
+      });
+    });
+    var expAll = document.getElementById('quiz-expand-all');
+    var colAll = document.getElementById('quiz-collapse-all');
+    if (expAll) {
+      expAll.addEventListener('click', function() {
+        document.querySelectorAll('.quiz-item').forEach(function(item) {
+          item.classList.add('is-open');
+          var b = item.querySelector('.quiz-toggle');
+          if (b) b.textContent = '收合參考做法';
+        });
+      });
+    }
+    if (colAll) {
+      colAll.addEventListener('click', function() {
+        document.querySelectorAll('.quiz-item').forEach(function(item) {
+          item.classList.remove('is-open');
+          var b = item.querySelector('.quiz-toggle');
+          if (b) b.textContent = '看參考做法';
+        });
+      });
+    }
+
+    // 5. Checklist counter
+    var checkInputs = document.querySelectorAll('#parent-checklist input[type="checkbox"]');
+    var checkStatus = document.getElementById('check-status');
+    function updateChecklist() {
+      var done = 0;
+      checkInputs.forEach(function(c) { if (c.checked) done++; });
+      if (!checkStatus) return;
+      if (done === 0) checkStatus.textContent = '';
+      else if (done < checkInputs.length) checkStatus.textContent = '已勾選 ' + done + ' / ' + checkInputs.length + ' 項——陪孩子玩本來就是慢慢來的。';
+      else checkStatus.textContent = '5 項全過關！你已經把最珍貴的「安全感」留給孩子了。';
+    }
+    checkInputs.forEach(function(c) { c.addEventListener('change', updateChecklist); });
+  })();
+  (function loadCoverByISBN() {
+    var wrap = document.querySelector('.hero-cover-wrap[data-isbns]');
+    if (!wrap) return;
+    var img = wrap.querySelector('.hero-cover-img');
+    var fb = (wrap.getAttribute('data-fallback-cover') || '').trim();
+    var raw = (wrap.getAttribute('data-isbns') || '').split(',').map(function(s){ return s.trim(); }).filter(Boolean);
+    if ((!raw.length && !fb) || !img) return;
+
+    var candidates = [];
+    if (fb) candidates.push(fb);
+    raw.forEach(function(isbn) {
+      candidates.push('https://covers.openlibrary.org/b/isbn/' + isbn + '-L.jpg?default=false');
+    });
+    raw.forEach(function(isbn) {
+      candidates.push('https://books.google.com/books/content?vid=ISBN' + isbn + '&printsec=frontcover&img=1&zoom=2&source=gbs_api');
+    });
+
+    var idx = 0;
+    function isBadSize(w, h) {
+      return (w < 80 || h < 100) || (w === 575 && h === 750) || (w === 300 && h === 391) || (w === 128 && h === 170);
+    }
+    function tryNext() {
+      if (idx >= candidates.length) {
+        wrap.style.display = 'none';
+        return;
+      }
+      var url = candidates[idx++];
+      var probe = new Image();
+      var done = false;
+      var timer = setTimeout(function() {
+        if (done) return;
+        done = true;
+        probe.onload = probe.onerror = null;
+        tryNext();
+      }, 4500);
+      probe.onload = function() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        if (isBadSize(probe.naturalWidth, probe.naturalHeight)) {
+          tryNext();
+        } else {
+          img.src = url;
+          wrap.classList.add('is-loaded');
+          wrap.removeAttribute('aria-hidden');
+        }
+      };
+      probe.onerror = function() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        tryNext();
+      };
+      probe.src = url;
+    }
+    if (document.readyState === 'complete') {
+      setTimeout(tryNext, 50);
+    } else {
+      window.addEventListener('load', function() { setTimeout(tryNext, 50); });
+    }
+  })();
+  </script>
+</body>
+</html>
