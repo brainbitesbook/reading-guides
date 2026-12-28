@@ -1102,6 +1102,68 @@
     }
     .yt-ts-pill:hover span { color: #E2ECF4; }
 
+    .outing-callout {
+      background: linear-gradient(135deg, #F2F9F6 0%, #EEF6FA 100%);
+      border-left-color: var(--color-science);
+    }
+    .outing-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .outing-badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #D9EFE6;
+      color: #165B43;
+      border: 1px solid #A7DAC6;
+    }
+    .outing-desc {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--color-text);
+    }
+    .outing-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--color-science);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(27, 94, 71, 0.18);
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+    .outing-cta-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+    .outing-inline-bar {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: #F2F9F6;
+      border: 1px dashed #A7DAC6;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--color-science);
+    }
+
     .sel-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -1452,7 +1514,7 @@
       <a class="hero-mascot-link no-print" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="點我逛逛阿嚼的 IG @brainbites.book"><img class="hero-mascot" src="./assets/brand/mascot_sitting_web.png" alt="阿嚼紙團吉祥物（點擊前往 @brainbites.book）"></a>
       <div class="hero-flex">
         <div class="hero-cover-wrap" id="hero-cover-wrap">
-          <img id="hero-cover-img" data-isbns="9780062467768,9780062914989,9781338346664" alt="The Bad Seed 英文原版封面" referrerpolicy="no-referrer">
+          <img id="hero-cover-img" data-isbns="9780062467768,9780062914989,9781338346664" data-fallback-cover="" alt="The Bad Seed 英文原版封面" referrerpolicy="no-referrer">
         </div>
         <div class="hero-info">
           <div class="hero-top-row">
@@ -1502,6 +1564,7 @@
       <section class="summary-section sec-science" id="summary-reflection"><h2><span>延伸專章｜行為心理機制對照 × 小演員訓練班（慢動作鏡子）</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><p style="margin:0 0 14px; font-size:14.5px; color:var(--color-muted);">本書後半段藏著四個常見於孩子日常與教室裡的行為心理機制；同時可搭配即興劇場「慢動作鏡子（Mirroring）」練習，用臉部肌肉記住本書出現的 stare、glare 與周邊「看」的英文動詞。</p><h3>1. 行為心理機制白話對照表</h3><div class="table-scroll"><table class="tbl-science"><thead><tr><th>白話名稱</th><th>心理／社會學機制（中英對照）</th><th>書中情節</th><th>日常與教室場景</th></tr></thead><tbody><tr><td><strong>乾脆演給你看</strong></td><td>標籤效應與自我應驗預言（Labeling Theory &amp; Self-fulfilling Prophecy）</td><td>被叫壞種子，乾脆壞到底</td><td>常被點名愛搗蛋的孩子，索性繼續起鬨</td></tr><tr><td><strong>刺蝟防禦殼</strong></td><td>創傷後防衛退縮（Post-traumatic Defensive Isolation）</td><td>裂殼後用冷漠與汽水罐自我隔離</td><td>曾被排擠的孩子先擺臭臉說不需要朋友</td></tr><tr><td><strong>改變的鐘擺期</strong></td><td>行為改變的非線性歷程與反覆（Nonlinear Behavior Change &amp; Relapse）</td><td>決定變好後仍會遲到、講手機</td><td>忍住脾氣三天、第四天破功，不代表前功盡棄</td></tr><tr><td><strong>舊印象慢半拍</strong></td><td>聲譽滯後與確認偏誤（Reputation Lag &amp; Confirmation Bias）</td><td>玉米粒仍喊舊綽號，開心果才改口</td><td>連續兩週準時交作業，大家仍先懷疑他沒帶</td></tr></tbody></table></div><h3>2. 小演員訓練班：0–10 刻度「看」的動詞鏡像表</h3><p style="margin:0 0 10px; font-size:14px;">面對面坐，大人從 0 慢推到 10，每格停 2–3 秒輕唸英文動詞，孩子當鏡子跟著同步做一樣的表情；停在 10 (scowl) 後深呼一口氣瞬間回 0，體會臉部張力與收回表情的控制感。熟悉後換孩子領演、大人同步並補配英文詞。</p><div class="table-scroll"><table class="tbl-science"><thead><tr><th>刻度</th><th>動詞與 IPA</th><th>眼神與肌肉線索</th></tr></thead><tbody><tr><td><strong>0</strong></td><td>歸零放鬆</td><td>臉部全鬆、眼神放空</td></tr><tr><td><strong>2</strong></td><td>glance /ɡlæns/</td><td>頭不動，眼珠快掃旁邊不到 1 秒即收回</td></tr><tr><td><strong>4</strong></td><td>gaze /ɡeɪz/</td><td>眼皮放鬆、眉毛平放，柔和長望</td></tr><tr><td><strong>6</strong></td><td>stare /ster/（本書）</td><td>雙眼睜大不眨眼、面無表情直鎖對方</td></tr><tr><td><strong>8</strong></td><td>glare /ɡler/（本書）</td><td>視線銳利鎖定、眉頭慢慢下壓</td></tr><tr><td><strong>10</strong></td><td>scowl /skaʊl/</td><td>狠瞪加用力皺眉、嘴角下拉臭臉</td></tr><tr><td><strong>插播</strong></td><td>peek /piːk/</td><td>遮眼留縫或探半頭偷瞄縮回</td></tr><tr><td><strong>插播</strong></td><td>peer /pɪr/</td><td>瞇眼微前傾吃力對焦</td></tr><tr><td><strong>插播</strong></td><td>gawk /ɡɔːk/</td><td>睜大眼微張嘴定格傻看（美式口語）</td></tr></tbody></table></div><div class="callout callout-science" style="margin-top:12px;"><div class="callout-title">小演員訓練班操作步驟與鏡子提醒</div><ul class="note-list"><li><strong>步驟一｜臉部肌肉開機（約 30 秒）：</strong>「酸檸檬」：五官往臉中央死命擠緊撐 3 秒，感受緊繃；「大獅子」：五官往外撐到最大吐舌撐 3 秒，瞬間放鬆。重複兩次。</li><li><strong>步驟二｜慢動作鏡像調音盤：</strong>面對面坐，不用實體鏡子，對方就是你的鏡子，避免孩子被鏡子分心。練習結束後若孩子好奇「我剛剛 scowl 到底長怎樣」，再一起到鏡子前演一演、笑一笑即可。</li></ul></div></section>
       
       <section class="summary-section sec-printables" id="summary-printables"><div class="printables-intro no-print"><h2><span>附錄｜A4 實寸親子互動教具（共 1 頁）</span><a class="back-top-link no-print" href="#top">&uarr; 回頂部</a></h2><div class="callout callout-science" style="margin-bottom:14px;"><div class="callout-title">列印提示：請於列印視窗選擇「實際大小 100%（Actual Size）」</div><p style="margin:0; font-size:14px;">每張教具皆依 A4 有效版心（17.0 × 25.0 cm）1:1 繪製，點選上方「只列印 A4 教具」即可只印出這 1 頁教具，不含前方講義文字與參考資料。</p></div></div><div class="printables-list"><div class="printable-page"><div class="printable-header no-print"><h3>小演員訓練班：慢動作鏡子遊戲（A4 圖卡）</h3><p class="printable-note no-print">搭配「心理機制與小演員訓練」專章使用：從酸檸檬／大獅子暖身，再到 0–10 刻度（glance → gaze → stare → glare → scowl）與 peek / peer / gawk，面對面玩慢動作鏡子遊戲。</p></div><img class="printable-img" decoding="async" src="./assets/the-bad-seed/The_Bad_Seed_printable_acting.jpg" alt="小演員訓練班：慢動作鏡子遊戲（A4 圖卡）"></div></div></section>
+      
 
       <section class="summary-section refs-section">
         <h2>資料來源</h2>
@@ -2027,7 +2090,11 @@
       }
 
       function tryGoogleBooksApi(idx) {
-        if (idx >= isbns.length) return;
+        if (idx >= isbns.length) {
+          var fb = (img.dataset.fallbackCover || '').trim();
+          if (fb) probeImage(fb, false, 4500, showCover, function() {});
+          return;
+        }
         fetch('https://www.googleapis.com/books/v1/volumes?q=isbn:' + encodeURIComponent(isbns[idx]))
           .then(function(res) { return res.ok ? res.json() : null; })
           .then(function(json) {
