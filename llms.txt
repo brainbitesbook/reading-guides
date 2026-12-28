@@ -7,7 +7,7 @@
 - Usage: Free for parents, teachers, classrooms, and non-commercial sharing.
 - Attribution: Please credit 阿嚼的共讀備料櫃 (@brainbites.book) and link to https://brainbitesbook.github.io/reading-guides/ or https://www.instagram.com/brainbites.book/
 
-## Reading Guides (10 books, updated 2026-12-26)
+## Reading Guides (10 books, updated 2026-12-28)
 - [全站總書櫃（阿嚼的共讀備料櫃）](https://brainbitesbook.github.io/reading-guides/): 搜尋書目、建立「我的書架」並一鍵用 LINE 分享專屬書單。
 - [How Does Santa Go Down the Chimney?《聖誕老公公是怎麼鑽進煙囪的？》](https://brainbitesbook.github.io/reading-guides/how-does-santa-go-down-the-chimney.html): 繪本｜作者 Mac Barnett｜5 單元、34 組可發音詞彙。平安夜裡，聖誕老公公降落在雪白屋頂上，但他究竟是怎麼鑽進窄小的煙囪裡？這本由凱迪克大獎黃金拍檔麥克・巴奈特與雍・卡拉森聯手創作的冷面笑匠繪本，完全站在孩子的邏輯視角連發提問：他是把皮帶勒緊變瘦、縮小成老鼠，還是像太妃糖一樣拉長？萬一卡在半路需要馴鹿踢一腳嗎？被煙灰弄髒的紅衣要不要先丟洗衣機？如果家裡根本沒有煙囪，他知道花盆下的備用鑰匙嗎？還是會像紙片滑過門縫、像水流進水管從水龍頭鑽出來？從應對看門狗、戴夜視鏡或熱像儀，到該準備胡蘿蔔還是餅乾，全書充滿荒謬又認真的科學推演，最後溫馨收尾：雖然完全不知道他是怎麼辦到的，但真高興他辦得到！
 - [The Ugly Five《醜醜動物團》](https://brainbitesbook.github.io/reading-guides/jd-the-ugly-five.html): 繪本｜作者 Julia Donaldson｜7 單元、64 組可發音詞彙。清晨的非洲大草原上，獅子、花豹與紅鶴看起來光鮮亮麗，唯獨外型怪異的牛羚自覺奇醜無比，一邊漫步一邊唱著自嘲歌。一路上，牠陸續遇見斑點鬣狗、肉垂禿鷲、疣豬與非洲禿鸛，五隻動物互相比較誰更醜，索性組成「醜陋五霸」同行。直到傍晚回家，牠們的寶寶紛紛跑出來熱情迎接，告訴爸媽：你們餵我們吃飯、幫我們清潔理毛，又勇敢保護我們，在寶寶眼中，你們其實是世界上最美麗的「可愛五霸」（The Lovely Five）。
@@ -25,3 +25,8 @@
 - [Phonics 拼讀發音索引｜閱讀的 44 種基礎食材](https://brainbitesbook.github.io/reading-guides/phonics.html): A–Z 字母音、多音字母、Digraphs、R 控制母音、雙母音與字首子音群的 YouTube 公開教學影片秒數跳轉索引，附 44 音素總表與字母書寫表。
 - [百搭繪本的親子小遊戲｜共讀醬料吧](https://brainbitesbook.github.io/reading-guides/games.html): 跨繪本皆可重複遊玩的萬用親子互動小遊戲，附完整玩法步驟與可單獨一鍵列印之 A4 實寸圖卡。
 - [小冒險家：情緒換裝遊戲（線上同框版）](https://brainbitesbook.github.io/reading-guides/rpg.html): 大人與孩子可於同一支手機上並排換裝的互動網頁遊戲，每件裝備支援單獨穿上／脫掉並收進次元袋。
+- [逛展小幫手｜帶繪本去水族館・動物園・美術館・博物館](https://brainbitesbook.github.io/reading-guides/outing.html): 整合跨繪本水族館與動物園真實生態照圖鑑、美術館名畫尋寶線索（Monet's Cat / A Day at the Gallery）與博物館／恐龍發音神器入口。
+- [逛水族館小幫手｜跨繪本海洋生物真實圖鑑](https://brainbitesbook.github.io/reading-guides/aquarium.html): 收錄《Tiddler》與《The Snail and the Whale》等海洋繪本生物真實生態照、繪本畫法破梗、頁內官方影片秒數預覽、台灣海生館實況、英美語音發音與逛展打勾紀錄。
+- [逛動物園小幫手｜跨繪本野生動物真實圖鑑](https://brainbitesbook.github.io/reading-guides/zoo.html): 收錄《The Ugly Five》醜陋五霸、非洲五霸、非洲五小、非洲五害羞及《Dear Zoo》等動物真實生態照、木柵／六福村／奇美標本廳分區速查、英美語音發音與打勾紀錄。
+- [逛博物館小幫手｜跨繪本史前生物與古生物圖鑑](https://brainbitesbook.github.io/reading-guides/museum.html): 採「上新下老」真實地層排序收錄《Wilfred and Olbert's Epic Prehistoric Adventure》全書 78 種古生物（含泥盆紀裝甲魚、石炭紀巨蟲、三疊紀非恐龍爬蟲、恐龍到第四紀冰河巨獸），提供大寫重音近似拼音、英美語音發音與科學抓蟲筆記。
+- [真實比例看這邊！暴龍年代離我們比離劍龍還近！](https://brainbitesbook.github.io/reading-guides/museum-timeline.html): 以 1 百萬年 = 10 px 等比例呈現從泥盆紀至今 4.19 億年垂直地層捲軸，直覺感受第四紀僅佔 0.6%、白堊紀長達 7,900 萬年與前寒武紀深時尺度。

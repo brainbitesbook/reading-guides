@@ -1,0 +1,2256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KCLF2MCZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>逛水族館小幫手｜跨繪本海洋生物真實圖鑑｜阿嚼的共讀備料櫃 (@brainbites.book)</title>
+  <meta name="description" content="把讀過的海洋繪本帶進海生館！依展區篩選或搜特徵，內建「繪本畫法 vs. 真魚破梗」、頁內官方影片秒數預覽、英美發音與找到了打勾紀錄。">
+  <link rel="canonical" href="https://brainbitesbook.github.io/reading-guides/aquarium.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="逛水族館小幫手｜跨繪本海洋生物真實圖鑑">
+  <meta property="og:description" content="把讀過的海洋繪本帶進海生館！依展區篩選或搜特徵，內建「繪本畫法 vs. 真魚破梗」、頁內官方影片秒數預覽、英美發音與找到了打勾紀錄。">
+  <style>
+
+    :root {
+      --brand-navy: #142F56;
+      --brand-sage: #355447;
+      --brand-sage-soft: #E9F0EC;
+      --brand-amber: #B86F35;
+      --brand-amber-soft: #FDF3E4;
+      --color-lang: #2C475E;
+      --color-text: #22252A;
+      --color-muted: #555E68;
+      --bg-page: #F7F6F2;
+      --bg-card: #FFFFFF;
+      --border-light: #DCE1E7;
+      --font-zh: 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', sans-serif;
+      --font-en: 'Inter', 'Calibri', 'Segoe UI', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      max-width: 100%;
+      font-family: var(--font-zh);
+      color: var(--color-text);
+      background: var(--bg-page);
+      line-height: 1.55;
+      font-size: 15px;
+      -webkit-text-size-adjust: 100%;
+    }
+    button, a, input { touch-action: manipulation; font-family: inherit; }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 12px 12px 52px;
+    }
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .top-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      background: #FFFFFF;
+      border: 1px solid #CFD6DC;
+      padding: 5px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .nav-btn:hover { background: var(--brand-sage-soft); }
+    .top-brand img { height: 26px; width: auto; display: block; }
+    .top-brand-text { font-weight: 800; color: var(--brand-amber); text-decoration: none; font-size: 14px; }
+
+    .venue-subnav {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 2px 0 8px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .venue-subnav::-webkit-scrollbar { display: none; }
+    .venue-tab {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      color: #324150;
+      background: #FFFFFF;
+      border: 1.5px solid #CFD7E0;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .venue-tab:hover { background: #EEF3F8; }
+    .venue-tab.active {
+      background: var(--brand-amber);
+      border-color: var(--brand-amber);
+      color: #FFFFFF;
+    }
+
+    .site-footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--color-muted);
+    }
+    .brand-link img { height: 30px; width: auto; display: block; }
+    .site-footer a { color: var(--brand-sage); font-weight: 600; text-decoration: none; }
+
+    .hero-box {
+      background: linear-gradient(135deg, #142F56 0%, #1F4D75 100%);
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 15px 16px 14px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(20, 47, 86, 0.14);
+    }
+    .hero-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 3px;
+    }
+    .hero-box h1 {
+      margin: 0 0 5px;
+      font-size: 20px;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+    .hero-sub {
+      margin: 0 0 11px;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.48;
+    }
+    .progress-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 10px;
+      padding: 8px 11px;
+    }
+    .progress-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1 1 200px;
+    }
+    .progress-text {
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .progress-bar-bg {
+      flex: 1;
+      min-width: 70px;
+      max-width: 180px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: #7CE0A8;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .hero-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .hero-btn:hover { background: rgba(255, 255, 255, 0.26); }
+    .hero-btn-map {
+      background: #FDF3E4;
+      color: #7C4416;
+      border-color: #F3D5AE;
+    }
+    .map-drawer {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .map-drawer.open { display: block; }
+    .map-drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+    .map-drawer img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+      cursor: zoom-in;
+    }
+
+    .console {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(247, 246, 242, 0.97);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 7px 0 8px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #E2E6EC;
+    }
+    .search-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .search-box {
+      position: relative;
+      flex: 1 1 260px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 8px 30px 8px 11px;
+      border: 1.5px solid #C5CED8;
+      border-radius: 9px;
+      font-size: 14px;
+      background: #FFFFFF;
+      color: var(--color-text);
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--brand-navy); }
+    .search-clear {
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--color-muted);
+      font-size: 18px;
+      line-height: 1;
+      padding: 4px 6px;
+      cursor: pointer;
+      display: none;
+    }
+    .toggle-group {
+      display: inline-flex;
+      border: 1px solid #C8D0D9;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--color-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 9px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid #E0E5EB; }
+    .seg-btn.active {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+    }
+
+    .pill-scroll {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 3px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .pill-scroll::-webkit-scrollbar { display: none; }
+    .pill-scroll + .pill-scroll { margin-top: 5px; }
+
+    .zone-pill, .role-pill, .book-pill {
+      flex: 0 0 auto;
+      border: 1px solid #CFD6DF;
+      background: #FFFFFF;
+      color: #36414C;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .zone-pill.active {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #FFFFFF;
+    }
+    .book-pill {
+      background: #FFFDF8;
+      border-color: #E7D2B8;
+      color: #78471E;
+    }
+    .book-pill.active {
+      background: var(--brand-amber);
+      border-color: var(--brand-amber);
+      color: #FFFFFF;
+    }
+    .role-pill {
+      font-size: 12px;
+      padding: 4.5px 10px;
+      background: #F2F4F7;
+    }
+    .role-pill.active {
+      background: var(--brand-sage);
+      border-color: var(--brand-sage);
+      color: #FFFFFF;
+    }
+    .role-pill.quiz-pill.active {
+      background: #8C2D19;
+      border-color: #8C2D19;
+      color: #FFFFFF;
+    }
+
+    .zone-banner {
+      background: #FFFFFF;
+      border-left: 4px solid var(--brand-navy);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin: 4px 0 10px;
+      font-size: 13px;
+      color: var(--color-muted);
+      border-top: 1px solid var(--border-light);
+      border-right: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .zone-banner strong { color: var(--brand-navy); }
+
+    .ext-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--color-muted);
+      margin-bottom: 8px;
+    }
+    .ext-chip {
+      display: inline-flex;
+      align-items: center;
+      background: #FFFFFF;
+      border: 1px solid #CFD7E0;
+      color: var(--brand-navy);
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 12px;
+    }
+    .ext-chip:hover { background: #EEF3F8; }
+
+    .status-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--color-muted);
+      margin: 0 2px 8px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    #catalog-section {
+      scroll-margin-top: 215px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 12px;
+    }
+    .sp-card {
+      scroll-margin-top: 215px;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      border-radius: 13px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 1px 3px rgba(20, 35, 55, 0.05);
+    }
+    .sp-card.is-spotted {
+      border-color: #4D8B68;
+      background: #FCFDFC;
+    }
+    .photo-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #E8EEF3;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .photo-badges {
+      position: absolute;
+      left: 8px;
+      top: 8px;
+      right: 92px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      pointer-events: none;
+    }
+    .badge-zone {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.93);
+      color: var(--brand-navy);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+    }
+    .spot-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      border: 1.5px solid rgba(20, 47, 86, 0.22);
+      background: rgba(255, 255, 255, 0.95);
+      color: #2A3642;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+    .spot-btn.on {
+      background: #2E6F4E;
+      border-color: #2E6F4E;
+      color: #FFFFFF;
+    }
+    .zoom-hint {
+      position: absolute;
+      right: 8px;
+      bottom: 7px;
+      background: rgba(15, 25, 38, 0.62);
+      color: #FFFFFF;
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
+    .card-body {
+      padding: 11px 13px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+    }
+    .title-block {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .speak-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #F0F5FA;
+      border: 1px solid #C8D8E8;
+      color: var(--brand-navy);
+      font-family: var(--font-en);
+      font-size: 16.5px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .speak-btn:hover { background: #DCE9F6; }
+    .speak-icon {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--brand-amber);
+      font-family: var(--font-zh);
+    }
+    .zh-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--color-text);
+    }
+    .sub-meta {
+      font-size: 12px;
+      color: var(--color-muted);
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .ipa-txt { font-family: var(--font-en); color: #4A5568; }
+    .sci-txt { font-style: italic; font-family: var(--font-en); }
+    .ext-mini-link {
+      color: var(--brand-sage);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 11.5px;
+    }
+    .ext-mini-link:hover { text-decoration: underline; }
+
+    .pron-note {
+      font-size: 12px;
+      color: #6B421B;
+      background: #F9F5EE;
+      border-left: 3px solid #C79C6B;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 13.5px;
+      line-height: 1.48;
+    }
+    .info-item {
+      background: #F6F8FA;
+      border-radius: 8px;
+      padding: 6px 9px;
+    }
+    .info-item.tw-box { background: #F1F7F3; }
+    .info-label {
+      font-weight: 800;
+      color: var(--brand-navy);
+      margin-right: 4px;
+    }
+    .info-item.tw-box .info-label { color: var(--brand-sage); }
+
+    /* Cross-Book Appearance Stack */
+    .app-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 3px;
+      padding-top: 6px;
+      border-top: 1px dashed #DCE2E8;
+    }
+    .app-box {
+      background: #FFFDF8;
+      border: 1px solid #EEDCC4;
+      border-radius: 9px;
+      padding: 7px 9px;
+      font-size: 12.5px;
+      line-height: 1.46;
+    }
+    .app-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .app-book-tag {
+      font-weight: 800;
+      color: #7A4315;
+      background: #FCEFD9;
+      padding: 2px 7px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 12px;
+    }
+    a.app-book-tag:hover { background: #F8E2BC; }
+    .phonics-chip {
+      font-size: 11px;
+      font-weight: 800;
+      color: #8C2D19;
+      background: #FDF2F0;
+      border: 1px solid #F1CFC9;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-family: var(--font-en);
+    }
+    .yt-clip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid #D97E38;
+      background: #FFF6EC;
+      color: #9A4810;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2.5px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .yt-clip-btn:hover { background: #FDE8CE; }
+    .app-vs-real {
+      color: #362E26;
+      margin-bottom: 3px;
+    }
+    .app-story {
+      color: var(--color-muted);
+      font-size: 12px;
+    }
+
+    /* Quick List Mode */
+    .quick-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .ql-row {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      border-radius: 11px;
+      padding: 8px 10px;
+      display: grid;
+      grid-template-columns: 74px 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+    .ql-row.is-spotted {
+      border-color: #4D8B68;
+      background: #F7FBF8;
+    }
+    .ql-thumb {
+      width: 74px;
+      height: 56px;
+      border-radius: 7px;
+      object-fit: cover;
+      background: #E8EEF3;
+      cursor: zoom-in;
+      display: block;
+    }
+    .ql-main { min-width: 0; }
+    .ql-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+    .ql-speak {
+      border: 1px solid #C8D8E8;
+      background: #F0F5FA;
+      color: var(--brand-navy);
+      font-family: var(--font-en);
+      font-weight: 800;
+      font-size: 14px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .ql-zh { font-weight: 800; font-size: 14.5px; }
+    .ql-id { font-size: 12.5px; color: var(--color-muted); line-height: 1.4; }
+    .ql-check {
+      border: 1.5px solid #C5CFD9;
+      background: #FFFFFF;
+      color: #2A3642;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 8px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ql-check.on {
+      background: #2E6F4E;
+      border-color: #2E6F4E;
+      color: #FFFFFF;
+    }
+
+    /* Quiz Panel */
+    .quiz-panel {
+      display: none;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      border-radius: 14px;
+      padding: 16px;
+      max-width: 560px;
+      margin: 8px auto 16px;
+    }
+    .quiz-panel.open { display: block; }
+    .quiz-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 10px;
+      background: #E8EEF3;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .quiz-clue {
+      font-size: 13.5px;
+      color: var(--color-muted);
+      background: #F6F8FA;
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .quiz-opts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 440px) {
+      .quiz-opts { grid-template-columns: 1fr; }
+    }
+    .quiz-opt {
+      border: 1.5px solid #CFD7E0;
+      background: #FFFFFF;
+      border-radius: 10px;
+      padding: 9px 11px;
+      text-align: left;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-text);
+    }
+    .quiz-opt.correct { border-color: #2E6F4E; background: #EAF5EE; color: #1D5236; }
+    .quiz-opt.wrong { border-color: #C97A63; background: #FDF3F0; color: #7D3320; }
+    .quiz-feedback { font-size: 13.5px; min-height: 22px; margin-bottom: 8px; font-weight: 700; color: var(--brand-navy); }
+    .quiz-next {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 9px;
+      padding: 9px 16px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .empty-box {
+      background: #FFFFFF;
+      border: 1px dashed #C8D0DA;
+      border-radius: 12px;
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--color-muted);
+      font-size: 14px;
+    }
+
+    /* Modals (Photo Zoom & Official YouTube Timestamp Preview) */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(12, 22, 34, 0.8);
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #FFFFFF;
+      border-radius: 14px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 14px;
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.32);
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .modal-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--brand-navy);
+      margin: 0;
+    }
+    .modal-close {
+      border: 1px solid #CFD6DF;
+      background: #F5F7F9;
+      color: var(--color-text);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .modal-img {
+      width: 100%;
+      max-height: 60vh;
+      object-fit: contain;
+      background: #F1F4F8;
+      border-radius: 9px;
+      display: block;
+      margin-bottom: 10px;
+    }
+    .modal-credit { font-size: 12px; color: var(--color-muted); margin-top: 6px; }
+
+    .yt-frame-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0F172A;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .yt-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .timeline-cta-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, #FFFBF2 0%, #F9EBD4 100%);
+      border: 2px solid #D9A76A;
+      border-radius: 13px;
+      padding: 12px 15px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 6px rgba(139, 90, 43, 0.1);
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .timeline-cta-banner:hover {
+      transform: translateY(-1px);
+      border-color: #B86F35;
+    }
+    .tcb-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1 1 260px;
+    }
+    .tcb-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: #8C4A17;
+    }
+    .tcb-copy strong {
+      font-size: 16px;
+      color: #4A270B;
+      line-height: 1.35;
+    }
+    .tcb-copy span {
+      font-size: 12.8px;
+      color: #5C4633;
+      line-height: 1.48;
+    }
+    .tcb-btn {
+      background: #8C4A17;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 8px 13px;
+      border-radius: 9px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .zone-pill.is-skipped {
+      border-style: dashed;
+      background: #F4F5F7;
+      color: #6B7785;
+    }
+    .zone-pill.is-skipped.active {
+      border-style: solid;
+      background: #64748B;
+      border-color: #64748B;
+      color: #FFFFFF;
+    }
+
+    /* No-image Period Ribbon Card Header (museum.html) */
+    .ribbon-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 12px 7px;
+      border-top: 5px solid #6D513B;
+      border-bottom: 1px solid #ECEAE4;
+      background: linear-gradient(90deg, #FAF8F4 0%, #FFFFFF 100%);
+    }
+    .ribbon-badges {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+    .badge-period {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2.5px 8px;
+      border-radius: 6px;
+      color: #FFFFFF;
+      background: #5C4533;
+    }
+    .badge-truedino {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #FDF0EC;
+      color: #7D3F34;
+      border: 1px solid #E5B9AF;
+    }
+    .badge-aviandino {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #E8F2EF;
+      color: #21453D;
+      border: 1px solid #B5D2CA;
+    }
+    .badge-nondino {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #FEF3C7;
+      color: #92400E;
+      border: 1px solid #F5D58E;
+    }
+    .badge-extant {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #E6F4EC;
+      color: #1F5E3B;
+      border: 1px solid #B6DFC6;
+    }
+    .info-item.clade-box {
+      background: #FAF6F0;
+      border-left: 3px solid #835545;
+    }
+    .info-item.clade-box .info-label { color: #6B3328; }
+    .clade-path-line {
+      font-size: 12px;
+      font-weight: 700;
+      color: #5C4738;
+      margin-bottom: 3px;
+    }
+
+    /* Interactive 3-Tab Phylogenetic Classification & PanSci Guide Panel */
+    .phylo-panel {
+      background: #FFFFFF;
+      border: 2px solid #C8B8A6;
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(60, 42, 28, 0.07);
+    }
+    .phylo-summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .phylo-summary::-webkit-details-marker { display: none; }
+    .phylo-eyebrow {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: #7D3F34;
+      margin-bottom: 2px;
+    }
+    .phylo-summary strong {
+      font-size: 16.5px;
+      color: #2E2118;
+      line-height: 1.35;
+    }
+    .phylo-toggle-hint {
+      font-size: 12px;
+      font-weight: 800;
+      color: #6B5E4F;
+      background: #F4EFE8;
+      border: 1px solid #D8CEC0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .phylo-sub {
+      margin: 7px 0 10px;
+      font-size: 13px;
+      color: #54483D;
+      line-height: 1.5;
+    }
+    .phylo-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+      border-bottom: 1.5px solid #EAE3D9;
+      scrollbar-width: none;
+    }
+    .phylo-tabs::-webkit-scrollbar { display: none; }
+    .phylo-tab {
+      flex: 0 0 auto;
+      border: 1px solid #D6CBBF;
+      background: #FAF8F5;
+      color: #4F4337;
+      font-size: 12.8px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .phylo-tab.active {
+      background: #5B372A;
+      border-color: #5B372A;
+      color: #FFFFFF;
+    }
+    .phylo-pane { display: none; }
+    .phylo-pane.active { display: block; }
+
+    .clado-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .clado-tier {
+      background: #F8F6F2;
+      border: 1px solid #E2DAD0;
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .clado-checkpoint {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: #6B3D2E;
+      margin-bottom: 5px;
+    }
+    .clado-arrow {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: #5B372A;
+      background: #F3EDE4;
+      border-radius: 7px;
+      padding: 4px 8px;
+    }
+    .clado-split-2 {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 10px;
+    }
+    @media (max-width: 780px) {
+      .clado-split-2 { grid-template-columns: 1fr; }
+    }
+    .clado-empire {
+      border-radius: 11px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .emp-synapsid {
+      background: #F9F5EE;
+      border: 1.5px solid #D5C3AA;
+    }
+    .emp-sauropsid {
+      background: #F6F4F0;
+      border: 1.5px solid #C8B8AC;
+    }
+    .emp-head {
+      font-size: 13px;
+      font-weight: 800;
+      color: #3A271C;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #D2C4B4;
+    }
+    .clado-subbox {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid #D8CEC4;
+      border-left: 3.5px solid #835545;
+      border-radius: 9px;
+      padding: 8px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .clado-subbox.is-ornithodira {
+      border-left-color: #7D3F34;
+      background: #FFFDFB;
+    }
+    .clado-dino-core {
+      background: #FDF5F2;
+      border: 2px solid #7D3F34;
+      border-radius: 10px;
+      padding: 9px;
+    }
+    .dino-core-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .dino-core-head strong {
+      display: block;
+      font-size: 14.5px;
+      color: #6E281D;
+    }
+    .dino-core-head span {
+      font-size: 12px;
+      color: #5C3D34;
+      line-height: 1.45;
+    }
+    .dino-all-btn {
+      background: #7D3F34;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .dino-all-btn:hover, .dino-all-btn.active { background: #5B281F; box-shadow: 0 0 0 2px #E5A99C; }
+    .dino-triad {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 6px;
+    }
+
+    .clado-node {
+      width: 100%;
+      text-align: left;
+      background: #FFFFFF;
+      border: 1.5px solid #D4CBC0;
+      border-left: 4px solid #69624F;
+      border-radius: 8px;
+      padding: 7px 9px;
+      cursor: pointer;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    .clado-node:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 2px 6px rgba(45, 30, 20, 0.1);
+    }
+    .clado-node.active {
+      box-shadow: 0 0 0 2.5px #7D3F34;
+      background: #FFF9F2;
+    }
+    .clado-node.cn-basal { border-left-color: #504939; }
+    .clado-node.cn-synapsid { border-left-color: #8E653B; }
+    .clado-node.cn-pterosaur { border-left-color: #A17A3A; background: #FFFDF6; }
+    .clado-node.cn-dino { border-left-color: #7D3F34; }
+    .clado-node.cn-avian { border-left-color: #283F39; background: #F4F9F7; }
+    .cn-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 2px;
+    }
+    .cn-top strong {
+      font-size: 13px;
+      color: #2B2018;
+    }
+    .cn-cnt {
+      font-size: 11px;
+      font-weight: 800;
+      background: #EFEAE2;
+      color: #4D3F32;
+      padding: 1.5px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cn-desc {
+      font-size: 12px;
+      color: #5A5046;
+      line-height: 1.42;
+    }
+
+    .nd-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      gap: 12px;
+    }
+    .nd-card {
+      background: #FAF8F4;
+      border: 1px solid #DFD5C7;
+      border-top: 4px solid #835545;
+      border-radius: 10px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .nd-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: #7D3F34;
+    }
+    .nd-card h3 {
+      margin: 0;
+      font-size: 14.5px;
+      color: #2A1E16;
+      line-height: 1.38;
+    }
+    .nd-card ul {
+      margin: 0;
+      padding-left: 17px;
+      font-size: 12.6px;
+      color: #42382F;
+      line-height: 1.52;
+      flex: 1;
+    }
+    .nd-card li + li { margin-top: 5px; }
+    .nd-filter-btn {
+      align-self: flex-start;
+      border: 1px solid #835545;
+      background: #FFFFFF;
+      color: #6B3328;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .nd-filter-btn:hover { background: #FDF3EC; }
+
+    .pansci-box {
+      background: #FAF8F4;
+      border: 1px solid #DDD3C5;
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .pansci-box h3 {
+      margin: 0 0 7px;
+      font-size: 15.5px;
+      color: #4A251B;
+      line-height: 1.4;
+    }
+    .pansci-verdict {
+      background: #FFF6E8;
+      border-left: 4px solid #7D3F34;
+      padding: 8px 11px;
+      border-radius: 6px;
+      font-size: 13.2px;
+      font-weight: 700;
+      color: #382419;
+      line-height: 1.52;
+      margin-bottom: 9px;
+    }
+    .pansci-truths {
+      margin: 0 0 10px;
+      padding-left: 18px;
+      font-size: 12.8px;
+      color: #3B322B;
+      line-height: 1.55;
+    }
+    .pansci-truths li + li { margin-top: 5px; }
+    .hyp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 9px;
+    }
+    .hyp-card {
+      background: #FFFFFF;
+      border: 1px solid #D9CFC1;
+      border-radius: 9px;
+      padding: 10px 11px;
+      font-size: 12.6px;
+      line-height: 1.5;
+    }
+    .hyp-card strong {
+      display: block;
+      color: #5B372A;
+      font-size: 13.2px;
+      margin-bottom: 5px;
+    }
+    .hyp-tree {
+      background: #F5F0E8;
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-weight: 700;
+      color: #2E231B;
+      margin-bottom: 6px;
+      font-size: 12.2px;
+    }
+    .hyp-card p { margin: 0; color: #52473D; }
+
+    .anat-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 9px;
+      margin: 4px 0 8px;
+      font-family: var(--font-zh);
+    }
+
+    .ribbon-spot-btn {
+      border: 1.5px solid #C5CFD9;
+      background: #FFFFFF;
+      color: #2A3642;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4.5px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ribbon-spot-btn.on {
+      background: #2E6F4E;
+      border-color: #2E6F4E;
+      color: #FFFFFF;
+    }
+
+    .respelling-pill {
+      display: inline-block;
+      font-family: var(--font-en);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #7A4315;
+      background: #FDF4E6;
+      border: 1px solid #EBD3B0;
+      padding: 2px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .ql-row.no-thumb {
+      grid-template-columns: 1fr auto;
+      border-left-width: 5px;
+      padding-left: 11px;
+    }
+
+    .credits-details {
+      margin-top: 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 11px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--color-muted);
+    }
+    .credits-details summary { cursor: pointer; font-weight: 700; color: var(--color-lang); }
+    .credits-details p { margin: 8px 0 0; line-height: 1.6; }
+    .museum-jump-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      background: #FFFFFF;
+      border: 1.5px solid #D5C8B8;
+      border-radius: 11px;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 4px rgba(45, 30, 20, 0.06);
+    }
+    .mjb-label {
+      font-size: 12px;
+      font-weight: 800;
+      color: #6E5D4F;
+      margin-right: 2px;
+    }
+    .mjb-btn {
+      display: inline-flex;
+      align-items: center;
+      border: 1.5px solid #CBBBA6;
+      background: #FAF6EE;
+      color: #3A271C;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 5.5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.12s ease, transform 0.1s ease;
+    }
+    .mjb-btn:hover { background: #F1E8DA; transform: translateY(-1px); }
+    .mjb-btn.mjb-tree {
+      background: #FDF0EC;
+      border-color: #C77E6E;
+      color: #6E281D;
+    }
+    .mjb-btn.mjb-tree:hover { background: #FBE2DA; }
+    .mjb-btn.mjb-ext {
+      background: #5B372A;
+      border-color: #5B372A;
+      color: #FFFDF9;
+    }
+    .mjb-btn.mjb-ext:hover { background: #46281E; }
+
+  </style>
+  <link rel="stylesheet" href="./assets/brand/site_nav.css">
+</head>
+<body>
+  <header class="bb-site-nav no-print" id="bb-site-nav" role="banner">
+    <nav class="bb-site-nav-inner" aria-label="全站主導覽">
+      <a class="bb-nav-btn bb-nav-home" href="./index.html">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><img class="bb-nav-badge" src="./assets/brand/badge_round_navy.png" alt=""></span>
+        <span class="bb-nav-label">首頁</span>
+      </a>
+      <button type="button" class="bb-nav-btn bb-nav-top-btn" data-bb-top>
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg></span>
+        <span class="bb-nav-label">回頂端</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-more-btn" data-bb-more-btn aria-expanded="false" aria-controls="bb-nav-more-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></span>
+        <span class="bb-nav-label">更多</span>
+      </button>
+    </nav>
+    <div class="bb-nav-panel" id="bb-nav-more-panel" role="region" aria-label="更多頁面選單">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>快速前往</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <ul class="bb-nav-menu-list">
+          <li><a class="bb-nav-menu-link" href="./ladder.html#footprint"><span>共讀日常與足跡（打卡）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./ladder.html"><span>聽讀分階備料箱</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./guide.html"><span>分階說明與日常做法</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./phonics.html"><span>Phonics 拼讀索引</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./games.html"><span>親子小遊戲</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./vocab.html"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link is-current" href="./outing.html" aria-current="page"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">目前頁面</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="bb-nav-backdrop no-print" id="bb-nav-backdrop" aria-hidden="true"></div>
+  <script src="./assets/brand/site_nav.js" defer></script>
+  <div class="wrap" id="top">
+    <nav class="venue-subnav" aria-label="逛展小幫手四大場館切換"><a class="venue-tab" href="./outing.html">逛展總覽</a><a class="venue-tab active" href="./aquarium.html">逛水族館（30）</a><a class="venue-tab" href="./zoo.html">逛動物園（22）</a><a class="venue-tab" href="./outing.html#art">逛美術館</a><a class="venue-tab" href="./museum.html">逛博物館＆恐龍（78）</a></nav>
+
+    <header class="hero-box">
+      <div class="hero-eyebrow">OUTING COMPANION｜逛水族館單手速查</div>
+      <h1>逛水族館小幫手｜跨繪本海洋生物真實圖鑑</h1>
+      <p class="hero-sub">把讀過的海洋繪本帶進海生館！依展區篩選或搜特徵，內建「繪本畫法 vs. 真魚破梗」、頁內官方影片秒數預覽、英美發音與找到了打勾紀錄。</p>
+      <div class="progress-row">
+        <div class="progress-left">
+          <span class="progress-text" id="progress-text">海生館尋魚紀錄：0 / 30</span>
+          <div class="progress-bar-bg" aria-hidden="true"><div class="progress-bar-fill" id="progress-fill"></div></div>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="hero-btn hero-btn-map" id="btn-toggle-map" onclick="toggleMapDrawer()">展開 Tiddler 海洋分層總圖</button>
+          <button type="button" class="hero-btn" onclick="resetSpotted()">重置打勾</button>
+        </div>
+      </div>
+    </header>
+
+    
+    
+    
+    <section class="map-drawer" id="map-drawer" aria-label="Tiddler 海洋分層與棲地圖鑑（30 種海洋與淡水生物，點擊可放大）"><div class="map-drawer-head"><span>Tiddler 海洋分層與棲地圖鑑（30 種海洋與淡水生物，點擊可放大）</span><button type="button" class="modal-close" onclick="toggleMapDrawer()">收合</button></div><img src="./assets/aquarium/ocean_zones_diagram.webp" alt="Tiddler 海洋分層與棲地圖鑑（30 種海洋與淡水生物，點擊可放大）" onclick="openDiagramModal()"></section>
+
+    <section class="console" aria-label="展區與繪本篩選控制台">
+      <div class="search-row">
+        <div class="search-box">
+          <input type="search" id="search-input" class="search-input" placeholder="搜中英文、繪本破梗特徵或館區（例：兔耳、黑斑、木柵、Xpark…）" oninput="onSearchInput(this.value)">
+          <button type="button" id="search-clear" class="search-clear" onclick="clearSearch()" aria-label="清除搜尋">&times;</button>
+        </div>
+        <div class="toggle-group" role="group" aria-label="英語發音口音切換">
+          <button type="button" class="seg-btn active" id="acc-gb" onclick="setAccent('en-GB')">英式 UK</button>
+          <button type="button" class="seg-btn" id="acc-us" onclick="setAccent('en-US')">美式 US</button>
+        </div>
+        <div class="toggle-group" role="group" aria-label="檢視模式切換">
+          <button type="button" class="seg-btn active" id="view-card" onclick="setViewMode('card')">大圖卡</button>
+          <button type="button" class="seg-btn" id="view-list" onclick="setViewMode('list')">速查表</button>
+        </div>
+      </div>
+
+      <div class="pill-scroll" role="group" aria-label="館區或地質年代篩選">
+        <button type="button" class="zone-pill active" data-zone="ALL" onclick="setZone('ALL')">全部館區（30）</button><button type="button" class="zone-pill" data-zone="reef" onclick="setZone('reef')">珊瑚礁與近海（9）</button><button type="button" class="zone-pill" data-zone="pelagic" onclick="setZone('pelagic')">大洋池與極地海獸（10）</button><button type="button" class="zone-pill" data-zone="benthic" onclick="setZone('benthic')">底棲沙地與深海（8）</button><button type="button" class="zone-pill" data-zone="freshwater" onclick="setZone('freshwater')">淡水溪流客串（3）</button>
+      </div>
+
+      <div class="pill-scroll" role="group" aria-label="登場繪本篩選">
+        <button type="button" class="book-pill active" data-book="ALL" onclick="setBook('ALL')">全部繪本</button><button type="button" class="book-pill" data-book="JD_Tiddler" onclick="setBook('JD_Tiddler')">Tiddler（30）</button><button type="button" class="book-pill" data-book="JD_The_Snail_And_The_Whale" onclick="setBook('JD_The_Snail_And_The_Whale')">Snail &amp; Whale（5）</button>
+      </div>
+
+      <div class="pill-scroll" role="group" aria-label="角色分組與尋找狀態">
+        <button type="button" class="role-pill active" data-role="ALL" onclick="setRole('ALL')">全部生物（30）</button><button type="button" class="role-pill" data-role="class" onclick="setRole('class')">Tiddler 全班點名簿（15）</button><button type="button" class="role-pill" data-role="story" onclick="setRole('story')">海洋傳話鏈＆冒險夥伴（15）</button><button type="button" class="role-pill" data-role="unspotted" onclick="setRole('unspotted')">尚未找到</button><button type="button" class="role-pill" data-role="spotted" onclick="setRole('spotted')">已找到 ✓</button><button type="button" class="role-pill quiz-pill" id="btn-quiz-mode" onclick="toggleQuizMode()">認動物小考驗</button>
+      </div>
+    </section>
+
+    <div class="zone-banner" id="zone-banner" style="display:none;"></div>
+    <div class="ext-bar"><span>進階官方資料庫：</span><a class="ext-chip" href="https://fishdb.sinica.edu.tw/" target="_blank" rel="noopener noreferrer">中研院臺灣魚類資料庫 ↗</a><a class="ext-chip" href="https://www.oca.gov.tw/ch/home.jsp?id=289&amp;parentpath=0,5" target="_blank" rel="noopener noreferrer">海保署臺灣百種海洋動物圖鑑 ↗</a></div>
+
+    <section class="quiz-panel" id="quiz-panel" aria-label="看真實照片認繪本角色（不計時、無扣分）">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <strong style="color:var(--brand-navy);font-size:15px;">看真實照片認繪本角色（不計時、無扣分）</strong>
+        <button type="button" class="modal-close" onclick="toggleQuizMode(false)">返回圖鑑速查</button>
+      </div>
+      <img class="quiz-photo" id="quiz-photo" alt="題目照片">
+      <div class="quiz-clue" id="quiz-clue"></div>
+      <div class="quiz-opts" id="quiz-opts"></div>
+      <div class="quiz-feedback" id="quiz-feedback"></div>
+      <button type="button" class="quiz-next" onclick="nextQuizQuestion()">下一題 &rarr;</button>
+    </section>
+
+    <div id="catalog-section">
+      <div class="status-line">
+        <span id="result-count">顯示 30 / 30 種</span>
+        <span>點英文名聽發音｜點「▶ 看書裡畫面」頁內回看官方授權朗讀片段</span>
+      </div>
+      <main id="catalog-container" class="cards-grid"></main>
+    </div>
+
+    <details class="credits-details">
+      <summary>真實生態攝影來源與開放授權標註（Wikimedia Commons，共 30 幅）</summary>
+      <p>本圖鑑專為親子逛展實地對照設計，真實物種生態照均取自 Wikimedia Commons 開放授權或公眾領域圖庫；頁內影片預覽採用 BBC CBeebies 官方頻道公開開放嵌入之 YouTube 播放器（零本地擷取原書插圖）：(1) Skate (Miss Skate)（鰩魚）— Robert Mintern, File:Amblyraja hyperborea1.jpg (Public domain)；(2) Tiddler (Stickleback)（小魚（代表：三刺魚））— Lorenz Seebauer, File:Dreistachliger Stichling unterwasser.jpg (CC BY-SA 4.0)；(3) John Dory (Little Johnny Dory)（多利魚／海魴）— de:Benutzer:Kleines.Opossum, File:Zeus.faber.jpg (CC BY-SA 3.0)；(4) Rabbitfish（藍子魚（臭肚／象魚））— Leonard Low from Australia, File:Siganus vulpinus 1 edit.jpg (CC BY 2.0)；(5) Redfin (European Perch)（紅鰭歐鱸（河鱸））— Vassil, File:Perca fluviatilis Aquarium Liège 30012016 1.jpg (CC0)；(6) Dragonfish（巨口魚（深海龍魚））— Wikimedia Commons contributor, File:Astronesthes niger.jpg (Public domain)；(7) Dab（黃蓋鰈（比目魚））— Hans Hillewaert, File:Limanda limanda.jpg (CC BY-SA 4.0)；(8) Spiderfish (Tripodfish)（蜘蛛魚（三腳架魚））— NOAA Okeanos Explorer Program, INDEX-SATAL 2010, NOAA/OER, File:Tripod fish1.jpg (Public domain)；(9) Sunfish (Ocean Sunfish)（翻車魚（曼波魚））— Per-Ola Norman, File:Sunfish2.jpg (Public domain)；(10) Devilfish (Giant Manta Ray)（鬼蝠魟（魔鬼魚））— jon hanson from london, UK, File:Manta birostris-Thailand4.jpg (CC BY-SA 2.0)；(11) Dace（雅羅魚）— Alexander Suvorov, File:Leuciscus leuciscus.jpg (Public domain)；(12) Leopardfish（豹紋魚（代表：斑尾小花鱂／豹紋礁魚））— Andrew Bogott, File:Micropoecilia picta males.png (CC BY-SA 4.0)；(13) Leaf Fish（葉魚（三棘帶鮋／葉鮋））— Chika Watanabe from Los Altos, USA, File:Taenianotus triacanthus.jpg (CC BY 2.0)；(14) Butterfish（奶油魚（代表：銀鯧／白鯧））— Nithin bolar k, File:White Pomfret.JPG (CC BY-SA 4.0)；(15) Blue (Regal Blue Tang)（藍魚（代表：藍倒吊））— DerHans04, File:Paletten-Doktorfisch Münster.JPG (CC BY-SA 3.0)；(16) Seahorse（海馬）— Mikolaj.zajac, File:Seahorse.jpg (Public domain)；(17) Ray (Blue-spotted Ribbontail Ray)（魟魚（藍點魟））— Wikimedia Commons contributor, File:Blue spotted stingray.jpg (Public domain)；(18) Dolphin（海豚（瓶鼻海豚））— Aude Steiner, File:Tursiops aduncus, Port River, Adelaide, Australia - 2003.jpg (CC BY-SA 1.0)；(19) Crab（螃蟹）— Hans Hillewaert, File:Carcinus maenas.jpg (CC BY-SA 4.0)；(20) Squid（魷魚（槍烏賊））— Verany, File:Loligo vulgaris2.jpg (Public domain)；(21) Turtle (Green Sea Turtle)（海龜（綠蠵龜））— Brocken Inaglory, File:Hawaii turtle 2.JPG (CC BY-SA 3.0)；(22) Plaice（歐洲鰈）— Hans Hillewaert, File:Pleuronectes platessa.jpg (CC BY-SA 4.0)；(23) Starfish（海星）— Hans Hillewaert, File:Asterias rubens.jpg (CC BY-SA 4.0)；(24) Seal (Harbour Seal)（海豹（港海豹））— Matthews, Sue, File:Harbour seal.jpg (Public domain)；(25) Lobster（龍蝦（螯龍蝦））— Georges Jansoone (JoJan), File:Monaco.Musée océanographique089.jpg (CC BY 3.0)；(26) Eel（鰻魚）— GerardM, File:Anguilla anguilla.jpg (CC BY-SA 3.0)；(30) Herring（鯡魚（大西洋鯡））— User Kils on de.wikipedia, File:Herringadultkils.jpg (CC BY-SA 3.0)；(29) Whale (Humpback Whale)（鯨魚（座頭鯨／大翅鯨））— Wikimedia Commons contributor, File:Humpback Whale underwater shot.jpg (Public domain)；(28) Shrimp（蝦子）— Wikimedia Commons contributor, File:Penaeus vannamei 01.jpg (Public domain)；(27) Anchovies（鯷魚（成群魚球））— Wikimedia Commons contributor, File:Anchovy closeup.jpg (Public domain)。</p>
+    </details>
+
+    <footer class="site-footer">
+      <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
+      <div>你的逛展打勾紀錄僅存於本機瀏覽器，不回傳任何個人資料｜<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>｜更新：2026-12-28</div>
+      <div style="font-size:12px; opacity:0.8;">本網站使用 Google Analytics 匿名瀏覽統計，以協助改善內容。</div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="photo-modal" onclick="closePhotoModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h2 class="modal-title" id="modal-title">放大檢視</h2>
+        <button type="button" class="modal-close" onclick="closePhotoModal()">關閉</button>
+      </div>
+      <img class="modal-img" id="modal-img" src="" alt="">
+      <div id="modal-body"></div>
+      <div class="modal-credit" id="modal-credit"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="yt-modal" onclick="closeYtModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h2 class="modal-title" id="yt-modal-title">官方朗讀影片定點畫面</h2>
+        <button type="button" class="modal-close" onclick="closeYtModal()">關閉視窗</button>
+      </div>
+      <div class="yt-frame-wrap" id="yt-frame-wrap"></div>
+      <div id="yt-modal-note" style="font-size:13.5px;line-height:1.5;background:#FFFDF8;border:1px solid #EEDCC4;border-radius:8px;padding:8px 10px;margin-bottom:8px;"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--color-muted);">
+        <span>來源：BBC CBeebies 官方授權公開頻道（YouTube 官方內嵌串流）</span>
+        <a id="yt-fallback-link" href="#" target="_blank" rel="noopener noreferrer" style="color:var(--brand-amber);font-weight:800;text-decoration:none;">於 YouTube App 開啟此秒數 &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var SPECIES = [{"num": 1, "id": "skate", "en": "Skate (Miss Skate)", "speak_en": "skate", "zh": "鰩魚", "aliases": "Miss Skate 鰩魚老師 北極鰩 美人魚錢包 卵鞘", "ipa": "/skeɪt/ (n.)", "zone": "benthic", "role_cat": "class", "pron_note": "英式校園點名說 call the register（美式說 take attendance / call roll）。", "quick_id": "外型像魟魚，但鰩魚「尾巴較粗短、尾端有小背鰭、通常無毒刺」，且為卵生（四角形深色卵鞘俗稱美人魚錢包）！", "tw_venue": "屏東海生館與潮境智能海洋館常於特展小缸展示底棲鰩科，以及透明孵育中、能看見小魚擺動的「美人魚錢包」卵鞘。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院臺灣魚類資料庫", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "老師｜每日九點點名", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書裡的 Miss Skate 戴著小眼鏡、「直立」拿著點名簿；真魚其實終生平貼在海底沙地，眼睛在背上、嘴巴和鼻孔在肚子下面（看起來像微笑臉）！", "story_note": "每天早上九點準時點名的鰩魚老師，總是耐心聽 Tiddler 編出各種遲到藉口。", "yt_id": "NKsZR-sNuUI", "yt_start": 66, "yt_end": 82, "yt_label": "01:06", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Amblyraja hyperborea", "img": "01_skate.webp", "commons_file": "Amblyraja hyperborea1.jpg", "artist": "Robert Mintern", "license": "Public domain", "img_src": "./assets/aquarium/01_skate.webp"}, {"num": 2, "id": "tiddler", "en": "Tiddler (Stickleback)", "speak_en": "tiddler", "zh": "小魚（代表：三刺魚）", "aliases": "刺背魚 minnow 小不點 溪魚 主角", "ipa": "/ˈtɪd.lər/ (n.)", "zone": "freshwater", "role_cat": "class", "pron_note": "英式口語泛稱小孩在溪邊撈的迷你小魚，也常作對幼童的暱稱「小不點」。", "quick_id": "體長僅 3–6 公分、披著樸素銀灰鱗片（grey scales），背鰭前方有 3 根可豎起防禦的小硬刺。", "tw_venue": "三刺魚分布於溫帶溪流（日本水族館淡水區常見）；在台灣可於屏東海生館「台灣水域館溪流區」觀察身形相似的銀灰小型原生溪魚。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "主角｜每日遲到說故事", "phonics_tag": "[t] told tall tales", "book_vs_real": "繪本畫法破梗：書裡刻意把 Tiddler 畫成全身灰撲撲、大眼睛的迷你小魚，對比五顏六色的同學，凸顯「外貌不起眼卻擁有最大想像力」。", "story_note": "週三因邊游邊想故事被漁網撈走，最後循著自己傳出去的故事找到回家的路。", "yt_id": "NKsZR-sNuUI", "yt_start": 35, "yt_end": 55, "yt_label": "00:35", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Gasterosteus aculeatus", "img": "02_tiddler.webp", "commons_file": "Dreistachliger Stichling unterwasser.jpg", "artist": "Lorenz Seebauer", "license": "CC BY-SA 4.0", "img_src": "./assets/aquarium/02_tiddler.webp"}, {"num": 3, "id": "john_dory", "en": "John Dory (Little Johnny Dory)", "speak_en": "John Dory", "zh": "多利魚／海魴", "aliases": "小強尼多利 日本的鯛 魴魚 聖彼得指紋 黑斑", "ipa": "/ˌdʒɒn ˈdɔː.ri/ (n.)", "zone": "pelagic", "role_cat": "class", "pron_note": "注意：牠不是《海底總動員》藍色的 Dory（藍倒吊），而是銀灰扁平的海魴（John Dory）！", "quick_id": "高扁卵圓形魚身、背鰭有飄逸長絲，身體正中央有一顆醒目的「金邊大黑圓斑」（歐洲傳說為聖彼得的指紋）。", "tw_venue": "台灣正式魚名為「日本的鯛」，中深海有野生分布但對水壓敏感，台灣海生館極少見活體（日本沼津港深海水族館有展示）。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：日本的鯛）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 1｜每日登場摯友", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：繪者超考究！書裡小強尼多利肚子側面真的畫了一顆「明顯的黑圓點」與刺刺的背鰭，跟真魚的「聖彼得指紋」一模一樣！", "story_note": "全班唯一真心喜歡 Tiddler 故事的好友，每天把故事講給奶奶聽，意外救了迷路的 Tiddler。", "yt_id": "NKsZR-sNuUI", "yt_start": 69, "yt_end": 85, "yt_label": "01:09", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Zeus faber", "img": "03_john_dory.webp", "commons_file": "Zeus.faber.jpg", "artist": "de:Benutzer:Kleines.Opossum", "license": "CC BY-SA 3.0", "img_src": "./assets/aquarium/03_john_dory.webp"}, {"num": 4, "id": "rabbitfish", "en": "Rabbitfish", "speak_en": "rabbitfish", "zh": "藍子魚（臭肚／象魚）", "aliases": "狐面藍子魚 狐狸魚 珊瑚礁 兔耳朵", "ipa": "/ˈræb.ɪt.fɪʃ/ (n.)", "zone": "reef", "role_cat": "class", "pron_note": "", "quick_id": "吻部尖巧像小兔子嘴，專門啃食礁石藻類；照片為亮黃黑白紋「狐面藍子魚」，台灣海岸常見灰褐色近親「臭肚魚」（背鰭刺有毒）。", "tw_venue": "活體超好找！屏東海生館（珊瑚王國館）、桃園 Xpark、澎湖水族館、潮境智能海洋館與野柳皆極常見。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：藍子魚）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 2｜週一點名", "phonics_tag": "[r] Rabbitfish & Redfin", "book_vs_real": "繪本畫法破梗：最容易認不出來的第一名！繪者照字面搞笑幫牠畫了一對「長長的兔耳朵」；真魚當然沒耳朵，是因圓鈍小嘴啃海藻像兔子而得名！", "story_note": "週一早點名答「有」的乖學生，與 Redfin 組成 [r] 頭韻拍檔。", "yt_id": "NKsZR-sNuUI", "yt_start": 73, "yt_end": 90, "yt_label": "01:13", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Siganus vulpinus", "img": "04_rabbitfish.webp", "commons_file": "Siganus vulpinus 1 edit.jpg", "artist": "Leonard Low from Australia", "license": "CC BY 2.0", "img_src": "./assets/aquarium/04_rabbitfish.webp"}, {"num": 5, "id": "redfin", "en": "Redfin (European Perch)", "speak_en": "redfin", "zh": "紅鰭歐鱸（河鱸）", "aliases": "歐洲河鱸 淡水魚 虎斑 紅魚鰭", "ipa": "/ˈred.fɪn/ (n.)", "zone": "freshwater", "role_cat": "class", "pron_note": "", "quick_id": "橄欖綠魚身配 5–8 條深色垂直虎斑紋，腹鰭、臀鰭與尾鰭呈鮮豔橘紅色（因此暱稱 Redfin）。", "tw_venue": "歐洲與北亞著名淡水魚，真實世界不住在海裡！台灣海生館一般未展示，是書中跨界來海底上學的淡水客串生。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 3｜週一點名（淡水客串）", "phonics_tag": "[r] Rabbitfish & Redfin", "book_vs_real": "繪本畫法破梗：書裡畫成銀灰色魚身配「鮮紅色魚鰭」，抓對了 Red-fin（紅鰭）的最大招牌特徵！", "story_note": "週一點名緊接在 Rabbitfish 後面答到，聽完沉船美人魚故事後直搖頭說不信。", "yt_id": "NKsZR-sNuUI", "yt_start": 75, "yt_end": 92, "yt_label": "01:15", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Perca fluviatilis", "img": "05_redfin.webp", "commons_file": "Perca fluviatilis Aquarium Liège 30012016 1.jpg", "artist": "Vassil", "license": "CC0", "img_src": "./assets/aquarium/05_redfin.webp"}, {"num": 6, "id": "dragonfish", "en": "Dragonfish", "speak_en": "dragonfish", "zh": "巨口魚（深海龍魚）", "aliases": "生物發光 深海魚 長牙 發光觸鬚 恐龍魚", "ipa": "/ˈdræɡ.ən.fɪʃ/ (n.)", "zone": "benthic", "role_cat": "class", "pron_note": "", "quick_id": "漆黑細長魚身、滿口透明針狀長牙，下巴有一根會「生物發光（Bioluminescence）」的誘餌鬚，在漆黑深海吸引獵物。", "tw_venue": "深海高壓魚類，全球水族館無活體；可於屏東海生館（世界水域館深海區）或基隆海科館深海廳觀看深海發光魚模型與標本。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：巨口魚）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 4｜週一反駁組", "phonics_tag": "[d] Dragonfish & Dab", "book_vs_real": "繪本畫法破梗：繪者照字面 Dragon（噴火龍）畫成一隻「長著綠色恐龍頭與背刺的卡通龍魚」！真實深海巨口魚其實全身漆黑細長；另外近海珊瑚礁還有一種像小飛龍趴沙地的「海蛾魚（Sea Moth / Dragonfish）」。", "story_note": "週一與 Dab 組成 [d] 頭韻大聲反駁 Tiddler 的沉船寶箱故事。", "yt_id": "NKsZR-sNuUI", "yt_start": 94, "yt_end": 106, "yt_label": "01:34", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Astronesthes niger", "img": "06_dragonfish.webp", "commons_file": "Astronesthes niger.jpg", "artist": "Wikimedia Commons contributor", "license": "Public domain", "img_src": "./assets/aquarium/06_dragonfish.webp"}, {"num": 7, "id": "dab", "en": "Dab", "speak_en": "dab", "zh": "黃蓋鰈（比目魚）", "aliases": "比目魚 扁平 沙地 偽裝 右眼", "ipa": "/dæb/ (n.)", "zone": "benthic", "role_cat": "class", "pron_note": "單音節 CVC 短母音字 d-a-b，很適合讓孩子練習自然拼讀。", "quick_id": "比目魚家族成員，兩隻眼睛都長在身體「右側」，平貼海底沙地偽裝；胸鰭上方的側線有一個明顯半圓形彎曲。", "tw_venue": "屏東海生館、Xpark、野柳與澎湖的「底棲沙地缸」常有比目魚／鰈魚埋在沙裡，只露出一對凸眼睛考驗眼力！", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 5｜週一反駁組", "phonics_tag": "[d] Dragonfish & Dab", "book_vs_real": "繪本畫法破梗：書裡畫成棕褐色扁扁圓圓、兩顆眼睛擠在同一側的比目魚，外型與真魚相當接近！", "story_note": "週一與 Dragonfish 一起吐槽：「他才沒有被鎖進寶箱呢！」", "yt_id": "NKsZR-sNuUI", "yt_start": 94, "yt_end": 106, "yt_label": "01:34", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Limanda limanda", "img": "07_dab.webp", "commons_file": "Limanda limanda.jpg", "artist": "Hans Hillewaert", "license": "CC BY-SA 4.0", "img_src": "./assets/aquarium/07_dab.webp"}, {"num": 8, "id": "spiderfish", "en": "Spiderfish (Tripodfish)", "speak_en": "spiderfish", "zh": "蜘蛛魚（三腳架魚）", "aliases": "三腳架魚 tripod fish 站在海底 深海", "ipa": "/ˈspaɪ.də.fɪʃ/ (n.)", "zone": "benthic", "role_cat": "class", "pron_note": "字首含 [sp-] 子音群（blend），唸的時候兩個音緊黏滑過。", "quick_id": "腹鰭與尾鰭下葉演化出 3 根超長硬鰭條，像相機三腳架一樣直接「站在海底沙地上」迎著水流捕食小型甲殼類！", "tw_venue": "棲息於上千公尺深海，全球水族館皆無活體；可於屏東海生館深海展區透過深海探測影像與模型認識牠。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：爐眼魚）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 6｜週二點名", "phonics_tag": "[s] Spiderfish & Sunfish", "book_vs_real": "繪本畫法破梗：繪者照字面 Spider 畫成「長了八隻蜘蛛細腳的圓圓小魚」！真魚沒有八隻腳，而是用「3 根超長硬魚鰭」像三腳架站在海底！", "story_note": "週二早上點名與 Sunfish 組成 [s] 頭韻拍檔。", "yt_id": "NKsZR-sNuUI", "yt_start": 115, "yt_end": 130, "yt_label": "01:55", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Bathypterois sp.", "img": "08_spiderfish.webp", "commons_file": "Tripod fish1.jpg", "artist": "NOAA Okeanos Explorer Program, INDEX-SATAL 2010, NOAA/OER", "license": "Public domain", "img_src": "./assets/aquarium/08_spiderfish.webp"}, {"num": 9, "id": "sunfish", "en": "Sunfish (Ocean Sunfish)", "speak_en": "sunfish", "zh": "翻車魚（曼波魚）", "aliases": "曼波魚 mola 大魚頭 沒有尾巴 花蓮 太陽魚", "ipa": "/ˈsʌn.fɪʃ/ (n.)", "zone": "pelagic", "role_cat": "class", "pron_note": "", "quick_id": "外型像只有一顆巨大魚頭卻沒有尾巴！靠上下兩片高聳背鰭與臀鰭左右划水，常平躺海面做日光浴除寄生蟲（故名 Sunfish）。", "tw_venue": "花蓮熟知的曼波魚！因皮膚脆弱且易撞傷玻璃，台灣海生館目前無活體（多看等比例模型或標本；日本茨城大洗水族館以活體展示聞名）。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：翻車魨）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 7｜週二點名", "phonics_tag": "[s] Spiderfish & Sunfish", "book_vs_real": "繪本畫法破梗：反差超大！繪者把牠畫成一顆「金黃色、周圍一圈太陽火焰光芒的小圓魚」；真實翻車魚其實是銀灰色巨無霸，因為愛躺海面曬太陽才叫 Sunfish！", "story_note": "週二點名答到，聽完大魷魚與海龜救援的故事後覺得純屬胡扯。", "yt_id": "NKsZR-sNuUI", "yt_start": 116, "yt_end": 131, "yt_label": "01:56", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Mola mola", "img": "09_sunfish.webp", "commons_file": "Sunfish2.jpg", "artist": "Per-Ola Norman", "license": "Public domain", "img_src": "./assets/aquarium/09_sunfish.webp"}, {"num": 10, "id": "devilfish", "en": "Devilfish (Giant Manta Ray)", "speak_en": "devilfish", "zh": "鬼蝠魟（魔鬼魚）", "aliases": "蝠魟 manta 大洋池 頭鰭 惡魔角", "ipa": "/ˈdev.əl.fɪʃ/ (n.)", "zone": "pelagic", "role_cat": "class", "pron_note": "", "quick_id": "體型最大的魟魚！嘴巴兩側有一對像小惡魔角的「頭鰭」（用來把浮游生物導進嘴裡），舊稱魔鬼魚，其實性情極溫馴。", "tw_venue": "大洋池人氣王近親！屏東海生館與桃園 Xpark 大洋池皆能看到同屬蝠魟／燕魟家族的燕魟、叉頭燕魟（牛鼻魟）成群在頭頂滑翔。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：鬼蝠魟）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 8｜週二反駁組", "phonics_tag": "[d] Devilfish & Dace", "book_vs_real": "繪本畫法破梗：繪者照字面 Devil 畫成「通體鮮紅、頭頂長兩支小惡魔彎角的紅魚」！真魚是黑白大翅膀，但頭前面真的有兩片像惡魔角的頭鰭喔！", "story_note": "週二與淡水客串同學 Dace 組成第二組 [d] 頭韻反駁拍檔。", "yt_id": "NKsZR-sNuUI", "yt_start": 138, "yt_end": 150, "yt_label": "02:18", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Mobula birostris", "img": "10_devilfish.webp", "commons_file": "Manta birostris-Thailand4.jpg", "artist": "jon hanson from london, UK", "license": "CC BY-SA 2.0", "img_src": "./assets/aquarium/10_devilfish.webp"}, {"num": 11, "id": "dace", "en": "Dace", "speak_en": "dace", "zh": "雅羅魚", "aliases": "淡水魚 溪哥 鯉科 plaice", "ipa": "/deɪs/ (n.)", "zone": "freshwater", "role_cat": "class", "pron_note": "與歐洲鰈 plaice /pleɪs/ 押 [-eɪs] 尾韻；影片自動字幕曾誤聽成 dais。", "quick_id": "銀白色修長流線溪流魚、尾鰭深分叉，外型與台灣溪流常見的「溪哥／苦花（鯉科溪魚）」非常神似。", "tw_venue": "歐洲清澈溪流淡水魚，真實世界不住在海裡！可在屏東海生館「台灣水域館溪流區」觀察外型相似的台灣原生鯉科溪魚。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 9｜週二反駁組（淡水客串）", "phonics_tag": "[d] Devilfish & Dace", "book_vs_real": "繪本畫法破梗：書裡是一隻標準修長的銀色小魚，與真魚外型一致；亮點是牠本來住淡水河，為了跟 Devilfish 與 plaice 押韻特別游來海裡上課！", "story_note": "週二吐槽 Tiddler：「哪有什麼大魷魚，真是胡扯！」", "yt_id": "NKsZR-sNuUI", "yt_start": 138, "yt_end": 150, "yt_label": "02:18", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Leuciscus leuciscus", "img": "11_dace.webp", "commons_file": "Leuciscus leuciscus.jpg", "artist": "Alexander Suvorov", "license": "Public domain", "img_src": "./assets/aquarium/11_dace.webp"}, {"num": 12, "id": "leopardfish", "en": "Leopardfish", "speak_en": "leopardfish", "zh": "豹紋魚（代表：斑尾小花鱂／豹紋礁魚）", "aliases": "豹紋 斑點 老鼠斑 駝背鱸 花豹蝦虎", "ipa": "/ˈlep.əd.fɪʃ/ (n.)", "zone": "reef", "role_cat": "class", "pron_note": "注意 leopard 中間的 o 不發音，唸作 /ˈlep.əd/（英）或 /ˈlep.ɚd/（美）。", "quick_id": "英文泛稱帶豹紋斑點的魚類；逛珊瑚礁缸時，最適合帶孩子找找滿身深色豹紋圓斑的「老鼠斑（駝背鱸）」或「花豹蝦虎」！", "tw_venue": "屏東海生館、澎湖水族館與野柳海洋世界礁岩區常見滿身豹紋斑點的老鼠斑、豹紋石斑或花豹蝦虎活體。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：駝背鱸）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 10｜週三點名", "phonics_tag": "[l] Leopardfish & Leaf Fish", "book_vs_real": "繪本畫法破梗：書裡畫成亮黃底色配一顆顆黑色花豹斑點（甚至有點像貓咪鬍鬚臉）的可愛斑點魚！", "story_note": "週三早上準時出席、與 Leaf Fish 組成 [l] 頭韻，卻等不到被漁船撈走的 Tiddler。", "yt_id": "NKsZR-sNuUI", "yt_start": 173, "yt_end": 192, "yt_label": "02:53", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Micropoecilia picta", "img": "12_leopardfish.webp", "commons_file": "Micropoecilia picta males.png", "artist": "Andrew Bogott", "license": "CC BY-SA 4.0", "img_src": "./assets/aquarium/12_leopardfish.webp"}, {"num": 13, "id": "leaf_fish", "en": "Leaf Fish", "speak_en": "leaf fish", "zh": "葉魚（三棘帶鮋／葉鮋）", "aliases": "枯葉魚 擬態 偽裝 葉海龍", "ipa": "/ˈliːf ˌfɪʃ/ (n.)", "zone": "reef", "role_cat": "class", "pron_note": "", "quick_id": "海底偽裝大師！身體扁薄如一片枯葉，不僅有黃綠、褐或粉紅體色，還會隨水流左右輕晃模仿落葉漂動。", "tw_venue": "屏東海生館、野柳海洋世界與潮境智能海洋館的「擬態／偽裝生物特展小缸」常展示海水葉鮋或淡水南美枯葉魚。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：三棘帶鮋）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 11｜週三點名", "phonics_tag": "[l] Leopardfish & Leaf Fish", "book_vs_real": "繪本畫法破梗：書裡直接畫成一片帶有葉脈紋路的「翠綠色樹葉魚」；真實的葉鮋／枯葉魚還真的長得像一片有葉脈的枯葉，擬態相似度 95%！", "story_note": "週三早點名有到，下午三點半看到 Tiddler 趕回教室時仍不信他真被漁網撈走。", "yt_id": "NKsZR-sNuUI", "yt_start": 175, "yt_end": 195, "yt_label": "02:55", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Taenianotus triacanthus", "img": "13_leaf_fish.webp", "commons_file": "Taenianotus triacanthus.jpg", "artist": "Chika Watanabe from Los Altos, USA", "license": "CC BY 2.0", "img_src": "./assets/aquarium/13_leaf_fish.webp"}, {"num": 14, "id": "butterfish", "en": "Butterfish", "speak_en": "butterfish", "zh": "奶油魚（代表：銀鯧／白鯧）", "aliases": "白鯧 金鯧 鯧魚 錦䲁 銀色扁平", "ipa": "/ˈbʌt.ə.fɪʃ/ (n.)", "zone": "reef", "role_cat": "class", "pron_note": "", "quick_id": "身體側扁呈菱形如銀色小圓盤、尾鰭深叉；因體表滑溜且油脂細緻如奶油，英語常將鯧魚類稱為 Butterfish。", "tw_venue": "台灣年菜最熟悉的白鯧／金鯧近親！桃園 Xpark「福爾摩沙」大水槽與屏東海生館洄游缸常可見成群銀色鯧鰺游動。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：銀鯧）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 12｜週三收尾", "phonics_tag": "[b] Butterfish & Blue", "book_vs_real": "繪本畫法破梗：書裡為了呼應 Butter（奶油），塗成柔和奶油黃色扁魚；真魚（銀鯧）其實是閃閃發亮的銀白色！", "story_note": "週三下午放學前與 Blue 組成 [b] 頭韻，一口咬定 Tiddler 的真實逃生記只是瞎掰。", "yt_id": "NKsZR-sNuUI", "yt_start": 295, "yt_end": 315, "yt_label": "04:55", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Pampus argenteus", "img": "14_butterfish.webp", "commons_file": "White Pomfret.JPG", "artist": "Nithin bolar k", "license": "CC BY-SA 4.0", "img_src": "./assets/aquarium/14_butterfish.webp"}, {"num": 15, "id": "blue", "en": "Blue (Regal Blue Tang)", "speak_en": "blue", "zh": "藍魚（代表：藍倒吊）", "aliases": "擬刺尾鯛 海底總動員 Dory 寶藍色 珊瑚礁", "ipa": "/bluː/ (n.)", "zone": "reef", "role_cat": "class", "pron_note": "全書最後與結尾大字 YOU 押 [-uː] 尾韻！", "quick_id": "鮮亮寶藍色身體、黑色調色盤紋路配亮黃色三角尾鰭（這隻才是《海底總動員》失憶小藍魚 Dory 的真實魚種「藍倒吊」）。", "tw_venue": "100% 必看活體！屏東海生館、Xpark、野柳、澎湖水族館與潮境的珊瑚礁熱帶魚缸幾乎每一館都有牠！", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：擬刺尾鯛）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "同學 13｜週三收尾", "phonics_tag": "[b] Butterfish & Blue", "book_vs_real": "繪本畫法破梗：書裡是一隻圓圓的水藍色小魚，作者特意取名 Blue 來配 Butterfish 的 [b] 頭韻並與全書最後一字 YOU 押韻。", "story_note": "在故事結尾登場吐槽，卻不知道小強尼多利把故事傳給了作家寫成繪本！", "yt_id": "NKsZR-sNuUI", "yt_start": 295, "yt_end": 325, "yt_label": "04:55", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Paracanthurus hepatus", "img": "15_blue.webp", "commons_file": "Paletten-Doktorfisch Münster.JPG", "artist": "DerHans04", "license": "CC BY-SA 3.0", "img_src": "./assets/aquarium/15_blue.webp"}, {"num": 16, "id": "seahorse", "en": "Seahorse", "speak_en": "seahorse", "zh": "海馬", "aliases": "海草 育兒袋 爸爸懷孕 直立游泳", "ipa": "/ˈsiː.hɔːs/ (n.)", "zone": "reef", "role_cat": "story", "pron_note": "", "quick_id": "馬頭造型、直立游泳，用捲曲尾巴勾住海草或珊瑚枝固定身體，而且是由「海馬爸爸」腹部的育兒袋孵育寶寶！", "tw_venue": "屏東海生館、桃園 Xpark、澎湖水族館（海馬特區）、野柳與潮境皆設有專屬小型海草缸展示活體。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：海馬）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "Unit 1｜日常遲到藉口", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書裡的海馬造型跟真實海馬幾乎一模一樣，只是 Tiddler 誇張地像騎馬一樣抓著牠背上奔馳！", "story_note": "Tiddler 平日上學遲到的吹牛藉口：「我剛剛騎在海馬上（riding on a seahorse）！」", "yt_id": "NKsZR-sNuUI", "yt_start": 46, "yt_end": 62, "yt_label": "00:46", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Hippocampus sp.", "img": "16_seahorse.webp", "commons_file": "Seahorse.jpg", "artist": "Mikolaj.zajac", "license": "Public domain", "img_src": "./assets/aquarium/16_seahorse.webp"}, {"num": 17, "id": "ray", "en": "Ray (Blue-spotted Ribbontail Ray)", "speak_en": "ray", "zh": "魟魚（藍點魟）", "aliases": "土魟 燕魟 毒刺 翅膀 飛翔 海底隧道", "ipa": "/reɪ/ (n.)", "zone": "pelagic", "role_cat": "story", "pron_note": "與 day 押長母音 [-eɪ] 尾韻，共讀時可張開雙臂模仿魟魚滑翔。", "quick_id": "寬大圓盤胸鰭像鳥翅一樣上下波浪拍動，尾巴「細長如鞭且常帶防禦毒刺」（可與粗短尾巴的鰩魚老師對照！），藍點魟背上有亮藍色圓斑。", "tw_venue": "各大海生館海底隧道與大洋池必看明星！屏東海生館、Xpark、澎湖、野柳與潮境皆有藍點魟、燕魟或黑白魟活體。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：藍斑條尾魟）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "Unit 1｜日常遲到藉口", "phonics_tag": "[-eɪ] ray / day", "book_vs_real": "繪本畫法破梗：書裡畫出寬大菱形胸鰭與細長鞭尾，拍動胸鰭時真的就像在海裡飛翔（flying with a ray）！", "story_note": "Tiddler 吹牛說自己遲到是因為「跟魟魚一起飛翔」。", "yt_id": "NKsZR-sNuUI", "yt_start": 48, "yt_end": 64, "yt_label": "00:48", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Taeniura lymma", "img": "17_ray.webp", "commons_file": "Blue spotted stingray.jpg", "artist": "Wikimedia Commons contributor", "license": "Public domain", "img_src": "./assets/aquarium/17_ray.webp"}, {"num": 18, "id": "dolphin", "en": "Dolphin", "speak_en": "dolphin", "zh": "海豚（瓶鼻海豚）", "aliases": "鯨豚 氣孔 哺乳類 水平尾鰭", "ipa": "/ˈdɒl.fɪn/ (n.)", "zone": "pelagic", "role_cat": "story", "pron_note": "字母 ph 發 /f/ 的音。", "quick_id": "流線灰色身軀與上揚微笑嘴型，頭頂有氣孔需浮出水面換氣；注意牠的尾鰭是「水平上下拍水」（魚類則是垂直左右擺尾）！", "tw_venue": "花蓮遠雄海洋公園、野柳海洋世界有瓶鼻海豚；屏東海生館（世界水域館）以等比例模型展示鯨豚（活體海洋哺乳類明星為小白鯨）。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "Unit 1｜日常遲到藉口", "phonics_tag": "[d] diving with a dolphin", "book_vs_real": "繪本畫法破梗：書裡流線灰藍色的微笑海豚與真實瓶鼻海豚特徵完全吻合，躍出水面弧度超好認。", "story_note": "Tiddler 吹牛藉口三連發壓軸：「我剛剛跟海豚一起潛水！」", "yt_id": "NKsZR-sNuUI", "yt_start": 50, "yt_end": 65, "yt_label": "00:50", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}, {"book_id": "JD_The_Snail_And_The_Whale", "book_short": "Snail & Whale", "role_badge": "大海旅途伴游夥伴", "phonics_tag": "", "book_vs_real": "同為 Axel Scheffler 繪製，在《The Snail and the Whale》陽光大海跨頁中伴隨座頭鯨一起跳躍。", "story_note": "小海螺坐在大鯨魚尾巴上環遊世界時遇見的海洋夥伴。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Snail and the Whale（小海螺和大鯨魚）", "book_live_url": ""}], "sci_name": "Tursiops aduncus", "img": "18_dolphin.webp", "commons_file": "Tursiops aduncus, Port River, Adelaide, Australia - 2003.jpg", "artist": "Aude Steiner", "license": "CC BY-SA 1.0", "img_src": "./assets/aquarium/18_dolphin.webp"}, {"num": 19, "id": "crab", "en": "Crab", "speak_en": "crab", "zh": "螃蟹", "aliases": "普通濱蟹 甲殼類 大螯 橫著走 潮間帶", "ipa": "/kræb/ (n.)", "zone": "reef", "role_cat": "story", "pron_note": "", "quick_id": "堅硬甲殼、一對大螯加上八隻步足（十足目甲殼動物），遇到威脅會高舉雙螯橫向移動。", "tw_venue": "屏東海生館（台灣水域館潮間帶）、野柳、澎湖與潮境的海岸礁岩缸皆能近距離觀察各式螃蟹活體。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "Unit 2｜週一傳話夥伴", "phonics_tag": "[cr-] crab", "book_vs_real": "繪本畫法破梗：書裡是鮮橘紅色舉著兩隻大螯的圓殼螃蟹，與真實濱蟹／礁岩蟹外型一眼就能連起來。", "story_note": "週一強尼奶奶聽完「沉船寶箱與美人魚」故事後，第一個轉述的對象就是螃蟹！", "yt_id": "NKsZR-sNuUI", "yt_start": 102, "yt_end": 115, "yt_label": "01:42", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}, {"book_id": "JD_The_Snail_And_The_Whale", "book_short": "Snail & Whale", "role_badge": "海岸礁石與沙灘小配角", "phonics_tag": "", "book_vs_real": "在《The Snail and the Whale》海岸岩石與擱淺海灣插畫細節中登場。", "story_note": "見證大鯨魚擱淺在海灣沙灘、小海螺出發求救的海岸生物。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Snail and the Whale（小海螺和大鯨魚）", "book_live_url": ""}], "sci_name": "Carcinus maenas", "img": "19_crab.webp", "commons_file": "Carcinus maenas.jpg", "artist": "Hans Hillewaert", "license": "CC BY-SA 4.0", "img_src": "./assets/aquarium/19_crab.webp"}, {"num": 20, "id": "squid", "en": "Squid", "speak_en": "squid", "zh": "魷魚（槍烏賊）", "aliases": "軟絲 花枝 烏賊 章魚 十隻腳 觸腕", "ipa": "/skwɪd/ (n.)", "zone": "benthic", "role_cat": "story", "pron_note": "字首 [skw-] 子音群，與經典啞劇互動句 Oh, yes, he DID! 押尾韻。", "quick_id": "共有 10 隻腕足（8 隻短腕＋2 隻長觸腕抓獵物），身體細長如火箭筒、尾端兩側有三角形肉鰭（圓胖整圈裙擺的是花枝／烏賊；8 隻腳的是章魚）。", "tw_venue": "桃園 Xpark、屏東海生館與潮境常展示同屬十腕總目的萊氏擬烏賊（軟絲）或虎斑烏賊（花枝）活體與晶瑩卵串。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "Unit 3｜週二遲到藉口", "phonics_tag": "[-ɪd] squid / did", "book_vs_real": "繪本畫法破梗：書裡畫成紫紅色、尖尖火箭頭配超長吸盤觸腕的大海怪模樣，抓住了「火箭筒身體＋長觸腕」的真實特徵！", "story_note": "週二 Tiddler 宣稱自己被大魷魚抓住（captured by a squid），扭動掙扎才被海龜救出！", "yt_id": "NKsZR-sNuUI", "yt_start": 122, "yt_end": 138, "yt_label": "02:02", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Loligo vulgaris", "img": "20_squid.webp", "commons_file": "Loligo vulgaris2.jpg", "artist": "Verany", "license": "Public domain", "img_src": "./assets/aquarium/20_squid.webp"}, {"num": 21, "id": "turtle", "en": "Turtle (Green Sea Turtle)", "speak_en": "turtle", "zh": "海龜（綠蠵龜）", "aliases": "赤蠵龜 玳瑁 鰭狀肢 小琉球", "ipa": "/ˈtɜː.təl/ (n.)", "zone": "pelagic", "role_cat": "story", "pron_note": "英式英語常將海龜直接稱 turtle（陸地上的陸龜則稱 tortoise /ˈtɔː.təs/）。", "quick_id": "四肢演化為扁平船槳狀的「鰭狀肢」（頭與四肢不能縮進殼裡），在水裡像鳥一樣優雅拍翅滑翔。", "tw_venue": "100% 必看活體！屏東海生館（珊瑚王國館／台灣水域館海龜缸）、澎湖水族館（海龜大洋池）與野柳皆能近距離看到綠蠵龜。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "Unit 3｜週二救援英雄", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書裡的綠褐色格紋背甲與扁平船槳前肢，跟海生館裡的真實綠蠵龜一模一樣！", "story_note": "在 Tiddler 週二的吹牛故事裡英勇登場，從大魷魚手中救出 Tiddler。", "yt_id": "NKsZR-sNuUI", "yt_start": 126, "yt_end": 140, "yt_label": "02:06", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Chelonia mydas", "img": "21_turtle.webp", "commons_file": "Hawaii turtle 2.JPG", "artist": "Brocken Inaglory", "license": "CC BY-SA 3.0", "img_src": "./assets/aquarium/21_turtle.webp"}, {"num": 22, "id": "plaice", "en": "Plaice", "speak_en": "plaice", "zh": "歐洲鰈", "aliases": "比目魚 橘紅斑點 炸魚薯條 place", "ipa": "/pleɪs/ (n.)", "zone": "benthic", "role_cat": "story", "pron_note": "發音與「地方 place /pleɪs/」100% 相同（字母 i 不發音；影片自動字幕曾誤植為 place）。", "quick_id": "最好認的比目魚！平滑褐色魚背上散佈一顆顆「鮮豔橘紅色圓點」，兩眼皆在身體右側，也是英國炸魚薯條經典魚種。", "tw_venue": "北大西洋冷水性比目魚，台灣海生館無歐洲鰈本尊，可在底棲沙地缸觀察同家族的比目魚／牙鮃如何融入沙地。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #1｜奶奶的鄰居", "phonics_tag": "[-eɪs] Dace / plaice", "book_vs_real": "繪本畫法破梗：繪者超細心！書裡這隻扁扁的歐洲鰈背上真的點滿了「橘紅色圓斑」，跟真魚招牌特徵完全一致！", "story_note": "住在強尼奶奶隔壁的關鍵起點：週二把故事傳給海星，週三替迷路的 Tiddler 指路回學校。", "yt_id": "NKsZR-sNuUI", "yt_start": 144, "yt_end": 162, "yt_label": "02:24", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Pleuronectes platessa", "img": "22_plaice.webp", "commons_file": "Pleuronectes platessa.jpg", "artist": "Hans Hillewaert", "license": "CC BY-SA 4.0", "img_src": "./assets/aquarium/22_plaice.webp"}, {"num": 23, "id": "starfish", "en": "Starfish", "speak_en": "starfish", "zh": "海星", "aliases": "歐洲海盤車 棘皮動物 管足 潮間帶 藍指海星", "ipa": "/ˈstɑː.fɪʃ/ (n.)", "zone": "reef", "role_cat": "story", "pron_note": "科學教育也常稱海星為 sea star（因為牠屬於棘皮動物，不是魚類）。", "quick_id": "五隻腕足呈星形放射狀，貼在玻璃壁上時，可以從背面清楚看見一排排吸盤狀的透明小「管足」正在慢慢走路！", "tw_venue": "各大海生館潮間帶展示池與珊瑚礁缸（正海星、藍指海星、麵包海星）皆極容易近距離觀察管足。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #2｜鰈魚 ↔ 海豹", "phonics_tag": "[st-] starfish", "book_vs_real": "繪本畫法破梗：書裡為了可愛幫五角海星加上一雙小眼睛；真實海星其實沒有臉部眼睛，而是在「五隻腕足的最尖端」各有一顆感光眼點喔！", "story_note": "海洋傳話鏈第 2 棒：從歐洲鰈聽來故事轉告海豹；週三又幫 Tiddler 指路找回歐洲鰈。", "yt_id": "NKsZR-sNuUI", "yt_start": 146, "yt_end": 163, "yt_label": "02:26", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}, {"book_id": "JD_The_Snail_And_The_Whale", "book_short": "Snail & Whale", "role_badge": "海底珊瑚礁景觀生物", "phonics_tag": "", "book_vs_real": "在《The Snail and the Whale》繽紛海底世界跨頁中貼在礁岩上登場。", "story_note": "大鯨魚潛入海底深處時路過的珊瑚礁鄰居。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Snail and the Whale（小海螺和大鯨魚）", "book_live_url": ""}], "sci_name": "Asterias rubens", "img": "23_starfish.webp", "commons_file": "Asterias rubens.jpg", "artist": "Hans Hillewaert", "license": "CC BY-SA 4.0", "img_src": "./assets/aquarium/23_starfish.webp"}, {"num": 24, "id": "seal", "en": "Seal (Harbour Seal)", "speak_en": "seal", "zh": "海豹（港海豹）", "aliases": "麻斑海豹 海獅 沒有外耳殼 寒帶行凍 Xpark", "ipa": "/siːl/ (n.)", "zone": "pelagic", "role_cat": "story", "pron_note": "與鰻魚 eel 押長母音 [-iːl] 尾韻。", "quick_id": "圓滾滾斑點水滴身材，最大辨識訣竅是「頭部兩側沒有外耳殼，只有小耳洞」，在岸上只能像毛毛蟲一樣彈跳（有小耳朵會走路的是海獅）！", "tw_venue": "桃園 Xpark「寒帶行凍」展區有超人氣麻斑海豹（港海豹近親）在環形透明水槽穿梭；屏東海生館（世界水域館）亦有港海豹展示。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #3｜海星 ↔ 龍蝦", "phonics_tag": "[-iːl] seal / eel", "book_vs_real": "繪本畫法破梗：書裡畫出灰褐色圓胖身軀、長鬍鬚與「沒有外耳殼」的圓頭，跟 Xpark 裡游過去的海豹一模一樣！", "story_note": "海洋傳話鏈第 3 棒：聽完海星的故事後繼續傳給海底的龍蝦。", "yt_id": "NKsZR-sNuUI", "yt_start": 148, "yt_end": 164, "yt_label": "02:28", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}, {"book_id": "JD_The_Snail_And_The_Whale", "book_short": "Snail & Whale", "role_badge": "極地冰山展區夥伴", "phonics_tag": "", "book_vs_real": "在《The Snail and the Whale》極地冰山與企鵝跨頁中探出頭來。", "story_note": "小海螺與大鯨魚航行到寒冷極地海域時遇見的海洋哺乳類朋友。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Snail and the Whale（小海螺和大鯨魚）", "book_live_url": ""}], "sci_name": "Phoca vitulina", "img": "24_seal.webp", "commons_file": "Harbour seal.jpg", "artist": "Matthews, Sue", "license": "Public domain", "img_src": "./assets/aquarium/24_seal.webp"}, {"num": 25, "id": "lobster", "en": "Lobster", "speak_en": "lobster", "zh": "龍蝦（螯龍蝦）", "aliases": "波士頓龍蝦 歐洲龍蝦 錦繡龍蝦 大螯", "ipa": "/ˈlɒb.stər/ (n.)", "zone": "benthic", "role_cat": "story", "pron_note": "", "quick_id": "歐美繪本畫的「螯龍蝦」有一對巨大不對稱的大螯；而台灣海生館與海產店常見的「錦繡／波紋龍蝦」則是沒有大螯、靠粗長觸角防禦的岩龍蝦！", "tw_venue": "屏東海生館、野柳、澎湖水族館與潮境礁岩洞穴缸皆有台灣大型岩龍蝦活體，正好帶孩子比對「東西方龍蝦有沒有大螯」！", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #4｜海豹 ↔ 鰻魚", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書裡畫成「熟透的鮮橘紅色」大螯龍蝦！活體歐洲／美洲螯龍蝦其實多半偏深藍黑或暗褐色（煮熟才會變亮紅），而且台灣本土岩龍蝦是沒有那對大螯的喔！", "story_note": "海洋傳話鏈第 4 棒：從海豹聽來故事後，轉頭講給岩縫裡的鰻魚聽。", "yt_id": "NKsZR-sNuUI", "yt_start": 150, "yt_end": 165, "yt_label": "02:30", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Homarus gammarus", "img": "25_lobster.webp", "commons_file": "Monaco.Musée océanographique089.jpg", "artist": "Georges Jansoone (JoJan)", "license": "CC BY 3.0", "img_src": "./assets/aquarium/25_lobster.webp"}, {"num": 26, "id": "eel", "en": "Eel", "speak_en": "eel", "zh": "鰻魚", "aliases": "歐洲鰻鱺 花園鰻 錢鰻 裸胸鯙 日本鰻", "ipa": "/iːl/ (n.)", "zone": "benthic", "role_cat": "story", "pron_note": "", "quick_id": "細長如蛇的圓筒流線魚身，背鰭、尾鰭與臀鰭連成一體；海生館岩洞裡常張嘴探頭的「錢鰻（裸胸鯙）」與沙地探頭的「花園鰻」都是鰻魚家族親戚。", "tw_venue": "各大海生館必看超療癒「花園鰻」與礁岩洞巨型「裸胸鯙（錢鰻）」（Xpark、屏東海生館、澎湖、潮境皆有），溪流區則有日本鰻鱺。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：鰻鱺／裸胸鯙）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #5｜龍蝦 ↔ 鯡魚", "phonics_tag": "[-iːl] seal / eel", "book_vs_real": "繪本畫法破梗：書裡從岩石洞裡探出細長灰綠色身體，跟海生館礁岩洞裡探頭的裸胸鯙（錢鰻）神態一模一樣！", "story_note": "海洋傳話鏈第 5 棒：週二故事傳到鰻魚收尾，週三原來鰻魚又傳給了鯡魚。", "yt_id": "NKsZR-sNuUI", "yt_start": 152, "yt_end": 166, "yt_label": "02:32", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Anguilla anguilla", "img": "26_eel.webp", "commons_file": "Anguilla anguilla.jpg", "artist": "GerardM", "license": "CC BY-SA 3.0", "img_src": "./assets/aquarium/26_eel.webp"}, {"num": 30, "id": "herring", "en": "Herring", "speak_en": "herring", "zh": "鯡魚（大西洋鯡）", "aliases": "沙丁魚 群游 銀魚 heron", "ipa": "/ˈher.ɪŋ/ (n.)", "zone": "pelagic", "role_cat": "story", "pron_note": "注意拼字與發音是 herring（鯡魚），YouTube 自動字幕曾誤辨識成水鳥 heron（蒼鷺）！", "quick_id": "銀藍色流線群游魚類、背上只有一片背鰭；與鯷魚的區別是鯡魚「下巴略突出、嘴裂只到眼睛下方」（不像鯷魚裂到眼後）。", "tw_venue": "大西洋鯡分布於北大西洋冷水域；在桃園 Xpark 與屏東海生館大洋池可觀察外型與銀色魚群風暴極相似的近海沙丁魚／鯡科魚群。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：鯡科）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #6｜鰻魚 ↔ 鯨魚", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書裡是藍背銀肚的標準群游魚造型，在深海逆向追查時幫 Tiddler 從鯨魚連回鰻魚。", "story_note": "海洋傳話鏈第 6 棒：把從鰻魚聽來的故事傳給大洋裡的鯨魚。", "yt_id": "NKsZR-sNuUI", "yt_start": 252, "yt_end": 272, "yt_label": "04:12", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Clupea harengus", "img": "30_herring.webp", "commons_file": "Herringadultkils.jpg", "artist": "User Kils on de.wikipedia", "license": "CC BY-SA 3.0", "img_src": "./assets/aquarium/30_herring.webp"}, {"num": 29, "id": "whale", "en": "Whale (Humpback Whale)", "speak_en": "whale", "zh": "鯨魚（座頭鯨／大翅鯨）", "aliases": "鬚鯨 親水廣場 骨骼標本 小海螺和大鯨魚", "ipa": "/weɪl/ (n.)", "zone": "pelagic", "role_cat": "story", "pron_note": "字首 wh- 發 /w/（字尾 -ale 與 tale / scales 同屬長母音 a_e 家族）。", "quick_id": "擁有海洋哺乳類中最修長如大翅膀的胸鰭（又稱大翅鯨），喉腹有摺溝、頭部有圓形瘤狀突起，張口濾食磷蝦與小魚群。", "tw_venue": "全球水族館皆無法飼養大型鬚鯨活體！屏東海生館入口有招牌「1:1 等比例座頭鯨母子躍水雕像」，台中科博館與台南四草有大型鯨骨標本。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #7｜鯡魚 ↔ 蝦子", "phonics_tag": "[wh-] whale", "book_vs_real": "繪本畫法破梗：繪者畫出灰藍巨軀、肚皮條紋摺溝與超長白色胸鰭——正是標準的「座頭鯨（Humpback Whale）」！", "story_note": "海洋傳話鏈第 7 棒：連巨大的鯨魚都聽說了 Tiddler 的冒險，還轉述給小蝦子聽！", "yt_id": "NKsZR-sNuUI", "yt_start": 248, "yt_end": 268, "yt_label": "04:08", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}, {"book_id": "JD_The_Snail_And_The_Whale", "book_short": "Snail & Whale", "role_badge": "全書雙主角之一（大鯨魚）", "phonics_tag": "[-eɪl] snail / whale / tail", "book_vs_real": "同一組作者與繪者筆下的靈魂主角！在《The Snail and the Whale》裡伸出高高尾鰭，讓小海螺搭便車看遍冰山、火山與珊瑚礁。", "story_note": "溫柔唱著海洋之歌載小海螺環遊世界，擱淺時靠小海螺在學校黑板寫字獲救。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Snail and the Whale（小海螺和大鯨魚）", "book_live_url": ""}], "sci_name": "Megaptera novaeangliae", "img": "29_whale.webp", "commons_file": "Humpback Whale underwater shot.jpg", "artist": "Wikimedia Commons contributor", "license": "Public domain", "img_src": "./assets/aquarium/29_whale.webp"}, {"num": 28, "id": "shrimp", "en": "Shrimp", "speak_en": "shrimp", "zh": "蝦子", "aliases": "白蝦 清潔蝦 機械蝦 甲殼類 觸角 prawn", "ipa": "/ʃrɪmp/ (n.)", "zone": "pelagic", "role_cat": "story", "pron_note": "英式日常口語也常把較大的蝦子稱為 prawn /prɔːn/。", "quick_id": "半透明分節蝦身與長長觸角，平時用腹部泳足輕快划水，遇到危險會瞬間彎曲腹部肌肉「向後彈射逃跑」。", "tw_venue": "各大海生館珊瑚礁小缸極容易找到紅白條紋、會幫大魚清理口腔寄生蟲的「白背清潔蝦（醫生蝦）」活體！", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈 #8｜鯨魚 ↔ 鯷魚群", "phonics_tag": "[shr-] shrimp", "book_vs_real": "繪本畫法破梗：書裡畫成粉橘色彎腰長鬚小蝦，跟巨大的鯨魚面對面說話形成超萌體型差！", "story_note": "海洋傳話鏈第 8 棒：從大鯨魚聽來故事再講給鯷魚群聽，替 Tiddler 接通回家第一站。", "yt_id": "NKsZR-sNuUI", "yt_start": 244, "yt_end": 262, "yt_label": "04:04", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Litopenaeus vannamei", "img": "28_shrimp.webp", "commons_file": "Penaeus vannamei 01.jpg", "artist": "Wikimedia Commons contributor", "license": "Public domain", "img_src": "./assets/aquarium/28_shrimp.webp"}, {"num": 27, "id": "anchovies", "en": "Anchovies", "speak_en": "anchovies", "zh": "鯷魚（成群魚球）", "aliases": "丁香魚 魩仔魚 shoal school 魚群風暴", "ipa": "/ˈæn.tʃə.viz/ (n.)", "zone": "reef", "role_cat": "story", "pron_note": "單數為 anchovy /ˈæn.tʃə.vi/；英式常用 shoal /ʃəʊl/ 指一群魚（美式多用 school）。", "quick_id": "細長銀亮小型魚，近看最大特徵是「吻部尖突、嘴巴裂得超大（超過眼睛後方）」；常成千上萬隻聚成緊密銀色魚球防禦天敵。", "tw_venue": "桃園 Xpark「福爾摩沙」大水槽與屏東海生館大洋池皆能欣賞壯觀的銀色群游魚球（shoal / school），台灣常見的丁香魚即其近親。", "ext_url": "https://fishdb.sinica.edu.tw/", "ext_label": "中研院魚庫（搜：鯷科）", "appearances": [{"book_id": "JD_Tiddler", "book_short": "Tiddler", "role_badge": "傳話鏈終點 #9｜迷路救星", "phonics_tag": "a shoal of anchovies", "book_vs_real": "繪本畫法破梗：書裡畫出一整群密密麻麻排成隊形的銀藍色迷你小魚（a shoal of anchovies），去大洋池看銀色魚群風暴超有既視感！", "story_note": "週三 Tiddler 迷失深海發抖時，聽見這群鯷魚正在講他自己的故事，順著牠們一路逆向追查成功回家！", "yt_id": "NKsZR-sNuUI", "yt_start": 238, "yt_end": 255, "yt_label": "03:58", "book_title": "Tiddler（愛說故事的小魚）", "book_live_url": ""}], "sci_name": "Engraulidae", "img": "27_anchovies.webp", "commons_file": "Anchovy closeup.jpg", "artist": "Wikimedia Commons contributor", "license": "Public domain", "img_src": "./assets/aquarium/27_anchovies.webp"}];
+    var ZONES = [{"id": "reef", "short_label": "珊瑚礁與近海", "label": "珊瑚礁・潮間帶與海草小缸（0–200 m）", "venue_tip": "對應海生館「珊瑚礁熱帶魚缸、潮間帶觀察池、海馬與擬態生物小缸」——光線最亮、色彩最鮮豔，最容易一次收集多隻活體！"}, {"id": "pelagic", "short_label": "大洋池與極地海獸", "label": "開放海域・大洋池海底隧道與海獸區（0–1,000 m）", "venue_tip": "對應海生館最壯觀的「巨型大洋池、海底隧道、寒帶海豹區」——抬頭找滑翔的魟魚、海龜與銀色魚群風暴。"}, {"id": "benthic", "short_label": "底棲沙地與深海", "label": "海底沙地・岩洞與深海微光區（200–4,000 m）", "venue_tip": "對應「底棲沙地偽裝缸、礁岩洞穴鰻魚龍蝦缸、深海發光模型區」——記得低頭仔細看沙面有沒有露出一對比目魚眼睛！"}, {"id": "freshwater", "short_label": "淡水溪流客串", "label": "跨界客串：淡水溪流魚區（Freshwater Guests）", "venue_tip": "對應「台灣水域館高山溪流缸」——《Tiddler》教室雖在海底，但作者為了湊押韻與角色設定，請了這 3 種真實世界住淡水的魚來班上客串！"}];
+    var DIAGRAM_SRC = "./assets/aquarium/ocean_zones_diagram.webp";
+    var PROGRESS_LABEL = "海生館尋魚紀錄";
+    var MAP_OPEN_TXT = "展開 Tiddler 海洋分層總圖";
+    var MAP_CLOSE_TXT = "收合海洋分層總圖";
+    var MAP_TITLE_TXT = "Tiddler 海洋分層與棲地圖鑑（30 種海洋與淡水生物，點擊可放大）";
+    var MAP_DESC_TXT = "依水深與棲地分為第 1 層珊瑚礁與近海（9 種）、第 2 層開放海域／大洋池（10 種）、第 3 層底棲沙地與深海微光（8 種），以及跨界客串的淡水魚（3 種）。";
+    var STORAGE_KEY = "brainbites_outing_aquarium_v2";
+
+    var ZONE_MAP = {};
+    ZONES.forEach(function(z) { ZONE_MAP[z.id] = z; });
+    var SP_MAP = {};
+    SPECIES.forEach(function(s) { SP_MAP[s.id] = s; });
+
+    var state = loadState();
+    var currentZone = 'ALL';
+    var currentBook = 'ALL';
+    var currentRole = 'ALL';
+    var searchQuery = '';
+    var quizMode = false;
+    var currentQuizTarget = null;
+
+    function defaultState() {
+      return { spotted: {}, accent: 'en-GB', viewMode: 'card' };
+    }
+
+    function loadState() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        var p = JSON.parse(raw);
+        return {
+          spotted: (p && typeof p.spotted === 'object' && p.spotted) ? p.spotted : {},
+          accent: (p && (p.accent === 'en-US' || p.accent === 'en-GB')) ? p.accent : 'en-GB',
+          viewMode: (p && (p.viewMode === 'list' || p.viewMode === 'card')) ? p.viewMode : 'card'
+        };
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(text);
+        u.lang = state.accent || 'en-GB';
+        u.rate = 0.92;
+        var voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        var targetLang = u.lang.toLowerCase();
+        var matched = null;
+        for (var i = 0; i < voices.length; i++) {
+          if ((voices[i].lang || '').toLowerCase().replace('_', '-') === targetLang) { matched = voices[i]; break; }
+        }
+        if (!matched) {
+          var pref = targetLang.split('-')[0];
+          for (var j = 0; j < voices.length; j++) {
+            if ((voices[j].lang || '').toLowerCase().indexOf(pref) === 0) { matched = voices[j]; break; }
+          }
+        }
+        if (matched) u.voice = matched;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+
+    function setAccent(acc) {
+      state.accent = acc;
+      saveState();
+      document.getElementById('acc-gb').classList.toggle('active', acc === 'en-GB');
+      document.getElementById('acc-us').classList.toggle('active', acc === 'en-US');
+    }
+
+    function setViewMode(mode) {
+      state.viewMode = mode;
+      saveState();
+      document.getElementById('view-card').classList.toggle('active', mode === 'card');
+      document.getElementById('view-list').classList.toggle('active', mode === 'list');
+      if (quizMode) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function setZone(zid) {
+      currentZone = zid;
+      document.querySelectorAll('.zone-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-zone') === zid);
+      });
+      var banner = document.getElementById('zone-banner');
+      if (zid !== 'ALL' && ZONE_MAP[zid]) {
+        var z = ZONE_MAP[zid];
+        banner.style.display = 'block';
+        banner.innerHTML = '<strong>' + esc(z.label) + '：</strong>' + esc(z.venue_tip);
+      } else {
+        banner.style.display = 'none';
+      }
+      if (quizMode) nextQuizQuestion();
+      else renderCatalog();
+    }
+
+    function setBook(bid) {
+      currentBook = bid;
+      document.querySelectorAll('.book-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-book') === bid);
+      });
+      if (quizMode) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function setRole(role) {
+      currentRole = role;
+      document.querySelectorAll('.role-pill:not(.quiz-pill)').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-role') === role);
+      });
+      document.querySelectorAll('.clado-node, .dino-all-btn').forEach(function(n) {
+        n.classList.toggle('active', n.getAttribute('data-clade') === role);
+      });
+      if (quizMode) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function jumpToSection(elId, tabId) {
+      var el = document.getElementById(elId);
+      if (!el) return;
+      if (el.tagName && el.tagName.toLowerCase() === 'details') el.open = true;
+      if (tabId) switchPhyloTab(tabId);
+      if (quizMode && elId === 'catalog-section') toggleQuizMode(false);
+      try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+    }
+
+    function switchPhyloTab(tabId) {
+      document.querySelectorAll('.phylo-tab').forEach(function(t) {
+        t.classList.toggle('active', t.getAttribute('data-ptab') === tabId);
+      });
+      document.querySelectorAll('.phylo-pane').forEach(function(p) {
+        p.classList.toggle('active', p.id === 'phylo-pane-' + tabId);
+      });
+    }
+
+    function selectCladeFromTree(cid) {
+      if (currentZone !== 'ALL') {
+        currentZone = 'ALL';
+        document.querySelectorAll('.zone-pill').forEach(function(b) {
+          b.classList.toggle('active', b.getAttribute('data-zone') === 'ALL');
+        });
+        var banner = document.getElementById('zone-banner');
+        if (banner) banner.style.display = 'none';
+      }
+      setRole(cid);
+      var activePill = document.querySelector('.role-pill[data-role="' + cid + '"]');
+      if (activePill && activePill.scrollIntoView) {
+        try { activePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+      }
+      var catSec = document.getElementById('catalog-section');
+      if (catSec && catSec.scrollIntoView) {
+        try { catSec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+      }
+    }
+
+    function selectPeriodFromStrata(zid) {
+      if (currentRole !== 'ALL') {
+        setRole('ALL');
+      }
+      setZone(zid);
+      var activeZonePill = document.querySelector('.zone-pill[data-zone="' + zid + '"]');
+      if (activeZonePill && activeZonePill.scrollIntoView) {
+        try { activeZonePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+      }
+      var catSec = document.getElementById('catalog-section');
+      if (catSec && catSec.scrollIntoView) {
+        try { catSec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+      }
+    }
+
+    function jumpToSpeciesCard(spId) {
+      if (quizMode) toggleQuizMode(false);
+      if (state.viewMode !== 'card') {
+        state.viewMode = 'card';
+        saveState();
+        document.getElementById('view-card').classList.add('active');
+        document.getElementById('view-list').classList.remove('active');
+      }
+      currentZone = 'ALL';
+      currentBook = 'ALL';
+      currentRole = 'ALL';
+      searchQuery = '';
+      var inp = document.getElementById('search-input');
+      if (inp) inp.value = '';
+      var clr = document.getElementById('search-clear');
+      if (clr) clr.style.display = 'none';
+      var banner = document.getElementById('zone-banner');
+      if (banner) banner.style.display = 'none';
+      document.querySelectorAll('.zone-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-zone') === 'ALL');
+      });
+      document.querySelectorAll('.book-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-book') === 'ALL');
+      });
+      document.querySelectorAll('.role-pill:not(.quiz-pill)').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-role') === 'ALL');
+      });
+      document.querySelectorAll('.clado-node, .dino-all-btn').forEach(function(n) {
+        n.classList.remove('active');
+      });
+      renderCatalog();
+      var targetEl = document.getElementById('sp-card-' + spId);
+      if (targetEl) {
+        targetEl.classList.remove('flash-target');
+        void targetEl.offsetWidth;
+        targetEl.classList.add('flash-target');
+        try { targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+      }
+    }
+
+    function onSearchInput(val) {
+      searchQuery = String(val || '').trim().toLowerCase();
+      document.getElementById('search-clear').style.display = searchQuery ? 'block' : 'none';
+      if (quizMode && searchQuery) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function clearSearch() {
+      var inp = document.getElementById('search-input');
+      inp.value = '';
+      onSearchInput('');
+      inp.focus();
+    }
+
+    function toggleSpotted(spId) {
+      if (state.spotted[spId]) delete state.spotted[spId];
+      else state.spotted[spId] = 1;
+      saveState();
+      updateProgressUI();
+      renderCatalog();
+    }
+
+    function resetSpotted() {
+      var cnt = Object.keys(state.spotted).length;
+      if (!cnt) return;
+      if (!window.confirm('確定要清空目前已勾選的 ' + cnt + ' 種紀錄嗎？')) return;
+      state.spotted = {};
+      saveState();
+      updateProgressUI();
+      renderCatalog();
+    }
+
+    function updateProgressUI() {
+      var cnt = 0;
+      SPECIES.forEach(function(s) { if (state.spotted[s.id]) cnt++; });
+      document.getElementById('progress-text').textContent = PROGRESS_LABEL + '：' + cnt + ' / ' + SPECIES.length;
+      document.getElementById('progress-fill').style.width = Math.round((cnt / SPECIES.length) * 100) + '%';
+    }
+
+    function toggleMapDrawer() {
+      var d = document.getElementById('map-drawer');
+      if (!d) return;
+      var open = d.classList.toggle('open');
+      var btn = document.getElementById('btn-toggle-map');
+      if (btn) btn.textContent = open ? MAP_CLOSE_TXT : MAP_OPEN_TXT;
+    }
+
+    function openDiagramModal() {
+      if (!DIAGRAM_SRC) return;
+      document.getElementById('modal-title').textContent = MAP_TITLE_TXT;
+      var img = document.getElementById('modal-img');
+      img.src = DIAGRAM_SRC;
+      img.alt = MAP_TITLE_TXT;
+      document.getElementById('modal-body').innerHTML =
+        '<p style="margin:0;font-size:13.5px;color:var(--color-muted);">' + esc(MAP_DESC_TXT) + '</p>';
+      document.getElementById('modal-credit').textContent = '圖解整理：@brainbites.book';
+      document.getElementById('photo-modal').classList.add('open');
+    }
+
+    function openSpeciesModal(spId) {
+      var s = SP_MAP[spId];
+      if (!s) return;
+      document.getElementById('modal-title').textContent = s.en + '｜' + s.zh;
+      var img = document.getElementById('modal-img');
+      img.src = s.img_src;
+      img.alt = s.en + ' ' + s.zh;
+      var speakArg = esc(s.speak_en || s.en).replace(/'/g, "\\'");
+      var respellHtml = s.respelling ? '<span class="respelling-pill">' + esc(s.respelling) + '</span>' : '';
+      var ipaHtml = s.ipa ? '<span class="ipa-txt">' + esc(s.ipa) + '</span>' : '';
+      var sciHtml = s.sci_name ? '<span class="sci-txt">(' + esc(s.sci_name) + ')</span>' : '';
+      var cladeBadgeHtml = renderCladeBadgeHtml(s);
+      var cladeModalBox = (s.clade_path || s.clade_why)
+        ? '<div class="info-item clade-box">' +
+            (s.clade_path ? '<div class="clade-path-line">演化支序：' + esc(s.clade_path) + '</div>' : '') +
+            (s.clade_why ? '<div><span class="info-label">分類破梗：</span>' + esc(s.clade_why) + '</div>' : '') +
+          '</div>'
+        : '';
+      document.getElementById('modal-body').innerHTML =
+        '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">' +
+          '<button type="button" class="speak-btn" onclick="speakWord(\'' + speakArg + '\')">' +
+            esc(s.en) + ' <span class="speak-icon">發音</span></button>' +
+          respellHtml + cladeBadgeHtml + ipaHtml + sciHtml +
+        '</div>' +
+        '<div class="info-list">' +
+          cladeModalBox +
+          '<div class="info-item"><span class="info-label">一眼認特徵：</span>' + esc(s.quick_id) + '</div>' +
+          '<div class="info-item tw-box"><span class="info-label">台灣哪裡看：</span>' + esc(s.tw_venue) + '</div>' +
+        '</div>';
+      var creditPrefix = s.clade_path ? '圖檔來源：Wikimedia Commons｜' : '生態攝影：Wikimedia Commons｜';
+      document.getElementById('modal-credit').textContent =
+        creditPrefix + s.artist + ' (' + s.license + ') · File:' + s.commons_file;
+      document.getElementById('photo-modal').classList.add('open');
+    }
+
+    function closePhotoModal() {
+      document.getElementById('photo-modal').classList.remove('open');
+    }
+
+    function openYtPreview(spId, appIdx) {
+      var s = SP_MAP[spId];
+      if (!s || !s.appearances || !s.appearances[appIdx]) return;
+      var ap = s.appearances[appIdx];
+      if (!ap.yt_id) return;
+      var start = parseInt(ap.yt_start || 0, 10);
+      var end = parseInt(ap.yt_end || 0, 10);
+      var qs = 'start=' + start + (end > start ? '&end=' + end : '') + '&autoplay=1&rel=0&playsinline=1';
+      var embedUrl = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ap.yt_id) + '?' + qs;
+      var watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(ap.yt_id) + '&t=' + start + 's';
+      document.getElementById('yt-modal-title').textContent =
+        s.en + '（' + s.zh + '）｜《' + ap.book_short + '》' + (ap.yt_label || '');
+      document.getElementById('yt-frame-wrap').innerHTML =
+        '<iframe src="' + esc(embedUrl) + '" title="YouTube official read-aloud preview" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+      document.getElementById('yt-modal-note').textContent = ap.book_vs_real || ap.story_note || '';
+      document.getElementById('yt-fallback-link').href = watchUrl;
+      document.getElementById('yt-modal').classList.add('open');
+    }
+
+    function closeYtModal() {
+      document.getElementById('yt-modal').classList.remove('open');
+      document.getElementById('yt-frame-wrap').innerHTML = '';
+    }
+
+    function matchesFilters(s) {
+      if (currentZone !== 'ALL' && s.zone !== currentZone) return false;
+      if (currentBook !== 'ALL') {
+        var hasB = (s.appearances || []).some(function(a) { return a.book_id === currentBook; });
+        if (!hasB) return false;
+      }
+      if (currentRole === 'spotted' && !state.spotted[s.id]) return false;
+      if (currentRole === 'unspotted' && state.spotted[s.id]) return false;
+      if (currentRole === 'ALL_DINO') {
+        if (!s.is_dinosaur) return false;
+      } else if (currentRole !== 'ALL' && currentRole !== 'spotted' && currentRole !== 'unspotted') {
+        if (s.role_cat !== currentRole) return false;
+      }
+      if (searchQuery) {
+        var appTxt = (s.appearances || []).map(function(a) {
+          return (a.book_title || '') + ' ' + (a.role_badge || '') + ' ' + (a.book_vs_real || '') + ' ' + (a.story_note || '');
+        }).join(' ');
+        var hay = (
+          s.en + ' ' + s.zh + ' ' + (s.respelling || '') + ' ' + (s.aliases || '') + ' ' + (s.sci_name || '') + ' ' +
+          (s.clade_path || '') + ' ' + (s.clade_why || '') + ' ' +
+          (s.quick_id || '') + ' ' + (s.tw_venue || '') + ' ' + appTxt
+        ).toLowerCase();
+        if (hay.indexOf(searchQuery) === -1) return false;
+      }
+      return true;
+    }
+
+    function renderAppearanceBox(spId, ap, idx) {
+      var badgeTxt = '《' + esc(ap.book_short) + '》' + (ap.role_badge ? '｜' + esc(ap.role_badge) : '');
+      var bookTagHtml = ap.book_live_url
+        ? '<a class="app-book-tag" href="' + esc(ap.book_live_url) + '" title="前往此繪本共讀導讀頁">' + badgeTxt + ' &rarr;</a>'
+        : '<span class="app-book-tag">' + badgeTxt + '</span>';
+      var phonicsHtml = ap.phonics_tag ? '<span class="phonics-chip">' + esc(ap.phonics_tag) + '</span>' : '';
+      var ytBtnHtml = ap.yt_id
+        ? '<button type="button" class="yt-clip-btn" onclick="openYtPreview(\'' + spId + '\', ' + idx + ')">&#9654; 看書裡畫面 (' + esc(ap.yt_label) + ')</button>'
+        : '';
+      var vsHtml = ap.book_vs_real ? '<div class="app-vs-real">' + esc(ap.book_vs_real) + '</div>' : '';
+      var stHtml = ap.story_note ? '<div class="app-story">' + esc(ap.story_note) + '</div>' : '';
+      return '<div class="app-box">' +
+        '<div class="app-head"><div style="display:flex;gap:4px;flex-wrap:wrap;align-items:center;">' + bookTagHtml + phonicsHtml + '</div>' + ytBtnHtml + '</div>' +
+        vsHtml + stHtml +
+      '</div>';
+    }
+
+    function renderCladeBadgeHtml(s) {
+      if (s.clade_badge) {
+        var bCls = 'badge-nondino';
+        if (s.dino_status === 'non_avian_dino') bCls = 'badge-truedino';
+        else if (s.dino_status === 'avian_dino') bCls = 'badge-aviandino';
+        return '<span class="' + bCls + '">' + esc(s.clade_badge) + '</span>';
+      }
+      if (s.is_dinosaur === false) {
+        return '<span class="badge-nondino">非恐龍</span>';
+      }
+      return '';
+    }
+
+    function renderCardItem(s) {
+      var spotted = !!state.spotted[s.id];
+      var z = ZONE_MAP[s.zone] || { short_label: s.zone };
+      var speakArg = esc(s.speak_en || s.en).replace(/'/g, "\\'");
+      var pronHtml = s.pron_note ? '<div class="pron-note">' + esc(s.pron_note) + '</div>' : '';
+      var respellHtml = s.respelling
+        ? '<span class="respelling-pill" title="大寫音節請唸重音">' + esc(s.respelling) + '</span>'
+        : '';
+      var extHtml = s.ext_url
+        ? '<a class="ext-mini-link" href="' + esc(s.ext_url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.ext_label || '官方資料庫') + ' &nearr;</a>'
+        : '';
+      var appsHtml = (s.appearances || []).map(function(ap, idx) {
+        return renderAppearanceBox(s.id, ap, idx);
+      }).join('');
+
+      var pBorder = s.period_color || (z && z.color) || '';
+      var pBadgeBg = s.period_badge_color || (z && z.badge_color) || pBorder;
+      var cladeBadgeHtml = renderCladeBadgeHtml(s);
+      var extantHtml = (s.status === 'extant')
+        ? '<span class="badge-extant">現存活化石</span>'
+        : '';
+      var cardBorderStyle = pBorder ? ' style="border-top:4px solid ' + esc(pBorder) + ';"' : '';
+
+      var mediaHeadHtml = '';
+      if (s.img_src) {
+        var photoBadgesInner = (pBadgeBg || cladeBadgeHtml || extantHtml)
+          ? '<span class="badge-period" style="background:' + esc(pBadgeBg || '#3D556E') + ';box-shadow:0 1px 3px rgba(0,0,0,0.22);">' + esc(z.short_label) + '</span>' + cladeBadgeHtml + extantHtml
+          : '<span class="badge-zone">' + esc(z.short_label) + '</span>';
+        var wrapBgStyle = pBorder ? ' style="background:#F8F6F1;"' : '';
+        mediaHeadHtml =
+          '<div class="photo-wrap"' + wrapBgStyle + ' onclick="openSpeciesModal(\'' + s.id + '\')">' +
+            '<img src="' + esc(s.img_src) + '" alt="' + esc(s.en + ' ' + s.zh) + '" loading="lazy">' +
+            '<div class="photo-badges">' + photoBadgesInner + '</div>' +
+            '<button type="button" class="spot-btn' + (spotted ? ' on' : '') + '" ' +
+              'onclick="event.stopPropagation(); toggleSpotted(\'' + s.id + '\')">' +
+              (spotted ? '✓ 已找到' : '○ 找到了') + '</button>' +
+            '<span class="zoom-hint">點圖放大</span>' +
+          '</div>';
+      } else {
+        var fallbackBorder = pBorder || '#6D513B';
+        mediaHeadHtml =
+          '<div class="ribbon-head" style="border-top-color:' + esc(fallbackBorder) + ';">' +
+            '<div class="ribbon-badges">' +
+              '<span class="badge-period" style="background:' + esc(pBadgeBg || fallbackBorder) + ';">' + esc(z.short_label) + '</span>' +
+              cladeBadgeHtml + extantHtml +
+            '</div>' +
+            '<button type="button" class="ribbon-spot-btn' + (spotted ? ' on' : '') + '" ' +
+              'onclick="toggleSpotted(\'' + s.id + '\')">' +
+              (spotted ? '✓ 已找到' : '○ 找到了') + '</button>' +
+          '</div>';
+      }
+
+      var metaParts = [];
+      if (s.ipa) metaParts.push('<span class="ipa-txt">' + esc(s.ipa) + '</span>');
+      if (s.sci_name) metaParts.push('<span class="sci-txt">' + esc(s.sci_name) + '</span>');
+      var metaLeftHtml = metaParts.join(' · ');
+
+      var cladeBoxHtml = '';
+      if (s.clade_path || s.clade_why) {
+        cladeBoxHtml =
+          '<div class="info-item clade-box">' +
+            (s.clade_path ? '<div class="clade-path-line">演化支序：' + esc(s.clade_path) + '</div>' : '') +
+            (s.clade_why ? '<div><span class="info-label">分類破梗：</span>' + esc(s.clade_why) + '</div>' : '') +
+          '</div>';
+      }
+
+      return '<article class="sp-card' + (spotted ? ' is-spotted' : '') + '" id="sp-card-' + esc(s.id) + '"' + cardBorderStyle + '>' +
+        mediaHeadHtml +
+        '<div class="card-body">' +
+          '<div class="title-block">' +
+            '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
+              '<button type="button" class="speak-btn" onclick="speakWord(\'' + speakArg + '\')" title="點一下聽英語發音">' +
+                esc(s.en) + ' <span class="speak-icon">發音</span></button>' +
+              respellHtml +
+            '</div>' +
+            '<span class="zh-name">' + esc(s.zh) + '</span>' +
+          '</div>' +
+          (metaLeftHtml || extHtml
+            ? '<div class="sub-meta"><span>' + metaLeftHtml + '</span>' + extHtml + '</div>'
+            : '') +
+          pronHtml +
+          '<div class="info-list">' +
+            cladeBoxHtml +
+            '<div class="info-item"><span class="info-label">一眼認特徵：</span>' + esc(s.quick_id) + '</div>' +
+            '<div class="info-item tw-box"><span class="info-label">台灣哪裡看：</span>' + esc(s.tw_venue) + '</div>' +
+          '</div>' +
+          '<div class="app-stack">' + appsHtml + '</div>' +
+        '</div>' +
+      '</article>';
+    }
+
+    function renderListItem(s) {
+      var spotted = !!state.spotted[s.id];
+      var z = ZONE_MAP[s.zone] || { short_label: s.zone };
+      var speakArg = esc(s.speak_en || s.en).replace(/'/g, "\\'");
+      var bookBadges = (s.appearances || []).map(function(ap) { return '《' + esc(ap.book_short) + '》'; }).join(' ');
+      var respellHtml = s.respelling
+        ? '<span class="respelling-pill" style="font-size:11.5px;padding:1px 6px;">' + esc(s.respelling) + '</span>'
+        : '';
+      var cladeBadgeHtml = renderCladeBadgeHtml(s);
+      var extantHtml = (s.status === 'extant')
+        ? '<span class="badge-extant">現存活化石</span>'
+        : '';
+      var pColor = s.period_color || (z && z.color) || '';
+      var rowClass = 'ql-row' + (spotted ? ' is-spotted' : '') + (s.img_src ? '' : ' no-thumb');
+      var rowStyle = pColor
+        ? ' style="border-left:4px solid ' + esc(pColor) + ';"'
+        : '';
+      var thumbHtml = s.img_src
+        ? '<img class="ql-thumb" src="' + esc(s.img_src) + '" alt="' + esc(s.en) + '" loading="lazy" onclick="openSpeciesModal(\'' + s.id + '\')">'
+        : '';
+      return '<div class="' + rowClass + '"' + rowStyle + '>' +
+        thumbHtml +
+        '<div class="ql-main">' +
+          '<div class="ql-top">' +
+            '<button type="button" class="ql-speak" onclick="speakWord(\'' + speakArg + '\')">' + esc(s.en) + ' &#9656;</button>' +
+            respellHtml +
+            '<span class="ql-zh">' + esc(s.zh) + '</span>' +
+            cladeBadgeHtml + extantHtml +
+            '<span style="font-size:11.5px;color:var(--brand-amber);font-weight:700;">' + bookBadges + '</span>' +
+          '</div>' +
+          '<div class="ql-id">[' + esc(z.short_label) + '] ' + esc(s.quick_id) + '</div>' +
+        '</div>' +
+        '<button type="button" class="ql-check' + (spotted ? ' on' : '') + '" onclick="toggleSpotted(\'' + s.id + '\')">' +
+          (spotted ? '✓ 已找到' : '找到了') + '</button>' +
+      '</div>';
+    }
+
+    function renderCatalog() {
+      var list = SPECIES.filter(matchesFilters);
+      document.getElementById('result-count').textContent = '顯示 ' + list.length + ' / ' + SPECIES.length + ' 種';
+      var container = document.getElementById('catalog-container');
+      if (!list.length) {
+        var zObj = ZONE_MAP[currentZone];
+        var skipMsg = (zObj && zObj.skipped)
+          ? '本紀（' + esc(zObj.short_label) + '）在《Wilfred & Olbert》中時間機器直接略過，上方橫幅已標註此紀背景與大滅絕分界；未來新增對應繪本時將自動補入！'
+          : '找不到符合目前篩選條件的項目，試試切換回「全部／全部繪本」或清除搜尋字詞。';
+        container.className = '';
+        container.innerHTML = '<div class="empty-box">' + skipMsg + '</div>';
+        return;
+      }
+      if (state.viewMode === 'list') {
+        container.className = 'quick-list';
+        container.innerHTML = list.map(renderListItem).join('');
+      } else {
+        container.className = 'cards-grid';
+        container.innerHTML = list.map(renderCardItem).join('');
+      }
+    }
+
+    function toggleQuizMode(forceVal) {
+      var quizBtn = document.getElementById('btn-quiz-mode');
+      if (!quizBtn) return;
+      quizMode = (typeof forceVal === 'boolean') ? forceVal : !quizMode;
+      quizBtn.classList.toggle('active', quizMode);
+      document.getElementById('quiz-panel').classList.toggle('open', quizMode);
+      document.getElementById('catalog-section').style.display = quizMode ? 'none' : 'block';
+      if (quizMode) nextQuizQuestion();
+    }
+
+    function nextQuizQuestion() {
+      var pool = SPECIES.filter(function(s) {
+        return s.img_src && (currentZone === 'ALL' || s.zone === currentZone);
+      });
+      if (pool.length < 4) pool = SPECIES.filter(function(s) { return !!s.img_src; });
+      if (pool.length < 4) return;
+      var target = pool[Math.floor(Math.random() * pool.length)];
+      currentQuizTarget = target;
+      var others = pool.filter(function(s) { return s.id !== target.id; });
+      for (var i = others.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = others[i]; others[i] = others[j]; others[j] = tmp;
+      }
+      var opts = [target, others[0], others[1], others[2]];
+      for (var k = opts.length - 1; k > 0; k--) {
+        var m = Math.floor(Math.random() * (k + 1));
+        var t2 = opts[k]; opts[k] = opts[m]; opts[m] = t2;
+      }
+      document.getElementById('quiz-photo').src = target.img_src;
+      var clue = (target.appearances && target.appearances[0] && target.appearances[0].book_vs_real)
+        ? target.appearances[0].book_vs_real
+        : target.quick_id;
+      document.getElementById('quiz-clue').textContent = '線索：' + clue;
+      document.getElementById('quiz-feedback').textContent = '';
+      document.getElementById('quiz-opts').innerHTML = opts.map(function(o) {
+        return '<button type="button" class="quiz-opt" onclick="answerQuiz(this, \'' + o.id + '\')">' +
+          esc(o.en) + '<br><span style="font-size:12.5px;font-weight:600;color:var(--color-muted);">' + esc(o.zh) + '</span></button>';
+      }).join('');
+    }
+
+    function answerQuiz(btn, pickedId) {
+      if (!currentQuizTarget) return;
+      speakWord(currentQuizTarget.speak_en || currentQuizTarget.en);
+      if (pickedId === currentQuizTarget.id) {
+        btn.classList.add('correct');
+        document.getElementById('quiz-feedback').textContent =
+          '答對了！就是 ' + currentQuizTarget.en + '（' + currentQuizTarget.zh + '）！';
+      } else {
+        btn.classList.add('wrong');
+        document.getElementById('quiz-feedback').textContent =
+          '再看一眼特徵！這隻其實是 ' + currentQuizTarget.en + '（' + currentQuizTarget.zh + '）喔！';
+      }
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closePhotoModal();
+        closeYtModal();
+      }
+    });
+
+    setAccent(state.accent);
+    setViewMode(state.viewMode);
+    updateProgressUI();
+    try {
+      var urlParams = new URLSearchParams(window.location.search);
+      var qPeriod = urlParams.get('period') || urlParams.get('zone');
+      if (qPeriod && ZONE_MAP[qPeriod]) {
+        setZone(qPeriod);
+      }
+      var qClade = urlParams.get('clade');
+      if (qClade) {
+        var cladeMatch = document.querySelector('.role-pill[data-role="' + qClade.replace(/"/g, '') + '"]');
+        if (cladeMatch) setRole(qClade);
+      }
+      var qBook = urlParams.get('book');
+      if (qBook) {
+        var bookMatch = document.querySelector('.book-pill[data-book="' + qBook.replace(/"/g, '') + '"]');
+        if (bookMatch) setBook(qBook);
+      }
+    } catch (e) {}
+    renderCatalog();
+  </script>
+</body>
+</html>

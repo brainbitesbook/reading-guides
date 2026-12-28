@@ -1,0 +1,2256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KCLF2MCZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>逛動物園小幫手｜跨繪本野生動物真實圖鑑｜阿嚼的共讀備料櫃 (@brainbites.book)</title>
+  <meta name="description" content="把讀過的動物繪本帶進木柵動物園、六福村與奇美標本廳！依園區館別篩選，內建「繪本畫法 vs. 真動物破梗」、頁內官方影片秒數回看與英美發音。">
+  <link rel="canonical" href="https://brainbitesbook.github.io/reading-guides/zoo.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="逛動物園小幫手｜跨繪本野生動物真實圖鑑">
+  <meta property="og:description" content="把讀過的動物繪本帶進木柵動物園、六福村與奇美標本廳！依園區館別篩選，內建「繪本畫法 vs. 真動物破梗」、頁內官方影片秒數回看與英美發音。">
+  <style>
+
+    :root {
+      --brand-navy: #142F56;
+      --brand-sage: #355447;
+      --brand-sage-soft: #E9F0EC;
+      --brand-amber: #B86F35;
+      --brand-amber-soft: #FDF3E4;
+      --color-lang: #2C475E;
+      --color-text: #22252A;
+      --color-muted: #555E68;
+      --bg-page: #F7F6F2;
+      --bg-card: #FFFFFF;
+      --border-light: #DCE1E7;
+      --font-zh: 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', sans-serif;
+      --font-en: 'Inter', 'Calibri', 'Segoe UI', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      max-width: 100%;
+      font-family: var(--font-zh);
+      color: var(--color-text);
+      background: var(--bg-page);
+      line-height: 1.55;
+      font-size: 15px;
+      -webkit-text-size-adjust: 100%;
+    }
+    button, a, input { touch-action: manipulation; font-family: inherit; }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 12px 12px 52px;
+    }
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .top-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--brand-sage);
+      background: #FFFFFF;
+      border: 1px solid #CFD6DC;
+      padding: 5px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .nav-btn:hover { background: var(--brand-sage-soft); }
+    .top-brand img { height: 26px; width: auto; display: block; }
+    .top-brand-text { font-weight: 800; color: var(--brand-amber); text-decoration: none; font-size: 14px; }
+
+    .venue-subnav {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 2px 0 8px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .venue-subnav::-webkit-scrollbar { display: none; }
+    .venue-tab {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      color: #324150;
+      background: #FFFFFF;
+      border: 1.5px solid #CFD7E0;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .venue-tab:hover { background: #EEF3F8; }
+    .venue-tab.active {
+      background: var(--brand-amber);
+      border-color: var(--brand-amber);
+      color: #FFFFFF;
+    }
+
+    .site-footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--color-muted);
+    }
+    .brand-link img { height: 30px; width: auto; display: block; }
+    .site-footer a { color: var(--brand-sage); font-weight: 600; text-decoration: none; }
+
+    .hero-box {
+      background: linear-gradient(135deg, #274839 0%, #3E634D 100%);
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 15px 16px 14px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(20, 47, 86, 0.14);
+    }
+    .hero-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 3px;
+    }
+    .hero-box h1 {
+      margin: 0 0 5px;
+      font-size: 20px;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+    .hero-sub {
+      margin: 0 0 11px;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.48;
+    }
+    .progress-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 10px;
+      padding: 8px 11px;
+    }
+    .progress-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1 1 200px;
+    }
+    .progress-text {
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .progress-bar-bg {
+      flex: 1;
+      min-width: 70px;
+      max-width: 180px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: #7CE0A8;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .hero-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .hero-btn:hover { background: rgba(255, 255, 255, 0.26); }
+    .hero-btn-map {
+      background: #FDF3E4;
+      color: #7C4416;
+      border-color: #F3D5AE;
+    }
+    .map-drawer {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .map-drawer.open { display: block; }
+    .map-drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+    .map-drawer img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+      cursor: zoom-in;
+    }
+
+    .console {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(247, 246, 242, 0.97);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 7px 0 8px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #E2E6EC;
+    }
+    .search-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .search-box {
+      position: relative;
+      flex: 1 1 260px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 8px 30px 8px 11px;
+      border: 1.5px solid #C5CED8;
+      border-radius: 9px;
+      font-size: 14px;
+      background: #FFFFFF;
+      color: var(--color-text);
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--brand-navy); }
+    .search-clear {
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--color-muted);
+      font-size: 18px;
+      line-height: 1;
+      padding: 4px 6px;
+      cursor: pointer;
+      display: none;
+    }
+    .toggle-group {
+      display: inline-flex;
+      border: 1px solid #C8D0D9;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--color-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 9px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid #E0E5EB; }
+    .seg-btn.active {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+    }
+
+    .pill-scroll {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 3px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .pill-scroll::-webkit-scrollbar { display: none; }
+    .pill-scroll + .pill-scroll { margin-top: 5px; }
+
+    .zone-pill, .role-pill, .book-pill {
+      flex: 0 0 auto;
+      border: 1px solid #CFD6DF;
+      background: #FFFFFF;
+      color: #36414C;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .zone-pill.active {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #FFFFFF;
+    }
+    .book-pill {
+      background: #FFFDF8;
+      border-color: #E7D2B8;
+      color: #78471E;
+    }
+    .book-pill.active {
+      background: var(--brand-amber);
+      border-color: var(--brand-amber);
+      color: #FFFFFF;
+    }
+    .role-pill {
+      font-size: 12px;
+      padding: 4.5px 10px;
+      background: #F2F4F7;
+    }
+    .role-pill.active {
+      background: var(--brand-sage);
+      border-color: var(--brand-sage);
+      color: #FFFFFF;
+    }
+    .role-pill.quiz-pill.active {
+      background: #8C2D19;
+      border-color: #8C2D19;
+      color: #FFFFFF;
+    }
+
+    .zone-banner {
+      background: #FFFFFF;
+      border-left: 4px solid var(--brand-navy);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin: 4px 0 10px;
+      font-size: 13px;
+      color: var(--color-muted);
+      border-top: 1px solid var(--border-light);
+      border-right: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .zone-banner strong { color: var(--brand-navy); }
+
+    .ext-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--color-muted);
+      margin-bottom: 8px;
+    }
+    .ext-chip {
+      display: inline-flex;
+      align-items: center;
+      background: #FFFFFF;
+      border: 1px solid #CFD7E0;
+      color: var(--brand-navy);
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 12px;
+    }
+    .ext-chip:hover { background: #EEF3F8; }
+
+    .status-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--color-muted);
+      margin: 0 2px 8px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    #catalog-section {
+      scroll-margin-top: 215px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 12px;
+    }
+    .sp-card {
+      scroll-margin-top: 215px;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      border-radius: 13px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 1px 3px rgba(20, 35, 55, 0.05);
+    }
+    .sp-card.is-spotted {
+      border-color: #4D8B68;
+      background: #FCFDFC;
+    }
+    .photo-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #E8EEF3;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .photo-badges {
+      position: absolute;
+      left: 8px;
+      top: 8px;
+      right: 92px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      pointer-events: none;
+    }
+    .badge-zone {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.93);
+      color: var(--brand-navy);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+    }
+    .spot-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      border: 1.5px solid rgba(20, 47, 86, 0.22);
+      background: rgba(255, 255, 255, 0.95);
+      color: #2A3642;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+    .spot-btn.on {
+      background: #2E6F4E;
+      border-color: #2E6F4E;
+      color: #FFFFFF;
+    }
+    .zoom-hint {
+      position: absolute;
+      right: 8px;
+      bottom: 7px;
+      background: rgba(15, 25, 38, 0.62);
+      color: #FFFFFF;
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
+    .card-body {
+      padding: 11px 13px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+    }
+    .title-block {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .speak-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #F0F5FA;
+      border: 1px solid #C8D8E8;
+      color: var(--brand-navy);
+      font-family: var(--font-en);
+      font-size: 16.5px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .speak-btn:hover { background: #DCE9F6; }
+    .speak-icon {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--brand-amber);
+      font-family: var(--font-zh);
+    }
+    .zh-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--color-text);
+    }
+    .sub-meta {
+      font-size: 12px;
+      color: var(--color-muted);
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .ipa-txt { font-family: var(--font-en); color: #4A5568; }
+    .sci-txt { font-style: italic; font-family: var(--font-en); }
+    .ext-mini-link {
+      color: var(--brand-sage);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 11.5px;
+    }
+    .ext-mini-link:hover { text-decoration: underline; }
+
+    .pron-note {
+      font-size: 12px;
+      color: #6B421B;
+      background: #F9F5EE;
+      border-left: 3px solid #C79C6B;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 13.5px;
+      line-height: 1.48;
+    }
+    .info-item {
+      background: #F6F8FA;
+      border-radius: 8px;
+      padding: 6px 9px;
+    }
+    .info-item.tw-box { background: #F1F7F3; }
+    .info-label {
+      font-weight: 800;
+      color: var(--brand-navy);
+      margin-right: 4px;
+    }
+    .info-item.tw-box .info-label { color: var(--brand-sage); }
+
+    /* Cross-Book Appearance Stack */
+    .app-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 3px;
+      padding-top: 6px;
+      border-top: 1px dashed #DCE2E8;
+    }
+    .app-box {
+      background: #FFFDF8;
+      border: 1px solid #EEDCC4;
+      border-radius: 9px;
+      padding: 7px 9px;
+      font-size: 12.5px;
+      line-height: 1.46;
+    }
+    .app-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .app-book-tag {
+      font-weight: 800;
+      color: #7A4315;
+      background: #FCEFD9;
+      padding: 2px 7px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 12px;
+    }
+    a.app-book-tag:hover { background: #F8E2BC; }
+    .phonics-chip {
+      font-size: 11px;
+      font-weight: 800;
+      color: #8C2D19;
+      background: #FDF2F0;
+      border: 1px solid #F1CFC9;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-family: var(--font-en);
+    }
+    .yt-clip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid #D97E38;
+      background: #FFF6EC;
+      color: #9A4810;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2.5px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .yt-clip-btn:hover { background: #FDE8CE; }
+    .app-vs-real {
+      color: #362E26;
+      margin-bottom: 3px;
+    }
+    .app-story {
+      color: var(--color-muted);
+      font-size: 12px;
+    }
+
+    /* Quick List Mode */
+    .quick-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .ql-row {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      border-radius: 11px;
+      padding: 8px 10px;
+      display: grid;
+      grid-template-columns: 74px 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+    .ql-row.is-spotted {
+      border-color: #4D8B68;
+      background: #F7FBF8;
+    }
+    .ql-thumb {
+      width: 74px;
+      height: 56px;
+      border-radius: 7px;
+      object-fit: cover;
+      background: #E8EEF3;
+      cursor: zoom-in;
+      display: block;
+    }
+    .ql-main { min-width: 0; }
+    .ql-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+    .ql-speak {
+      border: 1px solid #C8D8E8;
+      background: #F0F5FA;
+      color: var(--brand-navy);
+      font-family: var(--font-en);
+      font-weight: 800;
+      font-size: 14px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .ql-zh { font-weight: 800; font-size: 14.5px; }
+    .ql-id { font-size: 12.5px; color: var(--color-muted); line-height: 1.4; }
+    .ql-check {
+      border: 1.5px solid #C5CFD9;
+      background: #FFFFFF;
+      color: #2A3642;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 8px 11px;
+      border-radius: 9px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ql-check.on {
+      background: #2E6F4E;
+      border-color: #2E6F4E;
+      color: #FFFFFF;
+    }
+
+    /* Quiz Panel */
+    .quiz-panel {
+      display: none;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      border-radius: 14px;
+      padding: 16px;
+      max-width: 560px;
+      margin: 8px auto 16px;
+    }
+    .quiz-panel.open { display: block; }
+    .quiz-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 10px;
+      background: #E8EEF3;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .quiz-clue {
+      font-size: 13.5px;
+      color: var(--color-muted);
+      background: #F6F8FA;
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .quiz-opts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 440px) {
+      .quiz-opts { grid-template-columns: 1fr; }
+    }
+    .quiz-opt {
+      border: 1.5px solid #CFD7E0;
+      background: #FFFFFF;
+      border-radius: 10px;
+      padding: 9px 11px;
+      text-align: left;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-text);
+    }
+    .quiz-opt.correct { border-color: #2E6F4E; background: #EAF5EE; color: #1D5236; }
+    .quiz-opt.wrong { border-color: #C97A63; background: #FDF3F0; color: #7D3320; }
+    .quiz-feedback { font-size: 13.5px; min-height: 22px; margin-bottom: 8px; font-weight: 700; color: var(--brand-navy); }
+    .quiz-next {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 9px;
+      padding: 9px 16px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .empty-box {
+      background: #FFFFFF;
+      border: 1px dashed #C8D0DA;
+      border-radius: 12px;
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--color-muted);
+      font-size: 14px;
+    }
+
+    /* Modals (Photo Zoom & Official YouTube Timestamp Preview) */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(12, 22, 34, 0.8);
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #FFFFFF;
+      border-radius: 14px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 14px;
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.32);
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .modal-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--brand-navy);
+      margin: 0;
+    }
+    .modal-close {
+      border: 1px solid #CFD6DF;
+      background: #F5F7F9;
+      color: var(--color-text);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .modal-img {
+      width: 100%;
+      max-height: 60vh;
+      object-fit: contain;
+      background: #F1F4F8;
+      border-radius: 9px;
+      display: block;
+      margin-bottom: 10px;
+    }
+    .modal-credit { font-size: 12px; color: var(--color-muted); margin-top: 6px; }
+
+    .yt-frame-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0F172A;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .yt-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .timeline-cta-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, #FFFBF2 0%, #F9EBD4 100%);
+      border: 2px solid #D9A76A;
+      border-radius: 13px;
+      padding: 12px 15px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 6px rgba(139, 90, 43, 0.1);
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .timeline-cta-banner:hover {
+      transform: translateY(-1px);
+      border-color: #B86F35;
+    }
+    .tcb-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1 1 260px;
+    }
+    .tcb-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: #8C4A17;
+    }
+    .tcb-copy strong {
+      font-size: 16px;
+      color: #4A270B;
+      line-height: 1.35;
+    }
+    .tcb-copy span {
+      font-size: 12.8px;
+      color: #5C4633;
+      line-height: 1.48;
+    }
+    .tcb-btn {
+      background: #8C4A17;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 8px 13px;
+      border-radius: 9px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .zone-pill.is-skipped {
+      border-style: dashed;
+      background: #F4F5F7;
+      color: #6B7785;
+    }
+    .zone-pill.is-skipped.active {
+      border-style: solid;
+      background: #64748B;
+      border-color: #64748B;
+      color: #FFFFFF;
+    }
+
+    /* No-image Period Ribbon Card Header (museum.html) */
+    .ribbon-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 12px 7px;
+      border-top: 5px solid #6D513B;
+      border-bottom: 1px solid #ECEAE4;
+      background: linear-gradient(90deg, #FAF8F4 0%, #FFFFFF 100%);
+    }
+    .ribbon-badges {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+    .badge-period {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2.5px 8px;
+      border-radius: 6px;
+      color: #FFFFFF;
+      background: #5C4533;
+    }
+    .badge-truedino {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #FDF0EC;
+      color: #7D3F34;
+      border: 1px solid #E5B9AF;
+    }
+    .badge-aviandino {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #E8F2EF;
+      color: #21453D;
+      border: 1px solid #B5D2CA;
+    }
+    .badge-nondino {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #FEF3C7;
+      color: #92400E;
+      border: 1px solid #F5D58E;
+    }
+    .badge-extant {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #E6F4EC;
+      color: #1F5E3B;
+      border: 1px solid #B6DFC6;
+    }
+    .info-item.clade-box {
+      background: #FAF6F0;
+      border-left: 3px solid #835545;
+    }
+    .info-item.clade-box .info-label { color: #6B3328; }
+    .clade-path-line {
+      font-size: 12px;
+      font-weight: 700;
+      color: #5C4738;
+      margin-bottom: 3px;
+    }
+
+    /* Interactive 3-Tab Phylogenetic Classification & PanSci Guide Panel */
+    .phylo-panel {
+      background: #FFFFFF;
+      border: 2px solid #C8B8A6;
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(60, 42, 28, 0.07);
+    }
+    .phylo-summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .phylo-summary::-webkit-details-marker { display: none; }
+    .phylo-eyebrow {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: #7D3F34;
+      margin-bottom: 2px;
+    }
+    .phylo-summary strong {
+      font-size: 16.5px;
+      color: #2E2118;
+      line-height: 1.35;
+    }
+    .phylo-toggle-hint {
+      font-size: 12px;
+      font-weight: 800;
+      color: #6B5E4F;
+      background: #F4EFE8;
+      border: 1px solid #D8CEC0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .phylo-sub {
+      margin: 7px 0 10px;
+      font-size: 13px;
+      color: #54483D;
+      line-height: 1.5;
+    }
+    .phylo-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+      border-bottom: 1.5px solid #EAE3D9;
+      scrollbar-width: none;
+    }
+    .phylo-tabs::-webkit-scrollbar { display: none; }
+    .phylo-tab {
+      flex: 0 0 auto;
+      border: 1px solid #D6CBBF;
+      background: #FAF8F5;
+      color: #4F4337;
+      font-size: 12.8px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .phylo-tab.active {
+      background: #5B372A;
+      border-color: #5B372A;
+      color: #FFFFFF;
+    }
+    .phylo-pane { display: none; }
+    .phylo-pane.active { display: block; }
+
+    .clado-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .clado-tier {
+      background: #F8F6F2;
+      border: 1px solid #E2DAD0;
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .clado-checkpoint {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: #6B3D2E;
+      margin-bottom: 5px;
+    }
+    .clado-arrow {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: #5B372A;
+      background: #F3EDE4;
+      border-radius: 7px;
+      padding: 4px 8px;
+    }
+    .clado-split-2 {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 10px;
+    }
+    @media (max-width: 780px) {
+      .clado-split-2 { grid-template-columns: 1fr; }
+    }
+    .clado-empire {
+      border-radius: 11px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .emp-synapsid {
+      background: #F9F5EE;
+      border: 1.5px solid #D5C3AA;
+    }
+    .emp-sauropsid {
+      background: #F6F4F0;
+      border: 1.5px solid #C8B8AC;
+    }
+    .emp-head {
+      font-size: 13px;
+      font-weight: 800;
+      color: #3A271C;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #D2C4B4;
+    }
+    .clado-subbox {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid #D8CEC4;
+      border-left: 3.5px solid #835545;
+      border-radius: 9px;
+      padding: 8px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .clado-subbox.is-ornithodira {
+      border-left-color: #7D3F34;
+      background: #FFFDFB;
+    }
+    .clado-dino-core {
+      background: #FDF5F2;
+      border: 2px solid #7D3F34;
+      border-radius: 10px;
+      padding: 9px;
+    }
+    .dino-core-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .dino-core-head strong {
+      display: block;
+      font-size: 14.5px;
+      color: #6E281D;
+    }
+    .dino-core-head span {
+      font-size: 12px;
+      color: #5C3D34;
+      line-height: 1.45;
+    }
+    .dino-all-btn {
+      background: #7D3F34;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .dino-all-btn:hover, .dino-all-btn.active { background: #5B281F; box-shadow: 0 0 0 2px #E5A99C; }
+    .dino-triad {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 6px;
+    }
+
+    .clado-node {
+      width: 100%;
+      text-align: left;
+      background: #FFFFFF;
+      border: 1.5px solid #D4CBC0;
+      border-left: 4px solid #69624F;
+      border-radius: 8px;
+      padding: 7px 9px;
+      cursor: pointer;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    .clado-node:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 2px 6px rgba(45, 30, 20, 0.1);
+    }
+    .clado-node.active {
+      box-shadow: 0 0 0 2.5px #7D3F34;
+      background: #FFF9F2;
+    }
+    .clado-node.cn-basal { border-left-color: #504939; }
+    .clado-node.cn-synapsid { border-left-color: #8E653B; }
+    .clado-node.cn-pterosaur { border-left-color: #A17A3A; background: #FFFDF6; }
+    .clado-node.cn-dino { border-left-color: #7D3F34; }
+    .clado-node.cn-avian { border-left-color: #283F39; background: #F4F9F7; }
+    .cn-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 2px;
+    }
+    .cn-top strong {
+      font-size: 13px;
+      color: #2B2018;
+    }
+    .cn-cnt {
+      font-size: 11px;
+      font-weight: 800;
+      background: #EFEAE2;
+      color: #4D3F32;
+      padding: 1.5px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cn-desc {
+      font-size: 12px;
+      color: #5A5046;
+      line-height: 1.42;
+    }
+
+    .nd-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      gap: 12px;
+    }
+    .nd-card {
+      background: #FAF8F4;
+      border: 1px solid #DFD5C7;
+      border-top: 4px solid #835545;
+      border-radius: 10px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .nd-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: #7D3F34;
+    }
+    .nd-card h3 {
+      margin: 0;
+      font-size: 14.5px;
+      color: #2A1E16;
+      line-height: 1.38;
+    }
+    .nd-card ul {
+      margin: 0;
+      padding-left: 17px;
+      font-size: 12.6px;
+      color: #42382F;
+      line-height: 1.52;
+      flex: 1;
+    }
+    .nd-card li + li { margin-top: 5px; }
+    .nd-filter-btn {
+      align-self: flex-start;
+      border: 1px solid #835545;
+      background: #FFFFFF;
+      color: #6B3328;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .nd-filter-btn:hover { background: #FDF3EC; }
+
+    .pansci-box {
+      background: #FAF8F4;
+      border: 1px solid #DDD3C5;
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .pansci-box h3 {
+      margin: 0 0 7px;
+      font-size: 15.5px;
+      color: #4A251B;
+      line-height: 1.4;
+    }
+    .pansci-verdict {
+      background: #FFF6E8;
+      border-left: 4px solid #7D3F34;
+      padding: 8px 11px;
+      border-radius: 6px;
+      font-size: 13.2px;
+      font-weight: 700;
+      color: #382419;
+      line-height: 1.52;
+      margin-bottom: 9px;
+    }
+    .pansci-truths {
+      margin: 0 0 10px;
+      padding-left: 18px;
+      font-size: 12.8px;
+      color: #3B322B;
+      line-height: 1.55;
+    }
+    .pansci-truths li + li { margin-top: 5px; }
+    .hyp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 9px;
+    }
+    .hyp-card {
+      background: #FFFFFF;
+      border: 1px solid #D9CFC1;
+      border-radius: 9px;
+      padding: 10px 11px;
+      font-size: 12.6px;
+      line-height: 1.5;
+    }
+    .hyp-card strong {
+      display: block;
+      color: #5B372A;
+      font-size: 13.2px;
+      margin-bottom: 5px;
+    }
+    .hyp-tree {
+      background: #F5F0E8;
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-weight: 700;
+      color: #2E231B;
+      margin-bottom: 6px;
+      font-size: 12.2px;
+    }
+    .hyp-card p { margin: 0; color: #52473D; }
+
+    .anat-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 9px;
+      margin: 4px 0 8px;
+      font-family: var(--font-zh);
+    }
+
+    .ribbon-spot-btn {
+      border: 1.5px solid #C5CFD9;
+      background: #FFFFFF;
+      color: #2A3642;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4.5px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ribbon-spot-btn.on {
+      background: #2E6F4E;
+      border-color: #2E6F4E;
+      color: #FFFFFF;
+    }
+
+    .respelling-pill {
+      display: inline-block;
+      font-family: var(--font-en);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #7A4315;
+      background: #FDF4E6;
+      border: 1px solid #EBD3B0;
+      padding: 2px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .ql-row.no-thumb {
+      grid-template-columns: 1fr auto;
+      border-left-width: 5px;
+      padding-left: 11px;
+    }
+
+    .credits-details {
+      margin-top: 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 11px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--color-muted);
+    }
+    .credits-details summary { cursor: pointer; font-weight: 700; color: var(--color-lang); }
+    .credits-details p { margin: 8px 0 0; line-height: 1.6; }
+    .museum-jump-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      background: #FFFFFF;
+      border: 1.5px solid #D5C8B8;
+      border-radius: 11px;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 4px rgba(45, 30, 20, 0.06);
+    }
+    .mjb-label {
+      font-size: 12px;
+      font-weight: 800;
+      color: #6E5D4F;
+      margin-right: 2px;
+    }
+    .mjb-btn {
+      display: inline-flex;
+      align-items: center;
+      border: 1.5px solid #CBBBA6;
+      background: #FAF6EE;
+      color: #3A271C;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 5.5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.12s ease, transform 0.1s ease;
+    }
+    .mjb-btn:hover { background: #F1E8DA; transform: translateY(-1px); }
+    .mjb-btn.mjb-tree {
+      background: #FDF0EC;
+      border-color: #C77E6E;
+      color: #6E281D;
+    }
+    .mjb-btn.mjb-tree:hover { background: #FBE2DA; }
+    .mjb-btn.mjb-ext {
+      background: #5B372A;
+      border-color: #5B372A;
+      color: #FFFDF9;
+    }
+    .mjb-btn.mjb-ext:hover { background: #46281E; }
+
+  </style>
+  <link rel="stylesheet" href="./assets/brand/site_nav.css">
+</head>
+<body>
+  <header class="bb-site-nav no-print" id="bb-site-nav" role="banner">
+    <nav class="bb-site-nav-inner" aria-label="全站主導覽">
+      <a class="bb-nav-btn bb-nav-home" href="./index.html">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><img class="bb-nav-badge" src="./assets/brand/badge_round_navy.png" alt=""></span>
+        <span class="bb-nav-label">首頁</span>
+      </a>
+      <button type="button" class="bb-nav-btn bb-nav-top-btn" data-bb-top>
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg></span>
+        <span class="bb-nav-label">回頂端</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-more-btn" data-bb-more-btn aria-expanded="false" aria-controls="bb-nav-more-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></span>
+        <span class="bb-nav-label">更多</span>
+      </button>
+    </nav>
+    <div class="bb-nav-panel" id="bb-nav-more-panel" role="region" aria-label="更多頁面選單">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>快速前往</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <ul class="bb-nav-menu-list">
+          <li><a class="bb-nav-menu-link" href="./ladder.html#footprint"><span>共讀日常與足跡（打卡）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./ladder.html"><span>聽讀分階備料箱</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./guide.html"><span>分階說明與日常做法</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./phonics.html"><span>Phonics 拼讀索引</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./games.html"><span>親子小遊戲</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./vocab.html"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link is-current" href="./outing.html" aria-current="page"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">目前頁面</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="bb-nav-backdrop no-print" id="bb-nav-backdrop" aria-hidden="true"></div>
+  <script src="./assets/brand/site_nav.js" defer></script>
+  <div class="wrap" id="top">
+    <nav class="venue-subnav" aria-label="逛展小幫手四大場館切換"><a class="venue-tab" href="./outing.html">逛展總覽</a><a class="venue-tab" href="./aquarium.html">逛水族館（30）</a><a class="venue-tab active" href="./zoo.html">逛動物園（22）</a><a class="venue-tab" href="./outing.html#art">逛美術館</a><a class="venue-tab" href="./museum.html">逛博物館＆恐龍（78）</a></nav>
+
+    <header class="hero-box">
+      <div class="hero-eyebrow">OUTING COMPANION｜逛動物園單手速查</div>
+      <h1>逛動物園小幫手｜跨繪本野生動物真實圖鑑</h1>
+      <p class="hero-sub">把讀過的動物繪本帶進木柵動物園、六福村與奇美標本廳！依園區館別篩選，內建「繪本畫法 vs. 真動物破梗」、頁內官方影片秒數回看與英美發音。</p>
+      <div class="progress-row">
+        <div class="progress-left">
+          <span class="progress-text" id="progress-text">動物園尋寶紀錄：0 / 22</span>
+          <div class="progress-bar-bg" aria-hidden="true"><div class="progress-bar-fill" id="progress-fill"></div></div>
+        </div>
+        <div class="hero-actions">
+          
+          <button type="button" class="hero-btn" onclick="resetSpotted()">重置打勾</button>
+        </div>
+      </div>
+    </header>
+
+    
+    
+    
+    
+
+    <section class="console" aria-label="展區與繪本篩選控制台">
+      <div class="search-row">
+        <div class="search-box">
+          <input type="search" id="search-input" class="search-input" placeholder="搜中英文、繪本破梗特徵或館區（例：兔耳、黑斑、木柵、Xpark…）" oninput="onSearchInput(this.value)">
+          <button type="button" id="search-clear" class="search-clear" onclick="clearSearch()" aria-label="清除搜尋">&times;</button>
+        </div>
+        <div class="toggle-group" role="group" aria-label="英語發音口音切換">
+          <button type="button" class="seg-btn active" id="acc-gb" onclick="setAccent('en-GB')">英式 UK</button>
+          <button type="button" class="seg-btn" id="acc-us" onclick="setAccent('en-US')">美式 US</button>
+        </div>
+        <div class="toggle-group" role="group" aria-label="檢視模式切換">
+          <button type="button" class="seg-btn active" id="view-card" onclick="setViewMode('card')">大圖卡</button>
+          <button type="button" class="seg-btn" id="view-list" onclick="setViewMode('list')">速查表</button>
+        </div>
+      </div>
+
+      <div class="pill-scroll" role="group" aria-label="館區或地質年代篩選">
+        <button type="button" class="zone-pill active" data-zone="ALL" onclick="setZone('ALL')">全部館區（22）</button><button type="button" class="zone-pill" data-zone="savanna" onclick="setZone('savanna')">非洲草原巨獸區（9）</button><button type="button" class="zone-pill" data-zone="birds" onclick="setZone('birds')">鳥園與水禽區（4）</button><button type="button" class="zone-pill" data-zone="desert_night" onclick="setZone('desert_night')">沙漠與夜行館區（6）</button><button type="button" class="zone-pill" data-zone="reptile_bug" onclick="setZone('reptile_bug')">兩棲爬蟲與昆蟲館（3）</button>
+      </div>
+
+      <div class="pill-scroll" role="group" aria-label="登場繪本篩選">
+        <button type="button" class="book-pill active" data-book="ALL" onclick="setBook('ALL')">全部繪本</button><button type="button" class="book-pill" data-book="JD_The_Ugly_Five" onclick="setBook('JD_The_Ugly_Five')">The Ugly Five（22）</button><button type="button" class="book-pill" data-book="Dear_Zoo" onclick="setBook('Dear_Zoo')">Dear Zoo（2）</button><button type="button" class="book-pill" data-book="Marta_The_Tortoise" onclick="setBook('Marta_The_Tortoise')">Marta Tortoise（1）</button><button type="button" class="book-pill" data-book="Flamingo_Book" onclick="setBook('Flamingo_Book')">Flamingo（1）</button>
+      </div>
+
+      <div class="pill-scroll" role="group" aria-label="角色分組與尋找狀態">
+        <button type="button" class="role-pill active" data-role="ALL" onclick="setRole('ALL')">全部動物（22）</button><button type="button" class="role-pill" data-role="ugly5" onclick="setRole('ugly5')">醜陋五霸主角（5）</button><button type="button" class="role-pill" data-role="big5" onclick="setRole('big5')">非洲五霸＆草原明星（7）</button><button type="button" class="role-pill" data-role="little5" onclick="setRole('little5')">非洲五小（名字雙關）（5）</button><button type="button" class="role-pill" data-role="shy5" onclick="setRole('shy5')">非洲五害羞（夜行挖洞）（5）</button><button type="button" class="role-pill" data-role="unspotted" onclick="setRole('unspotted')">尚未找到</button><button type="button" class="role-pill" data-role="spotted" onclick="setRole('spotted')">已找到 ✓</button><button type="button" class="role-pill quiz-pill" id="btn-quiz-mode" onclick="toggleQuizMode()">認動物小考驗</button>
+      </div>
+    </section>
+
+    <div class="zone-banner" id="zone-banner" style="display:none;"></div>
+    <div class="ext-bar"><span>進階官方資料庫：</span><a class="ext-chip" href="https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202" target="_blank" rel="noopener noreferrer">臺北市立動物園 14 館線上圖鑑 ↗</a></div>
+
+    <section class="quiz-panel" id="quiz-panel" aria-label="看真實照片認繪本角色（不計時、無扣分）">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <strong style="color:var(--brand-navy);font-size:15px;">看真實照片認繪本角色（不計時、無扣分）</strong>
+        <button type="button" class="modal-close" onclick="toggleQuizMode(false)">返回圖鑑速查</button>
+      </div>
+      <img class="quiz-photo" id="quiz-photo" alt="題目照片">
+      <div class="quiz-clue" id="quiz-clue"></div>
+      <div class="quiz-opts" id="quiz-opts"></div>
+      <div class="quiz-feedback" id="quiz-feedback"></div>
+      <button type="button" class="quiz-next" onclick="nextQuizQuestion()">下一題 &rarr;</button>
+    </section>
+
+    <div id="catalog-section">
+      <div class="status-line">
+        <span id="result-count">顯示 22 / 22 種</span>
+        <span>點英文名聽發音｜點「▶ 看書裡畫面」頁內回看官方授權朗讀片段</span>
+      </div>
+      <main id="catalog-container" class="cards-grid"></main>
+    </div>
+
+    <details class="credits-details">
+      <summary>真實生態攝影來源與開放授權標註（Wikimedia Commons，共 22 幅）</summary>
+      <p>本圖鑑專為親子逛展實地對照設計，真實物種生態照均取自 Wikimedia Commons 開放授權或公眾領域圖庫；頁內影片預覽採用 BBC CBeebies 官方頻道公開開放嵌入之 YouTube 播放器（零本地擷取原書插圖）：(1) Wildebeest（牛羚（角馬））— Charles J. Sharp, File:Blue_wildebeest_(Connochaetes_taurinus_taurinus)_female_and_calf.jpg (CC BY-SA 4.0)；(2) Spotted Hyena（斑點鬣狗）— Charles J. Sharp, File:Spotted_hyena_(Crocuta_crocuta).jpg (CC BY-SA 4.0)；(3) Lappet-faced Vulture（肉垂禿鷲）— Yathin sk, File:2012-lappet-faced-vulture.jpg (CC BY-SA 3.0)；(4) Warthog（疣豬）— Charles J. Sharp, File:Southern_warthog_(Phacochoerus_africanus_sundevallii)_male.jpg (CC BY-SA 4.0)；(5) Marabou Stork（非洲禿鸛）— Charles J. Sharp, File:Marabou_stork_(Leptoptilos_crumenifer).jpg (CC BY-SA 4.0)；(6) Lion（非洲獅）— Giles Laurent, File:020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg (CC BY-SA 4.0)；(7) Leopard（花豹）— Charles J. Sharp, File:Leopard (Panthera pardus pardus) Kruger.jpg (CC BY-SA 4.0)；(8) African Elephant（非洲象）— Giles Laurent, File:178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg (CC BY-SA 4.0)；(9) Rhinoceros (White Rhino)（犀牛（白犀牛））— Giles Laurent, File:109 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg (CC BY-SA 4.0)；(10) African Buffalo（非洲水牛）— Charles J. Sharp, File:African buffalo (Syncerus caffer caffer) male with cattle egret.jpg (CC BY-SA 4.0)；(11) Kudu (Greater Kudu)（大捻角羚）— L0k1m0nk33 at English Wikipedia, File:Male greater kudu.jpg (CC BY-SA 3.0)；(12) Flamingo（紅鶴（火烈鳥））— Giles Laurent, File:010 Greater flamingos male and female in the Camargue during mating season Photo by Giles Laurent.jpg (CC BY-SA 4.0)；(13) Leopard Tortoise（豹紋陸龜）— Bernard DUPONT from FRANCE, File:Leopard Tortoise (Stigmochelys pardalis) (17331907085).jpg (CC BY-SA 2.0)；(14) Rhinoceros Beetle（犀角金龜（獨角仙類））— Hectonichus, File:Oryctes nasicornis-002.jpg (CC BY-SA 3.0)；(15) Buffalo Weaver（水牛織布鳥）— Bernard DUPONT from FRANCE, File:Red-billed Buffalo Weaver (Bubalornis niger) (33142532726).jpg (CC BY-SA 2.0)；(16) Elephant Shrew (Sengi)（象鼩）— Yathin sk, File:Bushveld-elephant-shrew.jpg (CC BY-SA 3.0)；(17) Ant Lion（蟻獅（沙豬／蟻蛉幼蟲））— Djzanni, File:Antlion larva.jpg (CC0)；(18) Meerkat（狐獴）— Charles J. Sharp, File:Meerkat (Suricata suricatta) Tswalu.jpg (CC BY-SA 4.0)；(19) Porcupine (Cape Porcupine)（豪豬（南非豪豬））— Steven Lek, File:Hystrix africaeaustralis Blijdorp Rotterdam.JPG (CC BY-SA 4.0)；(20) Aardvark（土豚）— Kelly Abram, File:Orycteropus afer 175359469.jpg (CC BY 4.0)；(21) Aardwolf（土狼）— Stefan Haag, File:Aardwolf, Buffalo Springs National Park, Kenya 1 (cropped).jpg (CC BY 4.0)；(22) Bat-eared Fox（大耳狐）— Yathin S Krishnappa, File:Otocyon megalotis - Etosha 2014.jpg (CC BY-SA 3.0)。</p>
+    </details>
+
+    <footer class="site-footer">
+      <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
+      <div>你的逛展打勾紀錄僅存於本機瀏覽器，不回傳任何個人資料｜<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>｜更新：2026-12-28</div>
+      <div style="font-size:12px; opacity:0.8;">本網站使用 Google Analytics 匿名瀏覽統計，以協助改善內容。</div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="photo-modal" onclick="closePhotoModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h2 class="modal-title" id="modal-title">放大檢視</h2>
+        <button type="button" class="modal-close" onclick="closePhotoModal()">關閉</button>
+      </div>
+      <img class="modal-img" id="modal-img" src="" alt="">
+      <div id="modal-body"></div>
+      <div class="modal-credit" id="modal-credit"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="yt-modal" onclick="closeYtModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <h2 class="modal-title" id="yt-modal-title">官方朗讀影片定點畫面</h2>
+        <button type="button" class="modal-close" onclick="closeYtModal()">關閉視窗</button>
+      </div>
+      <div class="yt-frame-wrap" id="yt-frame-wrap"></div>
+      <div id="yt-modal-note" style="font-size:13.5px;line-height:1.5;background:#FFFDF8;border:1px solid #EEDCC4;border-radius:8px;padding:8px 10px;margin-bottom:8px;"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--color-muted);">
+        <span>來源：BBC CBeebies 官方授權公開頻道（YouTube 官方內嵌串流）</span>
+        <a id="yt-fallback-link" href="#" target="_blank" rel="noopener noreferrer" style="color:var(--brand-amber);font-weight:800;text-decoration:none;">於 YouTube App 開啟此秒數 &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var SPECIES = [{"num": 1, "id": "wildebeest", "en": "Wildebeest", "speak_en": "wildebeest", "zh": "牛羚（角馬）", "aliases": "醜陋五霸 東非大遷徙 鬍鬚 細腿", "ipa": "/ˈwɪl.də.biːst/ (n.)", "zone": "savanna", "role_cat": "ugly5", "pron_note": "源自南非荷蘭語「野獸（wild beast）」，注意中間 e 發輕音 /ə/：WIL-duh-beest。", "quick_id": "寬平如割草機的大嘴巴、厚實高聳肩頸、下巴垂著淺色長鬍鬚，搭配專門長途遷徙的細長四肢與向內彎的牛角。", "tw_venue": "台灣動物園目前無常設活體（木柵非洲區可看同為大型螺旋角羚羊的斑哥條紋羚；台南奇美博物館動物廳有 1:1 真實牛羚標本！）。", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "臺北市立動物園圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "醜陋五霸 #1｜開場主角", "phonics_tag": "[sp-] spindly", "book_vs_real": "繪本畫法破梗：Axel 把牠的薑黃色下巴鬍鬚（gingery beard）、壯胸膛配竹竿細腿（spindly legs）誇張放大，對照真照片還原度超高！", "story_note": "第一個登場自嘲長相平庸（plain）、邊走邊唱「我是醜八怪」召集俱樂部的團長。", "yt_id": "pSzi-16n3hg", "yt_start": 62, "yt_end": 98, "yt_label": "01:02", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Connochaetes taurinus", "img": "01_wildebeest.webp", "commons_file": "Blue_wildebeest_(Connochaetes_taurinus_taurinus)_female_and_calf.jpg", "artist": "Charles J. Sharp", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/01_wildebeest.webp"}, {"num": 2, "id": "spotted_hyena", "en": "Spotted Hyena", "speak_en": "spotted hyena", "zh": "斑點鬣狗", "aliases": "醜陋五霸 笑聲 嚼骨頭 木柵非洲區", "ipa": "/ˈspɒt.ɪd haɪˈiː.nə/ (n.)", "zone": "savanna", "role_cat": "ugly5", "pron_note": "hyena 重音在第二音節 /haɪˈiː.nə/。", "quick_id": "前腿比後腿長形成明顯「前高後低」的斜背，脖子粗壯如牛（咬合力能直接咬碎大骨頭），全身佈滿不規則深色斑點與圓耳朵。", "tw_venue": "台灣看得到活體！臺北市立動物園「非洲動物區」常設展示（奇美博物館動物廳亦有標本）。", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵非洲動物區圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "醜陋五霸 #2｜咯咯笑成員", "phonics_tag": "[sp-] spiky / spotty", "book_vs_real": "繪本畫法破梗：書裡精準畫出牠「前高後低的斜背、刺刺頸毛（spiky mane）與全身斑點」，張嘴露出大牙正在啃骨頭！", "story_note": "第二位入團成員，自嘲叫聲像咯咯笑混著呻吟（giggles and groans）、最愛喀嚓嚼骨頭。", "yt_id": "pSzi-16n3hg", "yt_start": 115, "yt_end": 152, "yt_label": "01:55", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Crocuta crocuta", "img": "02_spotted_hyena.webp", "commons_file": "Spotted_hyena_(Crocuta_crocuta).jpg", "artist": "Charles J. Sharp", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/02_spotted_hyena.webp"}, {"num": 3, "id": "lappet_faced_vulture", "en": "Lappet-faced Vulture", "speak_en": "lappet-faced vulture", "zh": "肉垂禿鷲", "aliases": "醜陋五霸 清道夫 粉紅禿頭 食腐", "ipa": "/ˈlæp.ɪt feɪst ˈvʌl.tʃər/ (n.)", "zone": "birds", "role_cat": "ugly5", "pron_note": "lappet 指臉頰兩側下垂的皺褶皮瓣（肉垂）。", "quick_id": "翼展超過 2.5 公尺的非洲巨型猛禽！頭頸幾乎無毛呈粉紅色並垂著皮膚褶皺（鑽進腐肉覓食不沾羽毛，是超聰明的衛生演化！）。", "tw_venue": "台灣目前無肉垂禿鷲活體（台南奇美博物館動物廳有禿鷲標本；日本上野動物園、神戶動物王國可觀察近親禿鷲）。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "醜陋五霸 #3｜草原清道夫", "phonics_tag": "[gr-] gruesome / grisly", "book_vs_real": "繪本畫法破梗：書裡皺巴巴的粉紅光頭、下垂肉褶（folded skin flaps）與大彎喙完全寫實，一秒就能認出本尊！", "story_note": "從樹枝俯衝而下加入團隊的第三位成員，坦言自己吃腐肉雖然嚇人卻是草原清道夫。", "yt_id": "pSzi-16n3hg", "yt_start": 172, "yt_end": 212, "yt_label": "02:52", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Torgos tracheliotos", "img": "03_lappet_faced_vulture.webp", "commons_file": "2012-lappet-faced-vulture.jpg", "artist": "Yathin sk", "license": "CC BY-SA 3.0", "img_src": "./assets/zoo/03_lappet_faced_vulture.webp"}, {"num": 4, "id": "warthog", "en": "Warthog", "speak_en": "warthog", "zh": "疣豬", "aliases": "醜陋五霸 彭彭 獅子王 六福村 獠牙 跪著吃草", "ipa": "/ˈwɔːt.hɒɡ/ (n.)", "zone": "savanna", "role_cat": "ugly5", "pron_note": "wart（肉疣）＋ hog（豬）；英式唸 /ˈwɔːt.hɒɡ/，美式捲舌 /ˈwɔːrt.hɑːɡ/。", "quick_id": "上彎的兩對大獠牙、臉頰突出的防撞軟骨墊（肉疣），奔跑時細尾巴會像「小天線一樣筆直豎向天空」，且習慣前膝跪地吃短草！", "tw_venue": "新竹「六福村主題遊樂園（非洲部落）」可搭猛獸巴士／小火車看到真實疣豬活體！奇美博物館動物廳亦有標本。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "醜陋五霸 #4｜泥巴澡高手", "phonics_tag": "[br-] bristly", "book_vs_real": "繪本畫法破梗：書裡把牠臉上的凸起肉疣（warts）、剛毛背鬃與彎彎大獠牙畫得活靈活現，還重現了牠超愛滾泥巴防曬的習性！", "story_note": "第四位入團成員，也是《獅子王》彭彭（Pumbaa）的真實物種。", "yt_id": "pSzi-16n3hg", "yt_start": 230, "yt_end": 268, "yt_label": "03:50", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Phacochoerus africanus", "img": "04_warthog.webp", "commons_file": "Southern_warthog_(Phacochoerus_africanus_sundevallii)_male.jpg", "artist": "Charles J. Sharp", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/04_warthog.webp"}, {"num": 5, "id": "marabou_stork", "en": "Marabou Stork", "speak_en": "marabou stork", "zh": "非洲禿鸛", "aliases": "醜陋五霸 喉囊 木柵鳥園 送子鳥近親", "ipa": "/ˈmær.ə.buː stɔːk/ (n.)", "zone": "birds", "role_cat": "ugly5", "pron_note": "", "quick_id": "身高達 1.5 公尺的巨鳥！粉紅禿頭、厚重楔形大長喙，胸前掛著一個粉紅色像香腸般晃動的充氣「喉囊」（用來散熱與發聲求偶）。", "tw_venue": "台灣必看活體！臺北市立動物園「鳥園」就有常設飼養真實的非洲禿鸛，站起來幾乎跟小學生一樣高！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵鳥園動物圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "醜陋五霸 #5｜壓軸巨鳥", "phonics_tag": "[st-] stork", "book_vs_real": "繪本畫法破梗：書裡精準畫出牠像穿黑西裝外套的背羽、細長白腿，以及脖子下那個晃來晃去的「粉紅喉囊（dingly-dangly pink sack）」！", "story_note": "壓軸登場湊齊「醜陋五霸」的第五位成員；傍晚五隻動物的寶寶一起跑出來唱出暖心結局《The Lovely Five》。", "yt_id": "pSzi-16n3hg", "yt_start": 288, "yt_end": 332, "yt_label": "04:48", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Leptoptilos crumenifer", "img": "05_marabou_stork.webp", "commons_file": "Marabou_stork_(Leptoptilos_crumenifer).jpg", "artist": "Charles J. Sharp", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/05_marabou_stork.webp"}, {"num": 6, "id": "lion", "en": "Lion", "speak_en": "lion", "zh": "非洲獅", "aliases": "非洲五霸 Big Five 鬃毛 萬獸之王 木柵非洲區", "ipa": "/ˈlaɪ.ən/ (n.)", "zone": "savanna", "role_cat": "big5", "pron_note": "", "quick_id": "成年雄獅擁有環繞頭頸的濃密深色鬃毛（mane），是唯一群居（獅群 pride）的大型貓科動物，白天常在樹蔭下睡覺休息。", "tw_venue": "臺北市立動物園「非洲動物區」、新竹六福村非洲部落皆有非洲獅活體展示。", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵非洲動物區圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五霸對照組｜開場美男", "phonics_tag": "[-eɪn] plain / mane", "book_vs_real": "繪本畫法破梗：開場第一句就躺在草原上優雅梳理華麗金色鬃毛（grooming his glorious mane），作為醜陋五霸的顏值對照組！", "story_note": "《The Ugly Five》第一頁登場的「非洲五霸（Big Five）」代表。", "yt_id": "pSzi-16n3hg", "yt_start": 36, "yt_end": 55, "yt_label": "00:36", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}, {"book_id": "Dear_Zoo", "book_short": "Dear Zoo", "role_badge": "翻翻箱動物｜Too fierce!", "phonics_tag": "", "book_vs_real": "在《Dear Zoo》木條鐵籠翻翻頁裡張嘴吼叫：「太兇猛了（He was too fierce!），所以我把牠送回去！」", "story_note": "幼兒最熟悉的動物園翻翻書經典角色，站在獅子展區前最適合複習 fierce！", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "Dear Zoo（親愛的動物園）", "book_live_url": ""}], "sci_name": "Panthera leo", "img": "06_lion.webp", "commons_file": "020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg", "artist": "Giles Laurent", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/06_lion.webp"}, {"num": 7, "id": "leopard", "en": "Leopard", "speak_en": "leopard", "zh": "花豹", "aliases": "非洲五霸 Big Five 玫瑰斑 爬樹 獵豹差異", "ipa": "/ˈlep.əd/ (n.)", "zone": "savanna", "role_cat": "big5", "pron_note": "注意字母 o 不發音，唸 /ˈlep.əd/（英）或 /ˈlep.ɚd/（美）。", "quick_id": "身上是空心梅花狀「玫瑰斑（中間無黑點，中間有黑點的是美洲豹；臉上有兩條黑淚痕實心圓點的是獵豹 Cheetah）」，極擅長爬樹藏獵物！", "tw_venue": "新竹六福村與高雄壽山動物園曾展示花豹／美洲豹；木柵動物園雨林館／溫帶區可對照觀察花紋相似的美洲豹、雲豹與石虎。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五霸對照組｜開場明星", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：第一跨頁威風凜凜趴在岩石／樹枝上的斑點大貓（The leopard looked great），同時也是書末「豹紋陸龜」呼應的本尊。", "story_note": "非洲五霸（Big Five）成員之一。", "yt_id": "pSzi-16n3hg", "yt_start": 48, "yt_end": 62, "yt_label": "00:48", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Panthera pardus", "img": "07_leopard.webp", "commons_file": "Leopard (Panthera pardus pardus) Kruger.jpg", "artist": "Charles J. Sharp", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/07_leopard.webp"}, {"num": 8, "id": "elephant", "en": "African Elephant", "speak_en": "African elephant", "zh": "非洲象", "aliases": "非洲五霸 Big Five 大耳朵 象鼻 木柵非洲區", "ipa": "/ˈæf.rɪ.kən ˈel.ɪ.fənt/ (n.)", "zone": "savanna", "role_cat": "big5", "pron_note": "", "quick_id": "一眼分出非洲象 vs. 亞洲象：非洲象「耳朵超大，形狀像整個非洲大陸地圖」，且雌雄皆有長象牙、鼻端有上下兩個指狀突起（亞洲象耳朵較小、頭頂有雙峰凸起）。", "tw_venue": "臺北市立動物園「非洲動物區」有非洲象活體（熱帶雨林區則有亞洲象，逛一趟木柵剛好帶孩子現場比耳朵大小！）。", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵非洲動物區圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五霸代表｜對應象鼩", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五霸（The Big Five）」圖鑑頁巨星，也是迷你動物「象鼩（Elephant Shrew）」長鼻子命名的靈感來源！", "story_note": "陸地上體型最大的哺乳動物。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}, {"book_id": "Dear_Zoo", "book_short": "Dear Zoo", "role_badge": "翻翻箱 #1｜Too big!", "phonics_tag": "", "book_vs_real": "《Dear Zoo》第一個超重黃色大木箱打開就是大象：「太大隻了（He was too big!），所以我把牠送回去！」", "story_note": "帶小小孩逛木柵大象區必唸的第一句英文台詞！", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "Dear Zoo（親愛的動物園）", "book_live_url": ""}], "sci_name": "Loxodonta africana", "img": "08_elephant.webp", "commons_file": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg", "artist": "Giles Laurent", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/08_elephant.webp"}, {"num": 9, "id": "rhinoceros", "en": "Rhinoceros (White Rhino)", "speak_en": "rhinoceros", "zh": "犀牛（白犀牛）", "aliases": "非洲五霸 Big Five 犀牛角 木柵非洲區六福村", "ipa": "/raɪˈnɒs.ər.əs/ (n.)", "zone": "savanna", "role_cat": "big5", "pron_note": "簡稱 rhino /ˈraɪ.nəʊ/（字母 h 不發音）。", "quick_id": "鼻上有兩支由角蛋白（跟人類指甲成分相同！）緊密構成的角；「白犀牛」其實不是白色，而是南非荷蘭語 wijde（寬平大嘴，方便吃短草）的誤譯！", "tw_venue": "臺北市立動物園「非洲動物區」與新竹「六福村（全台最大白犀牛繁育群）」皆能近距離看到震撼的白犀牛活體！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵非洲動物區圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五霸對照組｜開場明星", "phonics_tag": "[-aɪn] fine / divine", "book_vs_real": "繪本畫法破梗：第一頁氣定神閒站在草原上的灰犀牛（the rhino looked fine），也是書末「犀角金龜（獨角仙）」呼應的本尊。", "story_note": "非洲五霸（Big Five）成員之一。", "yt_id": "pSzi-16n3hg", "yt_start": 42, "yt_end": 56, "yt_label": "00:42", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Ceratotherium simum", "img": "09_rhinoceros.webp", "commons_file": "109 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg", "artist": "Giles Laurent", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/09_rhinoceros.webp"}, {"num": 10, "id": "african_buffalo", "en": "African Buffalo", "speak_en": "African buffalo", "zh": "非洲水牛", "aliases": "非洲五霸 Big Five 頭盔牛角 牛椋鳥", "ipa": "/ˈæf.rɪ.kən ˈbʌf.ə.ləʊ/ (n.)", "zone": "savanna", "role_cat": "big5", "pron_note": "", "quick_id": "頭頂雙角基部連成一片厚實如「鋼鐵安全帽（boss）」的彎角盾牌！性情剽悍團結，背上常站著幫忙吃寄生蟲的小鳥（如牛椋鳥、水牛織布鳥）。", "tw_venue": "台灣動物園目前無野生非洲水牛活體（兒童動物區有溫馴的台灣農村水牛；奇美博物館動物廳有非洲水牛完整大角標本！）。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五霸代表｜對應水牛織布鳥", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五霸」圖鑑頁登場，頭頂像中分髮型一樣厚實彎曲的雙角盾牌就是牠的招牌標誌。", "story_note": "非洲五霸之一，也是「水牛織布鳥（Buffalo Weaver）」名字裡的五霸本尊。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Syncerus caffer", "img": "10_african_buffalo.webp", "commons_file": "African buffalo (Syncerus caffer caffer) male with cattle egret.jpg", "artist": "Charles J. Sharp", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/10_african_buffalo.webp"}, {"num": 11, "id": "kudu", "en": "Kudu (Greater Kudu)", "speak_en": "kudu", "zh": "大捻角羚", "aliases": "螺旋角 羚羊 白色條紋 斑哥條紋羚", "ipa": "/ˈkuː.duː/ (n.)", "zone": "savanna", "role_cat": "big5", "pron_note": "", "quick_id": "公羚頭上頂著一對優雅旋轉兩圈半的「巨型螺旋長角」，灰褐色身體側面有數條細細的白色垂直條紋與大圓耳。", "tw_venue": "奇美博物館動物廳有壯觀的大捻角羚標本；在臺北市立動物園「非洲動物區」可觀察同屬螺旋角羚羊親戚、紅栗色白條紋的「斑哥條紋羚（Bongo）」活體！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵非洲動物區（看近親斑哥羚）", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "開場草原美男（The kudu looked cool）", "phonics_tag": "[k] kudu / cool", "book_vs_real": "繪本畫法破梗：第一頁高昂著超長螺旋角與白條紋身軀的帥氣羚羊，和牛羚笨重的模樣形成強烈對比！", "story_note": "開場登場的草原優雅代表（The kudu looked cool）。", "yt_id": "pSzi-16n3hg", "yt_start": 40, "yt_end": 54, "yt_label": "00:40", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Tragelaphus strepsiceros", "img": "11_kudu.webp", "commons_file": "Male greater kudu.jpg", "artist": "L0k1m0nk33 at English Wikipedia", "license": "CC BY-SA 3.0", "img_src": "./assets/zoo/11_kudu.webp"}, {"num": 12, "id": "flamingo", "en": "Flamingo", "speak_en": "flamingo", "zh": "紅鶴（火烈鳥）", "aliases": "大紅鶴 單腳站立 蝦紅素 木柵大門紅鶴池", "ipa": "/fləˈmɪŋ.ɡəʊ/ (n.)", "zone": "birds", "role_cat": "big5", "pron_note": "重音在第二音節 /fləˈmɪŋ.ɡəʊ/。", "quick_id": "粉紅色羽毛（來自食物藻類與小蝦中的類胡蘿蔔素／蝦紅素，剛孵出的寶寶其實是灰白色的！）、向下彎曲的濾食嘴喙，常單腳站立減少體溫散失。", "tw_venue": "100% 進園第一眼就看到！臺北市立動物園大門入口迎賓廣場就是壯觀的「大紅鶴池」，六福村與頑皮世界亦有大群紅鶴活體。", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵鳥園圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "開場草原仙女（simply divine）", "phonics_tag": "[fl-] flamingos", "book_vs_real": "繪本畫法破梗：第一頁成群粉紅修長、單腳站立的紅鶴（looked simply divine），直接把旁邊的牛羚比下去！", "story_note": "開場顏值天花板代表，對比醜陋五霸裡的長腿禿頭親戚「非洲禿鸛」。", "yt_id": "pSzi-16n3hg", "yt_start": 44, "yt_end": 58, "yt_label": "00:44", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}, {"book_id": "Flamingo_Book", "book_short": "Flamingo", "role_badge": "自然科普主角｜為什麼是粉紅色？", "phonics_tag": "", "book_vs_real": "站在木柵大門紅鶴池前，最棒的觀察任務就是找找池子裡有沒有羽毛還偏灰白色的年輕紅鶴！", "story_note": "家裡蓋世自然科普繪本主角之一。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "Flamingo（紅鶴科普繪本）", "book_live_url": ""}], "sci_name": "Phoenicopterus roseus", "img": "12_flamingo.webp", "commons_file": "010 Greater flamingos male and female in the Camargue during mating season Photo by Giles Laurent.jpg", "artist": "Giles Laurent", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/12_flamingo.webp"}, {"num": 13, "id": "leopard_tortoise", "en": "Leopard Tortoise", "speak_en": "leopard tortoise", "zh": "豹紋陸龜", "aliases": "非洲五小 Little Five 陸龜 兩棲爬蟲館 龜瑪塔", "ipa": "/ˈlep.əd ˈtɔː.təs/ (n.)", "zone": "reptile_bug", "role_cat": "little5", "pron_note": "tortoise 尾音唸輕音 /təs/（不是 -toys！），專指陸地上圓腳柱的「陸龜」。", "quick_id": "高高隆起的圓頂背甲上佈滿黑黃相間如「花豹斑紋」的圖案，四肢粗壯如小象腿（不像海龜是扁平船槳鰭狀肢）。", "tw_venue": "台灣超容易看到活體！臺北市立動物園「兩棲爬蟲動物館／非洲區」、新竹六福村與台南頑皮世界皆有大型豹紋陸龜或蘇卡達象龜活體！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵兩棲爬蟲動物館圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五小｜名字藏著花豹 Leopard", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：收錄於實體書末「非洲五小（The Little Five）」圖鑑彩蛋頁（一般有聲書未朗讀），背殼上的豹紋斑塊與真龜完全一致！", "story_note": "呼應非洲五霸中的「花豹（Leopard）」。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}, {"book_id": "Marta_The_Tortoise", "book_short": "Marta Tortoise", "role_badge": "陸龜繪本主角（Tortoise vs. Turtle）", "phonics_tag": "", "book_vs_real": "去兩棲爬蟲館看陸龜時，正好和海生館的綠蠵龜（Sea Turtle）比較「柱狀腳 vs. 船槳腳」！", "story_note": "家裡蓋世點讀繪本《Marta the Tortoise》的陸龜親戚。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "Marta the Tortoise（龜瑪塔）", "book_live_url": ""}], "sci_name": "Stigmochelys pardalis", "img": "13_leopard_tortoise.webp", "commons_file": "Leopard Tortoise (Stigmochelys pardalis) (17331907085).jpg", "artist": "Bernard DUPONT from FRANCE", "license": "CC BY-SA 2.0", "img_src": "./assets/zoo/13_leopard_tortoise.webp"}, {"num": 14, "id": "rhinoceros_beetle", "en": "Rhinoceros Beetle", "speak_en": "rhinoceros beetle", "zh": "犀角金龜（獨角仙類）", "aliases": "非洲五小 Little Five 獨角仙 甲蟲 昆蟲館", "ipa": "/raɪˈnɒs.ər.əs ˈbiː.təl/ (n.)", "zone": "reptile_bug", "role_cat": "little5", "pron_note": "", "quick_id": "雄蟲頭頂長著一支像「犀牛角」般向上彎曲的堅硬犄角，用來把競爭對手頂下樹幹，能舉起超過自己體重數十倍的重物！", "tw_venue": "台灣孩子最熟！臺北市立動物園「昆蟲館」與台灣夏季山林光蠟樹上極常見台灣本土近親「獨角仙（雙叉犀金龜）」！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵昆蟲館動物圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五小｜名字藏著犀牛 Rhinoceros", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五小」圖鑑頁登場，圓亮深褐色甲殼配頭頂彎彎單角，台灣小孩一眼就會大喊「是獨角仙！」", "story_note": "呼應非洲五霸中的「犀牛（Rhinoceros）」。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Dynastinae", "img": "14_rhinoceros_beetle.webp", "commons_file": "Oryctes nasicornis-002.jpg", "artist": "Hectonichus", "license": "CC BY-SA 3.0", "img_src": "./assets/zoo/14_rhinoceros_beetle.webp"}, {"num": 15, "id": "buffalo_weaver", "en": "Buffalo Weaver", "speak_en": "buffalo weaver", "zh": "水牛織布鳥", "aliases": "非洲五小 Little Five 紅嘴水牛織布鳥 編織鳥巢", "ipa": "/ˈbʌf.ə.ləʊ ˈwiː.vər/ (n.)", "zone": "birds", "role_cat": "little5", "pron_note": "weave /wiːv/ 是「編織」，weaver 即「編織工」。", "quick_id": "烏黑羽毛配鮮橘紅厚嘴喙（紅嘴水牛織布鳥），常跟在非洲水牛群旁邊吃被驚起的昆蟲，並用帶刺乾樹枝在樹上「編織」大型多室公寓鳥巢！", "tw_venue": "台灣無紅嘴水牛織布鳥本尊，但在木柵動物園「鳥園」可觀察同屬織布鳥家族（Ploceidae）用草葉精巧編織吊巢的織布鳥近親！", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五小｜名字藏著水牛 Buffalo", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五小」圖鑑頁中黑羽紅嘴的小巧鳥兒，跟體型龐大的非洲水牛形成超可愛的名字配對！", "story_note": "呼應非洲五霸中的「非洲水牛（African Buffalo）」。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Bubalornis niger", "img": "15_buffalo_weaver.webp", "commons_file": "Red-billed Buffalo Weaver (Bubalornis niger) (33142532726).jpg", "artist": "Bernard DUPONT from FRANCE", "license": "CC BY-SA 2.0", "img_src": "./assets/zoo/15_buffalo_weaver.webp"}, {"num": 16, "id": "elephant_shrew", "en": "Elephant Shrew (Sengi)", "speak_en": "elephant shrew", "zh": "象鼩", "aliases": "非洲五小 Little Five 長鼻子小老鼠 大象遠親", "ipa": "/ˈel.ɪ.fənt ʃruː/ (n.)", "zone": "desert_night", "role_cat": "little5", "pron_note": "shrew /ʃruː/（鼩鼱）；現代動物學家也常用非洲本土名 sengi 稱呼牠。", "quick_id": "外型像迷你小老鼠，卻長著一根像「大象鼻子」般會上下左右靈活扭動找蟲吃的細長吻部！DNA 研究發現牠演化上真的是大象與海牛的遠親，不是齧齒類老鼠喔！", "tw_venue": "非洲特有小型哺乳類，台灣動物園目前無活體展示（少數歐美與日本大型動物園夜行館有飼養）。", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五小｜名字藏著大象 Elephant", "phonics_tag": "[shr-] shrew", "book_vs_real": "繪本畫法破梗：書末「非洲五小」圖鑑頁裡大眼睛、細長尖鼻子與修長後腿的小精靈，跟真實照片幾乎 100% 一樣萌！", "story_note": "呼應非洲五霸中的「非洲象（Elephant）」。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Macroscelidea", "img": "16_elephant_shrew.webp", "commons_file": "Bushveld-elephant-shrew.jpg", "artist": "Yathin sk", "license": "CC BY-SA 3.0", "img_src": "./assets/zoo/16_elephant_shrew.webp"}, {"num": 17, "id": "ant_lion", "en": "Ant Lion", "speak_en": "ant lion", "zh": "蟻獅（沙豬／蟻蛉幼蟲）", "aliases": "非洲五小 Little Five 沙漏陷阱 昆蟲", "ipa": "/ˈænt ˌlaɪ.ən/ (n.)", "zone": "reptile_bug", "role_cat": "little5", "pron_note": "", "quick_id": "圓胖灰褐色肚皮配頭前一對巨大的「鐮刀狀中空大顎」！總是倒退走，在乾燥沙地挖出圓錐漏斗陷阱躲在底部伏擊滑下來的螞蟻（長大羽化後像翅膀透明的蜻蜓，叫蟻蛉）。", "tw_venue": "台灣野外與昆蟲館就找得到！在木柵昆蟲館周邊或台灣郊山涼亭下、屋簷乾燥細沙地看到「一格一格小沙漏圓坑」，底下就住著台灣本土蟻獅（俗稱沙豬）！", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五小｜名字藏著獅子 Lion", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五小」畫的是「幼蟲期」胖嘟嘟長著兩把大鉗子嘴的蟻獅（不是長翅膀的成蟲喔！），因為對小螞蟻來說牠就像沙地裡兇猛的大獅子！", "story_note": "呼應非洲五霸中的「非洲獅（Lion）」。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Myrmeleontidae", "img": "17_ant_lion.webp", "commons_file": "Antlion larva.jpg", "artist": "Djzanni", "license": "CC0", "img_src": "./assets/zoo/17_ant_lion.webp"}, {"num": 18, "id": "meerkat", "en": "Meerkat", "speak_en": "meerkat", "zh": "狐獴", "aliases": "非洲五害羞 Shy Five 丁滿 站哨 沙漠動物區 六福村", "ipa": "/ˈmɪə.kæt/ (n.)", "zone": "desert_night", "role_cat": "shy5", "pron_note": "", "quick_id": "眼周有一圈像「天然太陽眼鏡（減少沙漠眩光）」的黑眼圈，最招牌動作是用後腿與尾巴當三腳架「筆直站立左顧右盼放哨」警戒猛禽！", "tw_venue": "100% 必看超人氣活體！臺北市立動物園（溫帶／沙漠與兒童區）、新竹六福村、高雄壽山動物園與台南頑皮世界皆有整群站哨狐獴！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵動物圖鑑（搜：狐獴）", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五害羞｜挖洞站哨高手", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：除了書末「非洲五害羞（The Shy Five）」圖鑑頁，也去翻翻故事內頁草叢與地洞邊——常能找到偷偷探頭的狐獴彩蛋（也是《獅子王》丁滿 Timon 的真實物種）！", "story_note": "《The Ugly Five》書末介紹的五大擅長躲藏／挖洞動物之一。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Suricata suricatta", "img": "18_meerkat.webp", "commons_file": "Meerkat (Suricata suricatta) Tswalu.jpg", "artist": "Charles J. Sharp", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/18_meerkat.webp"}, {"num": 19, "id": "porcupine", "en": "Porcupine (Cape Porcupine)", "speak_en": "porcupine", "zh": "豪豬（南非豪豬）", "aliases": "非洲五害羞 Shy Five 黑白長刺 夜行性 木柵非洲區", "ipa": "/ˈpɔː.kjʊ.paɪn/ (n.)", "zone": "desert_night", "role_cat": "shy5", "pron_note": "", "quick_id": "非洲最大的齧齒動物，背上長滿長達 30 公分、黑白相間的堅硬尖刺（遇到獅子或鬣狗會豎起全身長刺「倒退衝撞」，但刺不會像射箭一樣飛射出去喔！）。", "tw_venue": "台灣看得到活體！臺北市立動物園（非洲動物區／夜行展區）與新竹六福村皆有飼養黑白長刺的非洲冠豪豬／南非豪豬！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵非洲動物區圖鑑", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五害羞｜夜行黑白刺球", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五害羞」圖鑑頁裡全身豎起黑白條紋長刺的大刺球，跟木柵園區看到的真豪豬一模一樣（和短短小刺的刺蝟 Hedgehog 體型差超多！）。", "story_note": "白天躲在地洞睡覺、夜晚出來吃植物根莖的害羞防禦高手。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Hystrix africaeaustralis", "img": "19_porcupine.webp", "commons_file": "Hystrix africaeaustralis Blijdorp Rotterdam.JPG", "artist": "Steven Lek", "license": "CC BY-SA 4.0", "img_src": "./assets/zoo/19_porcupine.webp"}, {"num": 20, "id": "aardvark", "en": "Aardvark", "speak_en": "aardvark", "zh": "土豚", "aliases": "非洲五害羞 Shy Five 土豬 食蟻 長耳朵 豬鼻子", "ipa": "/ˈɑːd.vɑːk/ (n.)", "zone": "desert_night", "role_cat": "shy5", "pron_note": "源自南非荷蘭語「土豬（earth pig）」，開頭雙 a 發長音 /ɑː/，也是英文字典常排在第一頁的動物單字！", "quick_id": "像把四種動物拼在一起：粉紅圓扁「豬鼻子」＋長長「兔耳朵」＋拱起的背與粗壯「袋鼠尾巴」＋挖白蟻塚超快的鏟子大爪與 30 公分長黏舌！", "tw_venue": "嚴格夜行性挖洞動物，台灣動物園目前無土豚活體（木柵穿山甲館可觀察同樣靠長黏舌與強壯前爪專吃螞蟻白蟻的「中華穿山甲」與「大食蟻獸」！）。", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵穿山甲館（看食蟻生態近親）", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五害羞｜夜行挖白蟻冠軍", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五害羞」畫出牠拱背、長兔耳與圓圓豬鼻頭的奇妙混搭造型，土豚挖出的大地洞還是疣豬跟豪豬最愛借住的免費旅館喔！", "story_note": "一晚可吃掉上萬隻白蟻的夜行挖洞專家。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Orycteropus afer", "img": "20_aardvark.webp", "commons_file": "Orycteropus afer 175359469.jpg", "artist": "Kelly Abram", "license": "CC BY 4.0", "img_src": "./assets/zoo/20_aardvark.webp"}, {"num": 21, "id": "aardwolf", "en": "Aardwolf", "speak_en": "aardwolf", "zh": "土狼", "aliases": "非洲五害羞 Shy Five 鬣狗近親 條紋 吃白蟻", "ipa": "/ˈɑːd.wʊlf/ (n.)", "zone": "desert_night", "role_cat": "shy5", "pron_note": "源自南非荷蘭語「土狼（earth wolf）」，其實不是犬科的狼，而是斑點鬣狗的迷你害羞親戚！", "quick_id": "外型像縮小版、披著黑色垂直虎斑條紋與蓬鬆背鬃的鬣狗，但牙齒退化得非常小——因為牠不狩獵也不吃腐肉，只用寬舌頭舔食地面的白蟻！", "tw_venue": "極罕見夜行物種，台灣動物園無展示；去木柵非洲區看大隻「斑點鬣狗」時，可以考考孩子：「牠有一隻只愛吃白蟻、全身穿條紋的害羞小表弟叫什麼？」", "ext_url": "", "ext_label": "", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五害羞｜只吃白蟻的鬣狗小表弟", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五害羞」圖鑑頁中黃褐底黑條紋、大耳朵、表情溫和的小型鬣狗，跟囂張嚼骨頭的斑點鬣狗個性完全相反！", "story_note": "一晚能舔食超過二十萬隻白蟻卻不破壞白蟻巢（留著下次繼續吃）的環保美食家。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Proteles cristata", "img": "21_aardwolf.webp", "commons_file": "Aardwolf, Buffalo Springs National Park, Kenya 1 (cropped).jpg", "artist": "Stefan Haag", "license": "CC BY 4.0", "img_src": "./assets/zoo/21_aardwolf.webp"}, {"num": 22, "id": "bat_eared_fox", "en": "Bat-eared Fox", "speak_en": "bat-eared fox", "zh": "大耳狐", "aliases": "非洲五害羞 Shy Five 蝙蝠耳 聽白蟻 耳廓狐", "ipa": "/ˈbæt ɪəd fɒks/ (n.)", "zone": "desert_night", "role_cat": "shy5", "pron_note": "", "quick_id": "擁有一對超過 13 公分、像蝙蝠翅膀一樣巨大的黑邊雷達大耳朵（既能幫身體散熱，更能直接聽見「地底下白蟻與甲蟲幼蟲爬行」的沙沙聲）！", "tw_venue": "台灣無大耳狐活體，但在臺北市立動物園「穿山甲館／沙漠區」可看到外型與巨耳散熱聽蟲原理幾乎一模一樣的沙漠萌星「耳廓狐（Fennec Fox）」！", "ext_url": "https://www.zoo.gov.taipei/Content_List.aspx?n=2A2A438C69D87202", "ext_label": "木柵沙漠區（看近親耳廓狐）", "appearances": [{"book_id": "JD_The_Ugly_Five", "book_short": "The Ugly Five", "role_badge": "非洲五害羞｜巨耳聽音雷達", "phonics_tag": "", "book_vs_real": "繪本畫法破梗：書末「非洲五害羞」圖鑑頁裡頂著兩片超大雷達耳朵、黑眼圈小臉的灰褐色小狐狸，真照片的大耳朵比例一樣誇張可愛！", "story_note": "與土豚、土狼並稱《The Ugly Five》書末三大白蟻美食家。", "yt_id": "", "yt_start": 0, "yt_end": 0, "yt_label": "", "book_title": "The Ugly Five（醜醜動物團）", "book_live_url": "./jd-the-ugly-five.html"}], "sci_name": "Otocyon megalotis", "img": "22_bat_eared_fox.webp", "commons_file": "Otocyon megalotis - Etosha 2014.jpg", "artist": "Yathin S Krishnappa", "license": "CC BY-SA 3.0", "img_src": "./assets/zoo/22_bat_eared_fox.webp"}];
+    var ZONES = [{"id": "savanna", "short_label": "非洲草原巨獸區", "label": "非洲動物區｜草原草食巨獸與掠食者", "venue_tip": "對應臺北市立動物園「非洲動物區」與新竹「六福村非洲部落」——一次看齊斑點鬣狗、獅子、大象、白犀牛與疣豬！"}, {"id": "birds", "short_label": "鳥園與水禽區", "label": "鳥園與大門紅鶴池｜大型猛禽・涉禽與織布鳥", "venue_tip": "對應木柵動物園一進門的「大紅鶴池」與園區深處「鳥園生態網籠」——別忘了去鳥園找《The Ugly Five》本尊非洲禿鸛！"}, {"id": "desert_night", "short_label": "沙漠與夜行館區", "label": "沙漠動物區・穿山甲館夜行區｜挖洞與吃白蟻高手", "venue_tip": "對應木柵「沙漠動物區」與室內館——《The Ugly Five》書末彩蛋的狐獴、非洲豪豬在這裡超好找！"}, {"id": "reptile_bug", "short_label": "兩棲爬蟲與昆蟲館", "label": "兩棲爬蟲動物館・昆蟲館｜迷你版五霸（The Little Five）", "venue_tip": "對應木柵「兩棲爬蟲動物館」與「昆蟲館」——找找名字裡藏著花豹、犀牛與獅子的迷你動物！"}];
+    var DIAGRAM_SRC = "";
+    var PROGRESS_LABEL = "動物園尋寶紀錄";
+    var MAP_OPEN_TXT = "展開總圖";
+    var MAP_CLOSE_TXT = "收合總圖";
+    var MAP_TITLE_TXT = "";
+    var MAP_DESC_TXT = "";
+    var STORAGE_KEY = "brainbites_outing_zoo_v2";
+
+    var ZONE_MAP = {};
+    ZONES.forEach(function(z) { ZONE_MAP[z.id] = z; });
+    var SP_MAP = {};
+    SPECIES.forEach(function(s) { SP_MAP[s.id] = s; });
+
+    var state = loadState();
+    var currentZone = 'ALL';
+    var currentBook = 'ALL';
+    var currentRole = 'ALL';
+    var searchQuery = '';
+    var quizMode = false;
+    var currentQuizTarget = null;
+
+    function defaultState() {
+      return { spotted: {}, accent: 'en-GB', viewMode: 'card' };
+    }
+
+    function loadState() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        var p = JSON.parse(raw);
+        return {
+          spotted: (p && typeof p.spotted === 'object' && p.spotted) ? p.spotted : {},
+          accent: (p && (p.accent === 'en-US' || p.accent === 'en-GB')) ? p.accent : 'en-GB',
+          viewMode: (p && (p.viewMode === 'list' || p.viewMode === 'card')) ? p.viewMode : 'card'
+        };
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        var u = new SpeechSynthesisUtterance(text);
+        u.lang = state.accent || 'en-GB';
+        u.rate = 0.92;
+        var voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        var targetLang = u.lang.toLowerCase();
+        var matched = null;
+        for (var i = 0; i < voices.length; i++) {
+          if ((voices[i].lang || '').toLowerCase().replace('_', '-') === targetLang) { matched = voices[i]; break; }
+        }
+        if (!matched) {
+          var pref = targetLang.split('-')[0];
+          for (var j = 0; j < voices.length; j++) {
+            if ((voices[j].lang || '').toLowerCase().indexOf(pref) === 0) { matched = voices[j]; break; }
+          }
+        }
+        if (matched) u.voice = matched;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+
+    function setAccent(acc) {
+      state.accent = acc;
+      saveState();
+      document.getElementById('acc-gb').classList.toggle('active', acc === 'en-GB');
+      document.getElementById('acc-us').classList.toggle('active', acc === 'en-US');
+    }
+
+    function setViewMode(mode) {
+      state.viewMode = mode;
+      saveState();
+      document.getElementById('view-card').classList.toggle('active', mode === 'card');
+      document.getElementById('view-list').classList.toggle('active', mode === 'list');
+      if (quizMode) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function setZone(zid) {
+      currentZone = zid;
+      document.querySelectorAll('.zone-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-zone') === zid);
+      });
+      var banner = document.getElementById('zone-banner');
+      if (zid !== 'ALL' && ZONE_MAP[zid]) {
+        var z = ZONE_MAP[zid];
+        banner.style.display = 'block';
+        banner.innerHTML = '<strong>' + esc(z.label) + '：</strong>' + esc(z.venue_tip);
+      } else {
+        banner.style.display = 'none';
+      }
+      if (quizMode) nextQuizQuestion();
+      else renderCatalog();
+    }
+
+    function setBook(bid) {
+      currentBook = bid;
+      document.querySelectorAll('.book-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-book') === bid);
+      });
+      if (quizMode) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function setRole(role) {
+      currentRole = role;
+      document.querySelectorAll('.role-pill:not(.quiz-pill)').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-role') === role);
+      });
+      document.querySelectorAll('.clado-node, .dino-all-btn').forEach(function(n) {
+        n.classList.toggle('active', n.getAttribute('data-clade') === role);
+      });
+      if (quizMode) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function jumpToSection(elId, tabId) {
+      var el = document.getElementById(elId);
+      if (!el) return;
+      if (el.tagName && el.tagName.toLowerCase() === 'details') el.open = true;
+      if (tabId) switchPhyloTab(tabId);
+      if (quizMode && elId === 'catalog-section') toggleQuizMode(false);
+      try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+    }
+
+    function switchPhyloTab(tabId) {
+      document.querySelectorAll('.phylo-tab').forEach(function(t) {
+        t.classList.toggle('active', t.getAttribute('data-ptab') === tabId);
+      });
+      document.querySelectorAll('.phylo-pane').forEach(function(p) {
+        p.classList.toggle('active', p.id === 'phylo-pane-' + tabId);
+      });
+    }
+
+    function selectCladeFromTree(cid) {
+      if (currentZone !== 'ALL') {
+        currentZone = 'ALL';
+        document.querySelectorAll('.zone-pill').forEach(function(b) {
+          b.classList.toggle('active', b.getAttribute('data-zone') === 'ALL');
+        });
+        var banner = document.getElementById('zone-banner');
+        if (banner) banner.style.display = 'none';
+      }
+      setRole(cid);
+      var activePill = document.querySelector('.role-pill[data-role="' + cid + '"]');
+      if (activePill && activePill.scrollIntoView) {
+        try { activePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+      }
+      var catSec = document.getElementById('catalog-section');
+      if (catSec && catSec.scrollIntoView) {
+        try { catSec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+      }
+    }
+
+    function selectPeriodFromStrata(zid) {
+      if (currentRole !== 'ALL') {
+        setRole('ALL');
+      }
+      setZone(zid);
+      var activeZonePill = document.querySelector('.zone-pill[data-zone="' + zid + '"]');
+      if (activeZonePill && activeZonePill.scrollIntoView) {
+        try { activeZonePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+      }
+      var catSec = document.getElementById('catalog-section');
+      if (catSec && catSec.scrollIntoView) {
+        try { catSec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+      }
+    }
+
+    function jumpToSpeciesCard(spId) {
+      if (quizMode) toggleQuizMode(false);
+      if (state.viewMode !== 'card') {
+        state.viewMode = 'card';
+        saveState();
+        document.getElementById('view-card').classList.add('active');
+        document.getElementById('view-list').classList.remove('active');
+      }
+      currentZone = 'ALL';
+      currentBook = 'ALL';
+      currentRole = 'ALL';
+      searchQuery = '';
+      var inp = document.getElementById('search-input');
+      if (inp) inp.value = '';
+      var clr = document.getElementById('search-clear');
+      if (clr) clr.style.display = 'none';
+      var banner = document.getElementById('zone-banner');
+      if (banner) banner.style.display = 'none';
+      document.querySelectorAll('.zone-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-zone') === 'ALL');
+      });
+      document.querySelectorAll('.book-pill').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-book') === 'ALL');
+      });
+      document.querySelectorAll('.role-pill:not(.quiz-pill)').forEach(function(b) {
+        b.classList.toggle('active', b.getAttribute('data-role') === 'ALL');
+      });
+      document.querySelectorAll('.clado-node, .dino-all-btn').forEach(function(n) {
+        n.classList.remove('active');
+      });
+      renderCatalog();
+      var targetEl = document.getElementById('sp-card-' + spId);
+      if (targetEl) {
+        targetEl.classList.remove('flash-target');
+        void targetEl.offsetWidth;
+        targetEl.classList.add('flash-target');
+        try { targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+      }
+    }
+
+    function onSearchInput(val) {
+      searchQuery = String(val || '').trim().toLowerCase();
+      document.getElementById('search-clear').style.display = searchQuery ? 'block' : 'none';
+      if (quizMode && searchQuery) toggleQuizMode(false);
+      renderCatalog();
+    }
+
+    function clearSearch() {
+      var inp = document.getElementById('search-input');
+      inp.value = '';
+      onSearchInput('');
+      inp.focus();
+    }
+
+    function toggleSpotted(spId) {
+      if (state.spotted[spId]) delete state.spotted[spId];
+      else state.spotted[spId] = 1;
+      saveState();
+      updateProgressUI();
+      renderCatalog();
+    }
+
+    function resetSpotted() {
+      var cnt = Object.keys(state.spotted).length;
+      if (!cnt) return;
+      if (!window.confirm('確定要清空目前已勾選的 ' + cnt + ' 種紀錄嗎？')) return;
+      state.spotted = {};
+      saveState();
+      updateProgressUI();
+      renderCatalog();
+    }
+
+    function updateProgressUI() {
+      var cnt = 0;
+      SPECIES.forEach(function(s) { if (state.spotted[s.id]) cnt++; });
+      document.getElementById('progress-text').textContent = PROGRESS_LABEL + '：' + cnt + ' / ' + SPECIES.length;
+      document.getElementById('progress-fill').style.width = Math.round((cnt / SPECIES.length) * 100) + '%';
+    }
+
+    function toggleMapDrawer() {
+      var d = document.getElementById('map-drawer');
+      if (!d) return;
+      var open = d.classList.toggle('open');
+      var btn = document.getElementById('btn-toggle-map');
+      if (btn) btn.textContent = open ? MAP_CLOSE_TXT : MAP_OPEN_TXT;
+    }
+
+    function openDiagramModal() {
+      if (!DIAGRAM_SRC) return;
+      document.getElementById('modal-title').textContent = MAP_TITLE_TXT;
+      var img = document.getElementById('modal-img');
+      img.src = DIAGRAM_SRC;
+      img.alt = MAP_TITLE_TXT;
+      document.getElementById('modal-body').innerHTML =
+        '<p style="margin:0;font-size:13.5px;color:var(--color-muted);">' + esc(MAP_DESC_TXT) + '</p>';
+      document.getElementById('modal-credit').textContent = '圖解整理：@brainbites.book';
+      document.getElementById('photo-modal').classList.add('open');
+    }
+
+    function openSpeciesModal(spId) {
+      var s = SP_MAP[spId];
+      if (!s) return;
+      document.getElementById('modal-title').textContent = s.en + '｜' + s.zh;
+      var img = document.getElementById('modal-img');
+      img.src = s.img_src;
+      img.alt = s.en + ' ' + s.zh;
+      var speakArg = esc(s.speak_en || s.en).replace(/'/g, "\\'");
+      var respellHtml = s.respelling ? '<span class="respelling-pill">' + esc(s.respelling) + '</span>' : '';
+      var ipaHtml = s.ipa ? '<span class="ipa-txt">' + esc(s.ipa) + '</span>' : '';
+      var sciHtml = s.sci_name ? '<span class="sci-txt">(' + esc(s.sci_name) + ')</span>' : '';
+      var cladeBadgeHtml = renderCladeBadgeHtml(s);
+      var cladeModalBox = (s.clade_path || s.clade_why)
+        ? '<div class="info-item clade-box">' +
+            (s.clade_path ? '<div class="clade-path-line">演化支序：' + esc(s.clade_path) + '</div>' : '') +
+            (s.clade_why ? '<div><span class="info-label">分類破梗：</span>' + esc(s.clade_why) + '</div>' : '') +
+          '</div>'
+        : '';
+      document.getElementById('modal-body').innerHTML =
+        '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">' +
+          '<button type="button" class="speak-btn" onclick="speakWord(\'' + speakArg + '\')">' +
+            esc(s.en) + ' <span class="speak-icon">發音</span></button>' +
+          respellHtml + cladeBadgeHtml + ipaHtml + sciHtml +
+        '</div>' +
+        '<div class="info-list">' +
+          cladeModalBox +
+          '<div class="info-item"><span class="info-label">一眼認特徵：</span>' + esc(s.quick_id) + '</div>' +
+          '<div class="info-item tw-box"><span class="info-label">台灣哪裡看：</span>' + esc(s.tw_venue) + '</div>' +
+        '</div>';
+      var creditPrefix = s.clade_path ? '圖檔來源：Wikimedia Commons｜' : '生態攝影：Wikimedia Commons｜';
+      document.getElementById('modal-credit').textContent =
+        creditPrefix + s.artist + ' (' + s.license + ') · File:' + s.commons_file;
+      document.getElementById('photo-modal').classList.add('open');
+    }
+
+    function closePhotoModal() {
+      document.getElementById('photo-modal').classList.remove('open');
+    }
+
+    function openYtPreview(spId, appIdx) {
+      var s = SP_MAP[spId];
+      if (!s || !s.appearances || !s.appearances[appIdx]) return;
+      var ap = s.appearances[appIdx];
+      if (!ap.yt_id) return;
+      var start = parseInt(ap.yt_start || 0, 10);
+      var end = parseInt(ap.yt_end || 0, 10);
+      var qs = 'start=' + start + (end > start ? '&end=' + end : '') + '&autoplay=1&rel=0&playsinline=1';
+      var embedUrl = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ap.yt_id) + '?' + qs;
+      var watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(ap.yt_id) + '&t=' + start + 's';
+      document.getElementById('yt-modal-title').textContent =
+        s.en + '（' + s.zh + '）｜《' + ap.book_short + '》' + (ap.yt_label || '');
+      document.getElementById('yt-frame-wrap').innerHTML =
+        '<iframe src="' + esc(embedUrl) + '" title="YouTube official read-aloud preview" ' +
+        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+      document.getElementById('yt-modal-note').textContent = ap.book_vs_real || ap.story_note || '';
+      document.getElementById('yt-fallback-link').href = watchUrl;
+      document.getElementById('yt-modal').classList.add('open');
+    }
+
+    function closeYtModal() {
+      document.getElementById('yt-modal').classList.remove('open');
+      document.getElementById('yt-frame-wrap').innerHTML = '';
+    }
+
+    function matchesFilters(s) {
+      if (currentZone !== 'ALL' && s.zone !== currentZone) return false;
+      if (currentBook !== 'ALL') {
+        var hasB = (s.appearances || []).some(function(a) { return a.book_id === currentBook; });
+        if (!hasB) return false;
+      }
+      if (currentRole === 'spotted' && !state.spotted[s.id]) return false;
+      if (currentRole === 'unspotted' && state.spotted[s.id]) return false;
+      if (currentRole === 'ALL_DINO') {
+        if (!s.is_dinosaur) return false;
+      } else if (currentRole !== 'ALL' && currentRole !== 'spotted' && currentRole !== 'unspotted') {
+        if (s.role_cat !== currentRole) return false;
+      }
+      if (searchQuery) {
+        var appTxt = (s.appearances || []).map(function(a) {
+          return (a.book_title || '') + ' ' + (a.role_badge || '') + ' ' + (a.book_vs_real || '') + ' ' + (a.story_note || '');
+        }).join(' ');
+        var hay = (
+          s.en + ' ' + s.zh + ' ' + (s.respelling || '') + ' ' + (s.aliases || '') + ' ' + (s.sci_name || '') + ' ' +
+          (s.clade_path || '') + ' ' + (s.clade_why || '') + ' ' +
+          (s.quick_id || '') + ' ' + (s.tw_venue || '') + ' ' + appTxt
+        ).toLowerCase();
+        if (hay.indexOf(searchQuery) === -1) return false;
+      }
+      return true;
+    }
+
+    function renderAppearanceBox(spId, ap, idx) {
+      var badgeTxt = '《' + esc(ap.book_short) + '》' + (ap.role_badge ? '｜' + esc(ap.role_badge) : '');
+      var bookTagHtml = ap.book_live_url
+        ? '<a class="app-book-tag" href="' + esc(ap.book_live_url) + '" title="前往此繪本共讀導讀頁">' + badgeTxt + ' &rarr;</a>'
+        : '<span class="app-book-tag">' + badgeTxt + '</span>';
+      var phonicsHtml = ap.phonics_tag ? '<span class="phonics-chip">' + esc(ap.phonics_tag) + '</span>' : '';
+      var ytBtnHtml = ap.yt_id
+        ? '<button type="button" class="yt-clip-btn" onclick="openYtPreview(\'' + spId + '\', ' + idx + ')">&#9654; 看書裡畫面 (' + esc(ap.yt_label) + ')</button>'
+        : '';
+      var vsHtml = ap.book_vs_real ? '<div class="app-vs-real">' + esc(ap.book_vs_real) + '</div>' : '';
+      var stHtml = ap.story_note ? '<div class="app-story">' + esc(ap.story_note) + '</div>' : '';
+      return '<div class="app-box">' +
+        '<div class="app-head"><div style="display:flex;gap:4px;flex-wrap:wrap;align-items:center;">' + bookTagHtml + phonicsHtml + '</div>' + ytBtnHtml + '</div>' +
+        vsHtml + stHtml +
+      '</div>';
+    }
+
+    function renderCladeBadgeHtml(s) {
+      if (s.clade_badge) {
+        var bCls = 'badge-nondino';
+        if (s.dino_status === 'non_avian_dino') bCls = 'badge-truedino';
+        else if (s.dino_status === 'avian_dino') bCls = 'badge-aviandino';
+        return '<span class="' + bCls + '">' + esc(s.clade_badge) + '</span>';
+      }
+      if (s.is_dinosaur === false) {
+        return '<span class="badge-nondino">非恐龍</span>';
+      }
+      return '';
+    }
+
+    function renderCardItem(s) {
+      var spotted = !!state.spotted[s.id];
+      var z = ZONE_MAP[s.zone] || { short_label: s.zone };
+      var speakArg = esc(s.speak_en || s.en).replace(/'/g, "\\'");
+      var pronHtml = s.pron_note ? '<div class="pron-note">' + esc(s.pron_note) + '</div>' : '';
+      var respellHtml = s.respelling
+        ? '<span class="respelling-pill" title="大寫音節請唸重音">' + esc(s.respelling) + '</span>'
+        : '';
+      var extHtml = s.ext_url
+        ? '<a class="ext-mini-link" href="' + esc(s.ext_url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.ext_label || '官方資料庫') + ' &nearr;</a>'
+        : '';
+      var appsHtml = (s.appearances || []).map(function(ap, idx) {
+        return renderAppearanceBox(s.id, ap, idx);
+      }).join('');
+
+      var pBorder = s.period_color || (z && z.color) || '';
+      var pBadgeBg = s.period_badge_color || (z && z.badge_color) || pBorder;
+      var cladeBadgeHtml = renderCladeBadgeHtml(s);
+      var extantHtml = (s.status === 'extant')
+        ? '<span class="badge-extant">現存活化石</span>'
+        : '';
+      var cardBorderStyle = pBorder ? ' style="border-top:4px solid ' + esc(pBorder) + ';"' : '';
+
+      var mediaHeadHtml = '';
+      if (s.img_src) {
+        var photoBadgesInner = (pBadgeBg || cladeBadgeHtml || extantHtml)
+          ? '<span class="badge-period" style="background:' + esc(pBadgeBg || '#3D556E') + ';box-shadow:0 1px 3px rgba(0,0,0,0.22);">' + esc(z.short_label) + '</span>' + cladeBadgeHtml + extantHtml
+          : '<span class="badge-zone">' + esc(z.short_label) + '</span>';
+        var wrapBgStyle = pBorder ? ' style="background:#F8F6F1;"' : '';
+        mediaHeadHtml =
+          '<div class="photo-wrap"' + wrapBgStyle + ' onclick="openSpeciesModal(\'' + s.id + '\')">' +
+            '<img src="' + esc(s.img_src) + '" alt="' + esc(s.en + ' ' + s.zh) + '" loading="lazy">' +
+            '<div class="photo-badges">' + photoBadgesInner + '</div>' +
+            '<button type="button" class="spot-btn' + (spotted ? ' on' : '') + '" ' +
+              'onclick="event.stopPropagation(); toggleSpotted(\'' + s.id + '\')">' +
+              (spotted ? '✓ 已找到' : '○ 找到了') + '</button>' +
+            '<span class="zoom-hint">點圖放大</span>' +
+          '</div>';
+      } else {
+        var fallbackBorder = pBorder || '#6D513B';
+        mediaHeadHtml =
+          '<div class="ribbon-head" style="border-top-color:' + esc(fallbackBorder) + ';">' +
+            '<div class="ribbon-badges">' +
+              '<span class="badge-period" style="background:' + esc(pBadgeBg || fallbackBorder) + ';">' + esc(z.short_label) + '</span>' +
+              cladeBadgeHtml + extantHtml +
+            '</div>' +
+            '<button type="button" class="ribbon-spot-btn' + (spotted ? ' on' : '') + '" ' +
+              'onclick="toggleSpotted(\'' + s.id + '\')">' +
+              (spotted ? '✓ 已找到' : '○ 找到了') + '</button>' +
+          '</div>';
+      }
+
+      var metaParts = [];
+      if (s.ipa) metaParts.push('<span class="ipa-txt">' + esc(s.ipa) + '</span>');
+      if (s.sci_name) metaParts.push('<span class="sci-txt">' + esc(s.sci_name) + '</span>');
+      var metaLeftHtml = metaParts.join(' · ');
+
+      var cladeBoxHtml = '';
+      if (s.clade_path || s.clade_why) {
+        cladeBoxHtml =
+          '<div class="info-item clade-box">' +
+            (s.clade_path ? '<div class="clade-path-line">演化支序：' + esc(s.clade_path) + '</div>' : '') +
+            (s.clade_why ? '<div><span class="info-label">分類破梗：</span>' + esc(s.clade_why) + '</div>' : '') +
+          '</div>';
+      }
+
+      return '<article class="sp-card' + (spotted ? ' is-spotted' : '') + '" id="sp-card-' + esc(s.id) + '"' + cardBorderStyle + '>' +
+        mediaHeadHtml +
+        '<div class="card-body">' +
+          '<div class="title-block">' +
+            '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
+              '<button type="button" class="speak-btn" onclick="speakWord(\'' + speakArg + '\')" title="點一下聽英語發音">' +
+                esc(s.en) + ' <span class="speak-icon">發音</span></button>' +
+              respellHtml +
+            '</div>' +
+            '<span class="zh-name">' + esc(s.zh) + '</span>' +
+          '</div>' +
+          (metaLeftHtml || extHtml
+            ? '<div class="sub-meta"><span>' + metaLeftHtml + '</span>' + extHtml + '</div>'
+            : '') +
+          pronHtml +
+          '<div class="info-list">' +
+            cladeBoxHtml +
+            '<div class="info-item"><span class="info-label">一眼認特徵：</span>' + esc(s.quick_id) + '</div>' +
+            '<div class="info-item tw-box"><span class="info-label">台灣哪裡看：</span>' + esc(s.tw_venue) + '</div>' +
+          '</div>' +
+          '<div class="app-stack">' + appsHtml + '</div>' +
+        '</div>' +
+      '</article>';
+    }
+
+    function renderListItem(s) {
+      var spotted = !!state.spotted[s.id];
+      var z = ZONE_MAP[s.zone] || { short_label: s.zone };
+      var speakArg = esc(s.speak_en || s.en).replace(/'/g, "\\'");
+      var bookBadges = (s.appearances || []).map(function(ap) { return '《' + esc(ap.book_short) + '》'; }).join(' ');
+      var respellHtml = s.respelling
+        ? '<span class="respelling-pill" style="font-size:11.5px;padding:1px 6px;">' + esc(s.respelling) + '</span>'
+        : '';
+      var cladeBadgeHtml = renderCladeBadgeHtml(s);
+      var extantHtml = (s.status === 'extant')
+        ? '<span class="badge-extant">現存活化石</span>'
+        : '';
+      var pColor = s.period_color || (z && z.color) || '';
+      var rowClass = 'ql-row' + (spotted ? ' is-spotted' : '') + (s.img_src ? '' : ' no-thumb');
+      var rowStyle = pColor
+        ? ' style="border-left:4px solid ' + esc(pColor) + ';"'
+        : '';
+      var thumbHtml = s.img_src
+        ? '<img class="ql-thumb" src="' + esc(s.img_src) + '" alt="' + esc(s.en) + '" loading="lazy" onclick="openSpeciesModal(\'' + s.id + '\')">'
+        : '';
+      return '<div class="' + rowClass + '"' + rowStyle + '>' +
+        thumbHtml +
+        '<div class="ql-main">' +
+          '<div class="ql-top">' +
+            '<button type="button" class="ql-speak" onclick="speakWord(\'' + speakArg + '\')">' + esc(s.en) + ' &#9656;</button>' +
+            respellHtml +
+            '<span class="ql-zh">' + esc(s.zh) + '</span>' +
+            cladeBadgeHtml + extantHtml +
+            '<span style="font-size:11.5px;color:var(--brand-amber);font-weight:700;">' + bookBadges + '</span>' +
+          '</div>' +
+          '<div class="ql-id">[' + esc(z.short_label) + '] ' + esc(s.quick_id) + '</div>' +
+        '</div>' +
+        '<button type="button" class="ql-check' + (spotted ? ' on' : '') + '" onclick="toggleSpotted(\'' + s.id + '\')">' +
+          (spotted ? '✓ 已找到' : '找到了') + '</button>' +
+      '</div>';
+    }
+
+    function renderCatalog() {
+      var list = SPECIES.filter(matchesFilters);
+      document.getElementById('result-count').textContent = '顯示 ' + list.length + ' / ' + SPECIES.length + ' 種';
+      var container = document.getElementById('catalog-container');
+      if (!list.length) {
+        var zObj = ZONE_MAP[currentZone];
+        var skipMsg = (zObj && zObj.skipped)
+          ? '本紀（' + esc(zObj.short_label) + '）在《Wilfred & Olbert》中時間機器直接略過，上方橫幅已標註此紀背景與大滅絕分界；未來新增對應繪本時將自動補入！'
+          : '找不到符合目前篩選條件的項目，試試切換回「全部／全部繪本」或清除搜尋字詞。';
+        container.className = '';
+        container.innerHTML = '<div class="empty-box">' + skipMsg + '</div>';
+        return;
+      }
+      if (state.viewMode === 'list') {
+        container.className = 'quick-list';
+        container.innerHTML = list.map(renderListItem).join('');
+      } else {
+        container.className = 'cards-grid';
+        container.innerHTML = list.map(renderCardItem).join('');
+      }
+    }
+
+    function toggleQuizMode(forceVal) {
+      var quizBtn = document.getElementById('btn-quiz-mode');
+      if (!quizBtn) return;
+      quizMode = (typeof forceVal === 'boolean') ? forceVal : !quizMode;
+      quizBtn.classList.toggle('active', quizMode);
+      document.getElementById('quiz-panel').classList.toggle('open', quizMode);
+      document.getElementById('catalog-section').style.display = quizMode ? 'none' : 'block';
+      if (quizMode) nextQuizQuestion();
+    }
+
+    function nextQuizQuestion() {
+      var pool = SPECIES.filter(function(s) {
+        return s.img_src && (currentZone === 'ALL' || s.zone === currentZone);
+      });
+      if (pool.length < 4) pool = SPECIES.filter(function(s) { return !!s.img_src; });
+      if (pool.length < 4) return;
+      var target = pool[Math.floor(Math.random() * pool.length)];
+      currentQuizTarget = target;
+      var others = pool.filter(function(s) { return s.id !== target.id; });
+      for (var i = others.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = others[i]; others[i] = others[j]; others[j] = tmp;
+      }
+      var opts = [target, others[0], others[1], others[2]];
+      for (var k = opts.length - 1; k > 0; k--) {
+        var m = Math.floor(Math.random() * (k + 1));
+        var t2 = opts[k]; opts[k] = opts[m]; opts[m] = t2;
+      }
+      document.getElementById('quiz-photo').src = target.img_src;
+      var clue = (target.appearances && target.appearances[0] && target.appearances[0].book_vs_real)
+        ? target.appearances[0].book_vs_real
+        : target.quick_id;
+      document.getElementById('quiz-clue').textContent = '線索：' + clue;
+      document.getElementById('quiz-feedback').textContent = '';
+      document.getElementById('quiz-opts').innerHTML = opts.map(function(o) {
+        return '<button type="button" class="quiz-opt" onclick="answerQuiz(this, \'' + o.id + '\')">' +
+          esc(o.en) + '<br><span style="font-size:12.5px;font-weight:600;color:var(--color-muted);">' + esc(o.zh) + '</span></button>';
+      }).join('');
+    }
+
+    function answerQuiz(btn, pickedId) {
+      if (!currentQuizTarget) return;
+      speakWord(currentQuizTarget.speak_en || currentQuizTarget.en);
+      if (pickedId === currentQuizTarget.id) {
+        btn.classList.add('correct');
+        document.getElementById('quiz-feedback').textContent =
+          '答對了！就是 ' + currentQuizTarget.en + '（' + currentQuizTarget.zh + '）！';
+      } else {
+        btn.classList.add('wrong');
+        document.getElementById('quiz-feedback').textContent =
+          '再看一眼特徵！這隻其實是 ' + currentQuizTarget.en + '（' + currentQuizTarget.zh + '）喔！';
+      }
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closePhotoModal();
+        closeYtModal();
+      }
+    });
+
+    setAccent(state.accent);
+    setViewMode(state.viewMode);
+    updateProgressUI();
+    try {
+      var urlParams = new URLSearchParams(window.location.search);
+      var qPeriod = urlParams.get('period') || urlParams.get('zone');
+      if (qPeriod && ZONE_MAP[qPeriod]) {
+        setZone(qPeriod);
+      }
+      var qClade = urlParams.get('clade');
+      if (qClade) {
+        var cladeMatch = document.querySelector('.role-pill[data-role="' + qClade.replace(/"/g, '') + '"]');
+        if (cladeMatch) setRole(qClade);
+      }
+      var qBook = urlParams.get('book');
+      if (qBook) {
+        var bookMatch = document.querySelector('.book-pill[data-book="' + qBook.replace(/"/g, '') + '"]');
+        if (bookMatch) setBook(qBook);
+      }
+    } catch (e) {}
+    renderCatalog();
+  </script>
+</body>
+</html>
