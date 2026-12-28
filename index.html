@@ -2062,7 +2062,12 @@
           });
         }
 
-        tryIsbn(0);
+        var fbFirst = (img.getAttribute('data-fallback-cover') || '').trim();
+        if (fbFirst) {
+          probeImage(fbFirst, false, 4500, showCover, function() { tryIsbn(0); });
+        } else {
+          tryIsbn(0);
+        }
       }
 
       function start() {

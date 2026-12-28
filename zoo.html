@@ -9,6 +9,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>逛動物園小幫手｜跨繪本野生動物真實圖鑑｜阿嚼的共讀備料櫃 (@brainbites.book)</title>
   <meta name="description" content="把讀過的動物繪本帶進木柵動物園、六福村與奇美標本廳！依園區館別篩選，內建「繪本畫法 vs. 真動物破梗」、頁內官方影片秒數回看與英美發音。">
   <link rel="canonical" href="https://brainbitesbook.github.io/reading-guides/zoo.html">
@@ -1943,15 +1944,27 @@
       if (!ap.yt_id) return;
       var start = parseInt(ap.yt_start || 0, 10);
       var end = parseInt(ap.yt_end || 0, 10);
-      var qs = 'start=' + start + (end > start ? '&end=' + end : '') + '&autoplay=1&rel=0&playsinline=1';
-      var embedUrl = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ap.yt_id) + '?' + qs;
       var watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(ap.yt_id) + '&t=' + start + 's';
       document.getElementById('yt-modal-title').textContent =
         s.en + '（' + s.zh + '）｜《' + ap.book_short + '》' + (ap.yt_label || '');
-      document.getElementById('yt-frame-wrap').innerHTML =
-        '<iframe src="' + esc(embedUrl) + '" title="YouTube official read-aloud preview" ' +
-        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
-        'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+      if (window.location.protocol === 'file:') {
+        document.getElementById('yt-frame-wrap').innerHTML =
+          '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;padding:24px;text-align:center;color:#FFF;background:#162230;gap:12px;">' +
+          '<div style="font-size:15px;font-weight:700;">本機檔案預覽（file://）無法內嵌 YouTube 播放器</div>' +
+          '<div style="font-size:13px;color:#CBD5E1;max-width:420px;line-height:1.55;">YouTube 規定內嵌播放需由正式網址（https://）開啟；上線至 GitHub Pages 後即可直接頁內播放，現在可先點下方按鈕跳轉至該秒數：</div>' +
+          '<a href="' + esc(watchUrl) + '" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#C86428;color:#FFF;font-weight:800;font-size:14px;padding:10px 20px;border-radius:999px;text-decoration:none;">前往 YouTube 觀看此秒數（' + esc(ap.yt_label || (start + 's')) + '）&nearr;</a>' +
+          '</div>';
+      } else {
+        var originParam = (window.location.origin && window.location.origin !== 'null')
+          ? '&origin=' + encodeURIComponent(window.location.origin)
+          : '';
+        var qs = 'start=' + start + (end > start ? '&end=' + end : '') + '&autoplay=1&rel=0&playsinline=1' + originParam;
+        var embedUrl = 'https://www.youtube.com/embed/' + encodeURIComponent(ap.yt_id) + '?' + qs;
+        document.getElementById('yt-frame-wrap').innerHTML =
+          '<iframe src="' + esc(embedUrl) + '" title="YouTube official read-aloud preview" ' +
+          'frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
+          'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+      }
       document.getElementById('yt-modal-note').textContent = ap.book_vs_real || ap.story_note || '';
       document.getElementById('yt-fallback-link').href = watchUrl;
       document.getElementById('yt-modal').classList.add('open');

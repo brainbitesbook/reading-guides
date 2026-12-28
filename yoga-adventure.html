@@ -2156,11 +2156,20 @@
         });
       }
 
+      function startCoverLoad() {
+        var fb = (img.dataset.fallbackCover || '').trim();
+        if (fb) {
+          probeImage(fb, false, 4500, showCover, function() { tryIsbn(0); });
+        } else {
+          tryIsbn(0);
+        }
+      }
+
       if (document.readyState === 'complete') {
-        setTimeout(function() { tryIsbn(0); }, 50);
+        setTimeout(startCoverLoad, 50);
       } else {
         window.addEventListener('load', function() {
-          setTimeout(function() { tryIsbn(0); }, 50);
+          setTimeout(startCoverLoad, 50);
         });
       }
     })();
