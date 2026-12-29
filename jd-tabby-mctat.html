@@ -38,7 +38,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-28",
+  "dateModified": "2026-12-29",
   "learningResourceType": "Reading Guide",
   "educationalUse": "Parent-child shared reading & classroom teaching",
   "author": {
@@ -1184,6 +1184,128 @@
       margin-bottom: 5px;
     }
 
+    .attractions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .attraction-card {
+      background: #FFFFFF;
+      border: 1px solid #D9E5DF;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 8px rgba(27, 58, 75, 0.06);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .attraction-photo-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #EEF3F0;
+    }
+    .attraction-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .attraction-photo-credit {
+      padding: 4px 10px;
+      font-size: 11px;
+      color: var(--color-muted);
+      background: #F6F9F7;
+      border-bottom: 1px solid #E6EEE9;
+      line-height: 1.35;
+    }
+    .attraction-body {
+      padding: 14px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 6px;
+    }
+    .attraction-badge {
+      align-self: flex-start;
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #E4F2EC;
+      color: #165B43;
+      border: 1px solid #B7D9C9;
+    }
+    .attraction-title {
+      margin: 2px 0 0;
+      font-size: 16px;
+      line-height: 1.35;
+      color: var(--brand-navy);
+    }
+    .attraction-en {
+      font-family: var(--font-en);
+      font-size: 12.5px;
+      color: var(--color-muted);
+      margin-top: -2px;
+    }
+    .attraction-desc {
+      margin: 4px 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--color-text);
+    }
+    .attraction-meta,
+    .attraction-tip {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #4A5560;
+      background: #F9FBF9;
+      border-left: 3px solid var(--color-science);
+      padding: 5px 8px;
+      border-radius: 0 6px 6px 0;
+    }
+    .attraction-actions {
+      margin-top: auto;
+      padding-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .attraction-map-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: var(--color-science);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 7px;
+      transition: opacity 0.15s;
+    }
+    .attraction-map-btn:hover { opacity: 0.9; }
+    .attraction-off-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      color: var(--color-lang);
+      border: 1px solid #C8D7E4;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 7px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .attraction-off-btn:hover {
+      background: var(--color-lang);
+      color: #FFFFFF;
+      border-color: var(--color-lang);
+    }
+
     .refs-list {
       font-size: 13.5px;
       color: var(--color-muted);
@@ -1425,6 +1547,7 @@
       body.print-only-printables #summary-vocab,
       body.print-only-printables #summary-reflection,
       body.print-only-printables #summary-games,
+      body.print-only-printables #summary-attractions,
       body.print-only-printables .refs-section,
       body.print-only-printables .site-footer {
         display: none !important;
@@ -1517,7 +1640,7 @@
         <div class="hero-info">
           <div class="hero-top-row">
             <div class="hero-eyebrow">BRAINBITES PANTRY｜繪本共讀備料單</div>
-            <div class="hero-update-pill">Last Updated: 2026-12-28</div>
+            <div class="hero-update-pill">Last Updated: 2026-12-29</div>
           </div>
           <h1>Tabby McTat 多喵快樂</h1>
           <p class="hero-meta">作者：Julia Donaldson（朱麗亞・唐娜森）｜繪者：Axel Scheffler（阿克塞爾・薛弗勒）</p>
@@ -1551,7 +1674,7 @@
 
     <div class="callout callout-science sec-science"><div class="callout-title">背景文化註解：作者的街頭賣藝人生、英國 Busking 文化、命名巧思與貓咪冷知識</div><ul class="note-list"><li><strong>作者的真實經歷：</strong>作者 Julia Donaldson 本身是愛貓人士，過去也曾和丈夫 Malcolm 一起當街頭藝人（busking），她把這兩個人生經驗結合寫成這本書；創作時她家裡剛好養了三隻貓（母貓 Campsie 與兩個兒子 Gizmo、Goblin）。</li><li><strong>英國街頭藝人文化（Busking）：</strong>在倫敦等英國城市，街頭賣藝稱為 busking，熱門廣場（如柯芬園）通常需申請執照或排班，這也是為何 Fred 缺席後，原本的位置馬上被銅管樂隊和魔術師佔據。</li><li><strong>命名巧思（McTat 與 Sprat）：</strong>Mc- 在蘇格蘭蓋爾語中意為「……之子」（故 McTat 語源為「Tat 之子」），但現代英語已固定為家族姓氏。小兒子叫 Samuel Sprat 則是為了押韻（cat / Tat / Sprat）與雙關趣味——英式口語中 sprat（原指小鯡魚）常用來暱稱「個頭特別小的孩子」。</li><li><strong>貓咪冷知識：</strong>1. 喵喵叫是給人聽的：成年貓之間極少用喵喵叫溝通，這是馴化後演化出的跨物種策略，專門用來吸引人類注意或索取食物（參考：Cornell Feline Health Center）。2. 呼嚕聲的頻率（25–150 Hz）：貓咪不只在開心時呼嚕，在受傷、疼痛或緊張時也會發出低頻呼嚕聲來自我安撫；生物力學研究認為該頻段有助於促進骨骼與軟組織修復（參考：Fauna Communications Research Institute）。3. 為什麼愛趴在報紙上：紙張具有隔熱保溫效果，能反射貓咪自身體溫；同時貓咪也傾向佔據人類正在專注盯著看的物品來宣示氣味領地。</li></ul></div>
 
-    <div class="callout callout-lang yt-callout"><div class="callout-title">延伸聆聽：貓咪古典音樂（官方授權連結）</div><p style="margin:0 0 10px; font-size:14px; color:var(--color-muted);">共讀完愛唱歌的虎斑貓，不妨打開以下三首經典「貓咪古典音樂」，和孩子一起聽聽聲樂與管弦樂如何逗趣模仿貓咪的喵喵叫！</p><ul class="note-list"><li style="margin-bottom:10px;"><strong>Duetto buffo di due gatti（貓之二重唱）：</strong>常被掛名羅西尼，實為 1825 年由 Robert Lucas Pearsall（化名 G. Berthold）拼貼改編自 Weyse 與羅西尼《奧賽羅》的旋律，全曲歌詞僅有 &quot;miau&quot;。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=gmxuRjOvRUc" target="_blank" rel="noopener noreferrer">現場演出（medici.tv｜03:18） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=Fjxnpr7ZNLs" target="_blank" rel="noopener noreferrer">錄音室音源（Warner Classics｜02:55） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span></div></li><li style="margin-bottom:10px;"><strong>Leroy Anderson – The Waltzing Cat（跳華爾滋的貓，1950）：</strong>用弦樂滑音模仿貓咪喵喵叫與跳舞，結尾有狗叫聲把貓嚇跑。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=iNFibL9c1eE" target="_blank" rel="noopener noreferrer">現場演出（France Musique concerts｜03:43） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span></div></li><li style="margin-bottom:10px;"><strong>莫札特等人 – 《哲學家之石》〈親愛的小妻子……喵！喵！〉（Der Stein der Weisen）：</strong>由莫札特與席卡內德劇團（即《魔笛》同一製作團隊）合寫的德語歌唱劇，劇中被施了魔法的妻子只能對丈夫不斷發出「喵！喵！」回應。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=4kZjppNWBbk" target="_blank" rel="noopener noreferrer">錄音室音源 2024（Hofkapelle München｜02:10） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=4TR9XdswgiM" target="_blank" rel="noopener noreferrer">錄音室音源 1999（Boston Baroque｜02:07） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span></div></li></ul></div>
+    <div class="callout callout-lang yt-callout"><div class="callout-title">延伸觀影與聆聽｜免費動畫電影 ＆ 貓咪古典音樂</div><p style="margin:0 0 10px; font-size:14px; color:var(--color-muted);">共讀完愛唱歌的虎斑貓，除了可以觀賞原著改編的溫馨短篇動畫（是否免費與上架狀態以平台公告為準），也能聽聽以下三首逗趣模仿貓咪喵喵叫的經典古典樂！</p><ul class="note-list"><li style="margin-bottom:10px;"><strong>MyVideo《多喵快樂》（Tabby McTat，2023｜26 分鐘）：</strong>由 Magic Light Pictures 製作的英語 HD 繪本改編動畫，描繪倫敦街頭愛唱歌的虎斑貓 McTat 與街頭藝人 Fred 之間動人的友情與音樂重逢。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.myvideo.net.tw/details/0/395192/" target="_blank" rel="noopener noreferrer">前往 MyVideo 免費線上看 &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">免費電影・英語 HD</span></div></li><li style="margin-bottom:10px;"><strong>Duetto buffo di due gatti（貓之二重唱）：</strong>常被掛名羅西尼，實為 1825 年由 Robert Lucas Pearsall（化名 G. Berthold）拼貼改編自 Weyse 與羅西尼《奧賽羅》的旋律，全曲歌詞僅有 &quot;miau&quot;。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=gmxuRjOvRUc" target="_blank" rel="noopener noreferrer">現場演出（medici.tv｜03:18） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=Fjxnpr7ZNLs" target="_blank" rel="noopener noreferrer">錄音室音源（Warner Classics｜02:55） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span></div></li><li style="margin-bottom:10px;"><strong>Leroy Anderson – The Waltzing Cat（跳華爾滋的貓，1950）：</strong>用弦樂滑音模仿貓咪喵喵叫與跳舞，結尾有狗叫聲把貓嚇跑。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=iNFibL9c1eE" target="_blank" rel="noopener noreferrer">現場演出（France Musique concerts｜03:43） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span></div></li><li style="margin-bottom:10px;"><strong>莫札特等人 – 《哲學家之石》〈親愛的小妻子……喵！喵！〉（Der Stein der Weisen）：</strong>由莫札特與席卡內德劇團（即《魔笛》同一製作團隊）合寫的德語歌唱劇，劇中被施了魔法的妻子只能對丈夫不斷發出「喵！喵！」回應。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=4kZjppNWBbk" target="_blank" rel="noopener noreferrer">錄音室音源 2024（Hofkapelle München｜02:10） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.youtube.com/watch?v=4TR9XdswgiM" target="_blank" rel="noopener noreferrer">錄音室音源 1999（Boston Baroque｜02:07） &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">官方授權</span></div></li></ul></div>
 
     <main>
       <section class="unit-card" id="unit_1"><h2 class="unit-title">Unit 1｜街頭拍檔與主打歌（00:00:00–00:01:28）</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_1" data-tab="vocab" onclick="switchTab('unit_1', 'vocab')">核心語彙</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_1" data-tab="science" onclick="switchTab('unit_1', 'science')">背景文化</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_1" data-tab="phonics" onclick="switchTab('unit_1', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_1" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="busker" data-lang="en-GB" title="點擊發音：busker">busker</button> /ˈbʌs.kər/ (n.)：</strong>【英式】街頭藝人（英式常用；美式常稱 street performer）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="checked" data-lang="en-GB" title="點擊發音：checked">checked</button> /tʃekt/ (adj.)：</strong>【英式】格紋的、方格圖案的（英式拼法與用法；美式常作 checkered）。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_1" data-panel="science"><div class="print-panel-title title-science">背景文化註解</div><ul class="note-list"><li><strong>英國街頭藝人文化（Busking）：</strong>在倫敦等英國城市，街頭賣藝稱為 busking，熱門廣場（如柯芬園 Covent Garden）通常需申請執照或排班輪流演出，這也是故事中段 Fred 一缺席，廣場原位立刻被其他藝人接手的原因。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_1" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="McTat" data-lang="en-US" title="點擊發音：McTat">McTat</button> / <button type="button" class="speak-word speak-phonics" data-speak="cat" data-lang="en-US" title="點擊發音：cat">cat</button> / <button type="button" class="speak-word speak-phonics" data-speak="hat" data-lang="en-US" title="點擊發音：hat">hat</button>（押韻尾音：-at（全書靈魂核心 /-æt/ 韻腳家族））；<button type="button" class="speak-word speak-phonics" data-speak="guitar" data-lang="en-US" title="點擊發音：guitar">guitar</button> / <button type="button" class="speak-word speak-phonics" data-speak="are" data-lang="en-US" title="點擊發音：are">are</button>（押韻尾音：-ar（英式非捲舌發音 /ɡɪˈtɑː/ 與 /ɑː/，尾音 r 不捲舌））。</li><li><strong>語氣與手勢提示：</strong>帶讀時可讓孩子扮演 McTat，在大人唱完一句吉他歌詞後，用誇張的「拉長音」喵出來，建立全書主打歌的節奏記憶。</li></ul></div></section><section class="unit-card" id="unit_2"><h2 class="unit-title">Unit 2｜遇見 Sock 與失竊意外（00:01:28–00:03:35）</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_2" data-tab="vocab" onclick="switchTab('unit_2', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_2" data-tab="phonics" onclick="switchTab('unit_2', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_2" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="stroll" data-lang="en-US" title="點擊發音：stroll">stroll</button> /strəʊl/ (n.)：</strong>悠閒的散步、溜達。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="gorgeously" data-lang="en-US" title="點擊發音：gorgeously">gorgeously</button> /ˈɡɔː.dʒəs.li/ (adv.)：</strong>極其迷人地、華麗地（描寫黑貓 Sock 毛色極其光亮迷人）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="snatch" data-lang="en-US" title="點擊發音：snatch">snatch</button> /snætʃ/ (v.)：</strong>一把搶走、迅速奪取。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="lace" data-lang="en-US" title="點擊發音：lace">lace</button> /leɪs/ (n.)：</strong>鞋帶（文中為 shoelace 的簡稱）。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_2" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="chat" data-lang="en-US" title="點擊發音：chat">chat</button> / <button type="button" class="speak-word speak-phonics" data-speak="hat" data-lang="en-US" title="點擊發音：hat">hat</button>（押韻尾音：-at）；<button type="button" class="speak-word speak-phonics" data-speak="chase" data-lang="en-US" title="點擊發音：chase">chase</button> / <button type="button" class="speak-word speak-phonics" data-speak="lace" data-lang="en-US" title="點擊發音：lace">lace</button>（押韻尾音：-ace（長母音雙音節追逐動作韻））；<button type="button" class="speak-word speak-phonics" data-speak="crash" data-lang="en-US" title="點擊發音：crash">crash</button> / <button type="button" class="speak-word speak-phonics" data-speak="flash" data-lang="en-US" title="點擊發音：flash">flash</button>（押韻尾音：-ash（短母音緊湊撞擊節奏））。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[str-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="stroll" data-lang="en-US" title="點擊發音：stroll">stroll</button>，三子音連讀，嘴巴先輕輕吐出 s 再接 tr）、<span class="blend-tag">[sn-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="snatch" data-lang="en-US" title="點擊發音：snatch">snatch</button>，快速乾脆地發出鼻音連綴，呼應小偷一把搶走的動作）。</li><li><strong>語氣與手勢提示：</strong>注意子音群 <span class="blend-tag">[str-]</span>（stroll）與 <span class="blend-tag">[sn-]</span>（snatch）。讀到小偷搶帽子與 Fred 絆倒時，語速從慢板突然加快，摔倒時停頓半秒再低沉唸出送醫的結果，製造戲劇反差。</li></ul></div></section><section class="unit-card" id="unit_3"><h2 class="unit-title">Unit 3｜漫長等待與新家收留（00:03:35–00:05:14）</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_3" data-tab="vocab" onclick="switchTab('unit_3', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_3" data-tab="phonics" onclick="switchTab('unit_3', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_3" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="linger" data-lang="en-US" title="點擊發音：linger">linger</button> /ˈlɪŋ.ɡər/ (v.)：</strong>流連、徘徊、遲遲不肯離去。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="gladly" data-lang="en-US" title="點擊發音：gladly">gladly</button> /ˈɡlæd.li/ (adv.)：</strong>樂意地、高興地。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="tabby" data-lang="en-US" title="點擊發音：tabby">tabby</button> /ˈtæb.i/ (adj./n.)：</strong>虎斑（的）貓。注意 tabby 指的是「毛色花紋」（條紋、點狀或螺旋紋），並不是單一貓咪品種。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_3" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="Pat" data-lang="en-US" title="點擊發音：Pat">Pat</button> / <button type="button" class="speak-word speak-phonics" data-speak="cat" data-lang="en-US" title="點擊發音：cat">cat</button> / <button type="button" class="speak-word speak-phonics" data-speak="mat" data-lang="en-US" title="點擊發音：mat">mat</button>（押韻尾音：-at）。</li><li><strong>語氣與手勢提示：</strong>音檔在此段音樂轉為緩慢悲傷，帶讀時可放輕音量、拉長 linger 的尾音，模擬 McTat 在廣場苦苦等待的漫長感。</li></ul></div></section><section class="unit-card" id="unit_4"><h2 class="unit-title">Unit 4｜錯身而過與家貓日常（00:05:14–00:07:45）</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_4" data-tab="vocab" onclick="switchTab('unit_4', 'vocab')">核心語彙</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_4" data-tab="science" onclick="switchTab('unit_4', 'science')">背景文化</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_4" data-tab="phonics" onclick="switchTab('unit_4', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_4" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="brass band" data-lang="en-US" title="點擊發音：brass band">brass band</button> /ˌbrɑːs ˈbænd/ (n.)：</strong>銅管樂隊（由小號、法國號、長號、低音號等銅管樂器組成的樂團）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="pounce" data-lang="en-US" title="點擊發音：pounce">pounce</button> /paʊns/ (v.)：</strong>猛撲、突然撲向（常用於描寫貓科動物捕獵或嬉戲時的飛撲動作）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="nibble" data-lang="en-US" title="點擊發音：nibble">nibble</button> /ˈnɪb.əl/ (v.)：</strong>小口輕咬、啃咬。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="conjurer" data-lang="en-GB" title="點擊發音：conjurer">conjurer</button> /ˈkʌn.dʒər.ər/ (n.)：</strong>【英式】魔術師（英式傳統說法，亦拼作 conjuror；美式日常多用 magician）。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_4" data-panel="science"><div class="print-panel-title title-science">背景文化註解</div><ul class="note-list"><li><strong>貓咪冷知識：為什麼愛趴在報紙上？：</strong>書裡 McTat 總愛把報紙壓平（flatten the newspapers）——紙張其實具有隔熱保溫效果，能反射貓咪自身體溫；同時貓咪也傾向佔據人類正在專注盯著看的物品來宣示氣味領地。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_4" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="Pat" data-lang="en-US" title="點擊發音：Pat">Pat</button> / <button type="button" class="speak-word speak-phonics" data-speak="flat" data-lang="en-US" title="點擊發音：flat">flat</button> / <button type="button" class="speak-word speak-phonics" data-speak="hat" data-lang="en-US" title="點擊發音：hat">hat</button>（押韻尾音：-at（注意 flat 在本單元意為「平坦的」，到 Unit 6 會變身為「唱歌走音」的一字多義梗！））。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[br-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="brass" data-lang="en-US" title="點擊發音：brass">brass</button>，模擬銅管樂器響亮的震動感）、<span class="blend-tag">[fl-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="flat" data-lang="en-US" title="點擊發音：flat">flat</button>, <button type="button" class="speak-word speak-phonics" data-speak="flatten" data-lang="en-US" title="點擊發音：flatten">flatten</button>，輕柔滑順的雙子音起頭）。</li><li><strong>語氣與手勢提示：</strong>可帶孩子做「家貓日常動作」：唸到 pounce 時輕輕撲向抱枕，唸到 nibble 時做小口咬東西的聲音與表情。</li></ul></div></section><section class="unit-card" id="unit_5"><h2 class="unit-title">Unit 5｜三隻小貓與太吵的 Samuel（00:07:45–00:09:38）</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_5" data-tab="vocab" onclick="switchTab('unit_5', 'vocab')">核心語彙</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_5" data-tab="science" onclick="switchTab('unit_5', 'science')">背景文化</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_5" data-tab="phonics" onclick="switchTab('unit_5', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_5" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="deafening" data-lang="en-US" title="點擊發音：deafening">deafening</button> /ˈdef.ən.ɪŋ/ (adj.)：</strong>震耳欲聾的、極其吵雜的。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="purr" data-lang="en-US" title="點擊發音：purr">purr</button> /pɜːr/ (n./v.)：</strong>（貓滿足或自我安撫時發出的）呼嚕聲。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="golly" data-lang="en-GB" title="點擊發音：golly">golly</button> /ˈɡɒl.i/ (interj.)：</strong>【英式】天啊、哎呀（偏英式、帶點復古與溫和的驚嘆詞）。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_5" data-panel="science"><div class="print-panel-title title-science">背景文化註解</div><ul class="note-list"><li><strong>貓咪冷知識：呼嚕聲（25–150 Hz）與喵喵叫的秘密：</strong>成年貓之間極少用喵喵叫溝通，那是馴化後專門用來吸引人類注意的跨物種策略；而貓咪的呼嚕聲頻率落在 25–150 Hz，不只開心時會呼嚕，受傷或緊張時也會靠低頻呼嚕自我安撫，生物力學研究認為該頻段有助促進骨骼與軟組織修復。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_5" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="Sprat" data-lang="en-US" title="點擊發音：Sprat">Sprat</button> / <button type="button" class="speak-word speak-phonics" data-speak="McTat" data-lang="en-US" title="點擊發音：McTat">McTat</button> / <button type="button" class="speak-word speak-phonics" data-speak="cat" data-lang="en-US" title="點擊發音：cat">cat</button>（押韻尾音：-at（小兒子取名 Samuel Sprat 同時兼具押韻與英式口語「小不點」雙關！））。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[spr-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="Sprat" data-lang="en-US" title="點擊發音：Sprat">Sprat</button>，三子音群，與 Unit 2 的 [str-] 互相呼應）。</li><li><strong>語氣與手勢提示：</strong>音檔中 Samuel 跟著爸爸唱歌時音量誇張，適合讓孩子練習「小聲的 purr」與「大聲的 deafening meow」兩種音量控制。</li></ul></div></section><section class="unit-card" id="unit_6"><h2 class="unit-title">Unit 6｜重逢、兩難與接班人（00:09:38–00:13:15）</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_6" data-tab="vocab" onclick="switchTab('unit_6', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_6" data-tab="phonics" onclick="switchTab('unit_6', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_6" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="wander" data-lang="en-US" title="點擊發音：wander">wander</button> /ˈwɒn.dər/ (v.)：</strong>漫遊、四處徘徊、閒逛（留意與 wonder「好奇」的母音差異）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="ecstatically" data-lang="en-US" title="點擊發音：ecstatically">ecstatically</button> /ɪkˈstæt.ɪk.əl.i/ (adv.)：</strong>欣喜若狂地、極度狂喜地。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="flat" data-lang="en-US" title="點擊發音：flat">flat</button> /flæt/ (adv./adj.)：</strong>（音樂術語）音偏低的、走音的（與 sharp 偏高相對）；全書一字多義，與 Unit 4 把報紙壓「平」前後呼應。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_6" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="Sprat" data-lang="en-US" title="點擊發音：Sprat">Sprat</button> / <button type="button" class="speak-word speak-phonics" data-speak="flat" data-lang="en-US" title="點擊發音：flat">flat</button> / <button type="button" class="speak-word speak-phonics" data-speak="cat" data-lang="en-US" title="點擊發音：cat">cat</button>（押韻尾音：-at（用 flat「唱得稍微走音」為全書 -at 韻腳家族劃下幽默句點！））；<button type="button" class="speak-word speak-phonics" data-speak="guitar" data-lang="en-US" title="點擊發音：guitar">guitar</button> / <button type="button" class="speak-word speak-phonics" data-speak="are" data-lang="en-US" title="點擊發音：are">are</button> / <button type="button" class="speak-word speak-phonics" data-speak="far" data-lang="en-US" title="點擊發音：far">far</button>（押韻尾音：-ar（英式尾音 r 不捲舌，重現主打歌溫馨旋律））。</li><li><strong>語氣與手勢提示：</strong>flat 在全書出現過兩次不同詞義：Unit 4 指把報紙壓「平」，Unit 6 指唱歌「走音／降半音」。結尾曲可故意把最後一個音唱低一點點，讓孩子聽出 a little bit flat 的幽默感。</li></ul></div></section>
@@ -1563,10 +1686,11 @@
       
       
       
+      
 
       <section class="summary-section refs-section">
         <h2>資料來源</h2>
-        <ul class="refs-list"><li>原著與音檔：Donaldson, Julia (Author), Scheffler, Axel (Illustrator), Staunton, Imelda (Narrator), Gibson, Barry (Music). Tabby McTat（Kids_Media 館藏音檔 JD_Tabby_McTat_Story.mp3 等 5 軌）。</li><li>作者官方網站與書目 ISBN：Julia Donaldson Official Website – Tabby McTat (https://www.juliadonaldson.co.uk/books/picture-books/tabby-mctat/)；National Library of New Zealand / Open Library（英版精裝 9781407109244、平裝 9781407109275）；三民網路書店／敦煌書局（硬頁版 9781407131221、Book+CD 9781407124551、美版 9780545451680）。</li><li>古典音樂史料與官方授權影片：Wikipedia – Duetto buffo di due gatti (https://en.wikipedia.org/wiki/Duetto_buffo_di_due_gatti)；medici.tv、Warner Classics、France Musique concerts、Universal Music Group（Telarc / Boston Baroque）、Deutsche Harmonia Mundi（Sony Music / Hofkapelle München）官方 YouTube 頻道。</li><li>貓咪冷知識參考：Cornell Feline Health Center（家貓發聲溝通）；Fauna Communications Research Institute（貓科呼嚕聲 25–150 Hz 聲學研究）。</li><li>詞典與音標參考：Cambridge Dictionary（UK/US pronunciation &amp; CEFR tagging）。</li></ul>
+        <ul class="refs-list"><li>原著與音檔：Donaldson, Julia (Author), Scheffler, Axel (Illustrator), Staunton, Imelda (Narrator), Gibson, Barry (Music). Tabby McTat（Kids_Media 館藏音檔 JD_Tabby_McTat_Story.mp3 等 5 軌）。</li><li>作者官方網站與書目 ISBN：Julia Donaldson Official Website – Tabby McTat (https://www.juliadonaldson.co.uk/books/picture-books/tabby-mctat/)；National Library of New Zealand / Open Library（英版精裝 9781407109244、平裝 9781407109275）；三民網路書店／敦煌書局（硬頁版 9781407131221、Book+CD 9781407124551、美版 9780545451680）。</li><li>古典音樂史料與官方授權影片：Wikipedia – Duetto buffo di due gatti (https://en.wikipedia.org/wiki/Duetto_buffo_di_due_gatti)；medici.tv、Warner Classics、France Musique concerts、Universal Music Group（Telarc / Boston Baroque）、Deutsche Harmonia Mundi（Sony Music / Hofkapelle München）官方 YouTube 頻道。</li><li>貓咪冷知識參考：Cornell Feline Health Center（家貓發聲溝通）；Fauna Communications Research Institute（貓科呼嚕聲 25–150 Hz 聲學研究）。</li><li>詞典與音標參考：Cambridge Dictionary（UK/US pronunciation &amp; CEFR tagging）。</li><li>延伸觀影：MyVideo《多喵快樂》（Tabby McTat，https://www.myvideo.net.tw/details/0/395192/）。</li></ul>
       </section>
     </main>
 
@@ -1586,7 +1710,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・把繪本變成好吸收的知識餐盤</span>
       </div>
-      <div>Last Updated: 2026-12-28 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
+      <div>Last Updated: 2026-12-29 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>

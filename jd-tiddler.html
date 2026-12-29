@@ -38,7 +38,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-28",
+  "dateModified": "2026-12-29",
   "learningResourceType": "Reading Guide",
   "educationalUse": "Parent-child shared reading & classroom teaching",
   "author": {
@@ -1184,6 +1184,128 @@
       margin-bottom: 5px;
     }
 
+    .attractions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .attraction-card {
+      background: #FFFFFF;
+      border: 1px solid #D9E5DF;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 8px rgba(27, 58, 75, 0.06);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .attraction-photo-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #EEF3F0;
+    }
+    .attraction-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .attraction-photo-credit {
+      padding: 4px 10px;
+      font-size: 11px;
+      color: var(--color-muted);
+      background: #F6F9F7;
+      border-bottom: 1px solid #E6EEE9;
+      line-height: 1.35;
+    }
+    .attraction-body {
+      padding: 14px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 6px;
+    }
+    .attraction-badge {
+      align-self: flex-start;
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #E4F2EC;
+      color: #165B43;
+      border: 1px solid #B7D9C9;
+    }
+    .attraction-title {
+      margin: 2px 0 0;
+      font-size: 16px;
+      line-height: 1.35;
+      color: var(--brand-navy);
+    }
+    .attraction-en {
+      font-family: var(--font-en);
+      font-size: 12.5px;
+      color: var(--color-muted);
+      margin-top: -2px;
+    }
+    .attraction-desc {
+      margin: 4px 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--color-text);
+    }
+    .attraction-meta,
+    .attraction-tip {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #4A5560;
+      background: #F9FBF9;
+      border-left: 3px solid var(--color-science);
+      padding: 5px 8px;
+      border-radius: 0 6px 6px 0;
+    }
+    .attraction-actions {
+      margin-top: auto;
+      padding-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .attraction-map-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: var(--color-science);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 7px;
+      transition: opacity 0.15s;
+    }
+    .attraction-map-btn:hover { opacity: 0.9; }
+    .attraction-off-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      color: var(--color-lang);
+      border: 1px solid #C8D7E4;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 7px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .attraction-off-btn:hover {
+      background: var(--color-lang);
+      color: #FFFFFF;
+      border-color: var(--color-lang);
+    }
+
     .refs-list {
       font-size: 13.5px;
       color: var(--color-muted);
@@ -1425,6 +1547,7 @@
       body.print-only-printables #summary-vocab,
       body.print-only-printables #summary-reflection,
       body.print-only-printables #summary-games,
+      body.print-only-printables #summary-attractions,
       body.print-only-printables .refs-section,
       body.print-only-printables .site-footer {
         display: none !important;
@@ -1518,7 +1641,7 @@
         <div class="hero-info">
           <div class="hero-top-row">
             <div class="hero-eyebrow">BRAINBITES PANTRY｜繪本共讀備料單</div>
-            <div class="hero-update-pill">Last Updated: 2026-12-28</div>
+            <div class="hero-update-pill">Last Updated: 2026-12-29</div>
           </div>
           <h1>Tiddler 愛說故事的小魚</h1>
           <p class="hero-meta">作者：Julia Donaldson（朱麗亞・唐娜森）｜繪者：Axel Scheffler（阿克塞爾・薛弗勒）</p>
@@ -1552,7 +1675,7 @@
 
     <div class="callout callout-science sec-science"><div class="callout-title">背景文化註解：背景文化與雙線共讀定位</div><ul class="note-list"><li><strong>雙重核心定位（在家韻律 ＋ 外出尋魚）：</strong>本書適合拆成兩條線共讀：在家主打「音韻節奏」（Julia Donaldson 擅長利用頭韻 Alliteration 與尾韻 Rhyme 建立韻律）；外出逛海生館或水族館時，直接點開文末的「逛水族館小幫手」當尋魚指引（全書共點名 1 位老師、14 位魚類學生，以及 15 種其他海洋生物）。</li><li><strong>英式啞劇梗（Pantomime）：</strong>書中反覆出現的「Oh, no, she didn&#x27;t! / OH, YES, SHE DID!」是英國傳統聖誕啞劇（Panto）最經典的台上台下互動口號。共讀時，唸第一句可以故意假裝不相信並搖頭，唸第二句再大聲反駁，孩子會非常投入。</li><li><strong>英式原著 vs. 美式朗讀口音對照：</strong>原著為道地英式英語（如 call the register、half past three、tiddler、shoal），本頁附上的 BBC CBeebies 官方影片由美國演員 Jason Momoa 朗讀，帶出美式捲舌音與部分詞彙微調，正好作為多元英語口音的自然日常接觸。</li></ul></div>
 
-    
+    <div class="callout callout-lang yt-callout"><div class="callout-title">延伸觀影｜免費動畫電影</div><p style="margin:0 0 10px; font-size:14px; color:var(--color-muted);">讀完繪本後，可以搭配改編自原著的經典短篇動畫一起潛進海底世界（是否免費與實際上架狀態以平台當下公告為準）：</p><ul class="note-list"><li style="margin-bottom:10px;"><strong>MyVideo《小魚兒夢游記》（Tiddler，2024｜24 分鐘）：</strong>由 Magic Light Pictures 製作的英語 HD 繪本改編動畫，生動呈現愛編故事的小魚 Tiddler 如何跟著傳遍大海的「自己的故事」一步步游回海底學校。<div class="yt-actions no-print" style="margin-top:6px; margin-bottom:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;"><a class="yt-watch-btn" style="font-size:13px; padding:6px 12px;" href="https://www.myvideo.net.tw/details/0/421777/" target="_blank" rel="noopener noreferrer">前往 MyVideo 免費線上看 &rarr;</a> <span class="yt-lic-badge yt-lic-ok" style="margin-left:2px;">免費電影・英語 HD</span></div></li></ul></div>
 
     <main>
       <section class="unit-card" id="unit_1"><h2 class="unit-title">Unit 1｜主角登場與日常遲到藉口 [00:00:35]</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_1" data-tab="vocab" onclick="switchTab('unit_1', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_1" data-tab="science" onclick="switchTab('unit_1', 'science')">科普與在地</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_1" data-tab="phonics" onclick="switchTab('unit_1', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_1" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="tiddler" data-lang="en-GB" title="點擊發音：tiddler">tiddler</button> /ˈtɪd.lər/ (n.)：</strong>【英式】口語泛指非常小的魚（原指英國小孩在溪邊常撈的小型魚類，如三刺魚 stickleback 或鰷魚 minnow），也常作對幼童的暱稱「小不點」。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="plain" data-lang="en-US" title="點擊發音：plain">plain</button> /pleɪn/ (adj.)；<button type="button" class="speak-word speak-vocab" data-speak="scales" data-lang="en-US" title="點擊發音：scales">scales</button> /skeɪlz/ (n.)：</strong>樸素的、不起眼的、沒有花紋的；魚鱗（複數）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="tall tales" data-lang="en-US" title="點擊發音：tall tales">tall tales</button> /ˌtɔːl ˈteɪlz/ (n. phr.)：</strong>誇張到令人難以置信的故事、吹牛故事。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="seahorse" data-lang="en-US" title="點擊發音：seahorse">seahorse</button> /ˈsiː.hɔːs/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="ray" data-lang="en-US" title="點擊發音：ray">ray</button> /reɪ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="dolphin" data-lang="en-US" title="點擊發音：dolphin">dolphin</button> /ˈdɒl.fɪn/ (n.)：</strong>【海洋生物】海馬；魟魚；海豚。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_1" data-panel="science"><div class="print-panel-title title-science">科普知識與在地生活連結</div><ul class="note-list"><li><strong>水族館第一站（珊瑚礁與大洋池）：</strong>本單元登場海馬（seahorse）、魟魚（ray）與海豚（dolphin）。帶孩子在海生館觀察魟魚時，可特別留意牠們寬大的胸鰭像鳥翅膀一樣上下拍動滑翔，這正是書中用「flying」形容牠游泳的原因。</li><li><strong>Tiddler 其實是溪邊小魚的暱稱：</strong>在英國自然史文化中，tiddler 傳統上指三刺魚（three-spined stickleback）等小型溪流魚；公魚甚至會在水草間用黏液築巢護卵，與書裡設在海底的魚群教室形成有趣對照。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_1" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="scales" data-lang="en-US" title="點擊發音：scales">scales</button> / <button type="button" class="speak-word speak-phonics" data-speak="tales" data-lang="en-US" title="點擊發音：tales">tales</button>（押韻尾音：-ales）；<button type="button" class="speak-word speak-phonics" data-speak="ray" data-lang="en-US" title="點擊發音：ray">ray</button> / <button type="button" class="speak-word speak-phonics" data-speak="day" data-lang="en-US" title="點擊發音：day">day</button>（押韻尾音：-ay）。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[sc-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="scales" data-lang="en-US" title="點擊發音：scales">scales</button>，s 與 c 連讀不送氣）、<span class="blend-tag">[pl-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="plain" data-lang="en-US" title="點擊發音：plain">plain</button>）、<span class="blend-tag">[bl-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="blew" data-lang="en-US" title="點擊發音：blew">blew</button>，搭配 bubbles 練習 [b] 雙唇爆破音）。</li><li><strong>語氣與手勢提示：</strong>唸到 ray 與 day 時可拉長長母音並雙手平舉模仿魟魚滑翔；頭韻對比 blew small bubbles（<span class="blend-tag">[b]</span>）與 told tall tales（<span class="blend-tag">[t]</span>）時，刻意放大爆破音並連唸三次當繞口令。</li></ul></div></section><section class="unit-card" id="unit_2"><h2 class="unit-title">Unit 2｜週一點名與沉船美人魚 [00:01:06]</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_2" data-tab="vocab" onclick="switchTab('unit_2', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_2" data-tab="science" onclick="switchTab('unit_2', 'science')">科普與在地</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_2" data-tab="phonics" onclick="switchTab('unit_2', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_2" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="call the register" data-lang="en-GB" title="點擊發音：call the register">call the register</button> /kɔːl ðə ˈredʒ.ɪ.stər/ (v. phr.)：</strong>【英式】校園用語「點名」。美式說法為 take attendance、do a roll call 或 call roll。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="shipwreck" data-lang="en-US" title="點擊發音：shipwreck">shipwreck</button> /ˈʃɪp.rek/ (n.)：</strong>沉船（殘骸）；字尾 wreck 的字首 w 不發音。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="bashed" data-lang="en-US" title="點擊發音：bashed">bashed</button> /bæʃt/ (v.)；<button type="button" class="speak-word speak-vocab" data-speak="thrashed" data-lang="en-US" title="點擊發音：thrashed">thrashed</button> /θræʃt/ (v.)：</strong>猛敲、用力撞擊（bash 過去式）；劇烈扭動、亂踢亂打（thrash 過去式）——極具畫面感的內部押韻動作組。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="skate" data-lang="en-US" title="點擊發音：skate">skate</button> /skeɪt/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="John Dory" data-lang="en-US" title="點擊發音：John Dory">John Dory</button> /ˌdʒɒn ˈdɔː.ri/ (n.)：</strong>【班上師生】鰩魚（Miss Skate 老師）；多利魚／海魴（Little Johnny Dory，體側有招牌大黑斑）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="rabbitfish" data-lang="en-US" title="點擊發音：rabbitfish">rabbitfish</button> /ˈræb.ɪt.fɪʃ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="redfin" data-lang="en-US" title="點擊發音：redfin">redfin</button> /ˈred.fɪn/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="dragonfish" data-lang="en-US" title="點擊發音：dragonfish">dragonfish</button> /ˈdræɡ.ən.fɪʃ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="dab" data-lang="en-US" title="點擊發音：dab">dab</button> /dæb/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="crab" data-lang="en-US" title="點擊發音：crab">crab</button> /kræb/ (n.)：</strong>【本單元魚種】藍子魚（台灣俗稱臭肚／象魚）；紅鰭歐鱸（淡水魚）；深海巨口魚；歐洲黃蓋鰈（比目魚）；螃蟹。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_2" data-panel="science"><div class="print-panel-title title-science">科普知識與在地生活連結</div><ul class="note-list"><li><strong>鰩（Skate）與魟（Ray）怎麼分？：</strong>Miss Skate 是鰩魚，不是魟魚！鰩魚尾巴較粗短、通常沒有毒刺，且多為卵生（深褐色帶角的卵鞘在英國海邊俗稱「美人魚錢包」Mermaid&#x27;s purse）；魟魚尾巴細長如鞭、常帶毒刺，且多為卵胎生。</li><li><strong>跨界客串的淡水魚（Redfin）：</strong>Redfin 通常指歐洲紅鰭歐鱸（Perca fluviatilis），屬於淡水魚，真實棲地並不在海裡；作者為了跟 Rabbitfish 配 [r] 頭韻而把牠放進海底教室。</li><li><strong>台灣海鮮常見熟面孔（John Dory &amp; Rabbitfish）：</strong>多利魚（海魴 Zeus faber）體側有一顆像手指印的黑圓斑；Rabbitfish（藍子魚，台灣俗稱臭肚／象魚）在台灣珊瑚礁與潮間帶極為常見，逛海生館幾乎必看得到！</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_2" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="bashed" data-lang="en-US" title="點擊發音：bashed">bashed</button> / <button type="button" class="speak-word speak-phonics" data-speak="thrashed" data-lang="en-US" title="點擊發音：thrashed">thrashed</button>（押韻尾音：-ashed（內部押韻））；<button type="button" class="speak-word speak-phonics" data-speak="lid" data-lang="en-US" title="點擊發音：lid">lid</button> / <button type="button" class="speak-word speak-phonics" data-speak="did" data-lang="en-US" title="點擊發音：did">did</button>（押韻尾音：-id）。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[sk-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="skate" data-lang="en-US" title="點擊發音：skate">skate</button>）、<span class="blend-tag">[sh-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="shipwreck" data-lang="en-US" title="點擊發音：shipwreck">shipwreck</button>, <button type="button" class="speak-word speak-phonics" data-speak="bashed" data-lang="en-US" title="點擊發音：bashed">bashed</button>, <button type="button" class="speak-word speak-phonics" data-speak="thrashed" data-lang="en-US" title="點擊發音：thrashed">thrashed</button>）、<span class="blend-tag">[dr-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="dragonfish" data-lang="en-US" title="點擊發音：dragonfish">dragonfish</button>，搭配 Dab 練習 [d] 頭韻）、<span class="blend-tag">[cr-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="crab" data-lang="en-US" title="點擊發音：crab">crab</button>）；多音節與複合字切分：<button type="button" class="speak-word speak-phonics" data-speak="rabbitfish" data-lang="en-US" title="點擊發音：rabbitfish">rab-bit-fish</button>、<button type="button" class="speak-word speak-phonics" data-speak="redfin" data-lang="en-US" title="點擊發音：redfin">red-fin</button>、<button type="button" class="speak-word speak-phonics" data-speak="dragonfish" data-lang="en-US" title="點擊發音：dragonfish">drag-on-fish</button>、<button type="button" class="speak-word speak-phonics" data-speak="shipwreck" data-lang="en-US" title="點擊發音：shipwreck">ship-wreck</button>。</li><li><strong>語氣與手勢提示：</strong>點名雙魚名頭韻配對：Rabbitfish &amp; Redfin（練習 <span class="blend-tag">[r]</span> 捲舌音）、Dragonfish &amp; Dab（練習 <span class="blend-tag">[d]</span> 濁塞音）；唸到 bashed and thrashed 時可雙手拍打膝蓋或沙發，再接英式啞劇互動「Oh, no, he didn&#x27;t! / OH, YES, HE DID!」。</li></ul></div></section><section class="unit-card" id="unit_3"><h2 class="unit-title">Unit 3｜週二點名與魷魚海龜 [00:01:55]</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_3" data-tab="vocab" onclick="switchTab('unit_3', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_3" data-tab="science" onclick="switchTab('unit_3', 'science')">科普與在地</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_3" data-tab="phonics" onclick="switchTab('unit_3', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_3" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="captured" data-lang="en-US" title="點擊發音：captured">captured</button> /ˈkæp.tʃəd/ (v.)：</strong>捕獲、抓住（capture 過去分詞）；書中 was captured by 可先當固定語塊搭配動作理解。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="wriggled" data-lang="en-US" title="點擊發音：wriggled">wriggled</button> /ˈrɪɡ.əld/ (v.)：</strong>扭動身體、蜿蜒掙脫（像蟲或魚掙扎時），注意字首 w 不發音。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="plaice" data-lang="en-US" title="點擊發音：plaice">plaice</button> /pleɪs/ (n.)：</strong>【魚種】歐洲鰈（一種比目魚，英國炸魚薯條常見魚種）；發音與 place（地方）完全相同，影片自動字幕常誤植為 place。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="spiderfish" data-lang="en-US" title="點擊發音：spiderfish">spiderfish</button> /ˈspaɪ.də.fɪʃ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="sunfish" data-lang="en-US" title="點擊發音：sunfish">sunfish</button> /ˈsʌn.fɪʃ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="devilfish" data-lang="en-US" title="點擊發音：devilfish">devilfish</button> /ˈdev.əl.fɪʃ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="dace" data-lang="en-US" title="點擊發音：dace">dace</button> /deɪs/ (n.)：</strong>【班上同學】深海蜘蛛魚（三腳架魚）；翻車魚（曼波魚）；魔鬼魚（鬼蝠魟舊稱）；雅羅魚（淡水魚）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="squid" data-lang="en-US" title="點擊發音：squid">squid</button> /skwɪd/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="turtle" data-lang="en-US" title="點擊發音：turtle">turtle</button> /ˈtɜː.təl/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="starfish" data-lang="en-US" title="點擊發音：starfish">starfish</button> /ˈstɑː.fɪʃ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="seal" data-lang="en-US" title="點擊發音：seal">seal</button> /siːl/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="lobster" data-lang="en-US" title="點擊發音：lobster">lobster</button> /ˈlɒb.stər/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="eel" data-lang="en-US" title="點擊發音：eel">eel</button> /iːl/ (n.)：</strong>【傳話海洋生物】魷魚／槍烏賊；海龜；海星；海豹；龍蝦；鰻魚。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_3" data-panel="science"><div class="print-panel-title title-science">科普知識與在地生活連結</div><ul class="note-list"><li><strong>跨界客串的淡水魚（Dace 雅羅魚）：</strong>Dace（雅羅魚，Leuciscus leuciscus）也是標準淡水魚，真實世界住在歐洲清澈河流裡；作者為了跟 Devilfish 配 [d] 頭韻、又跟 plaice 配 [-eɪs] 尾韻而放進書中。</li><li><strong>水族館尋魚實況（Sunfish 翻車魚）：</strong>翻車魚在台灣花蓮常稱曼波魚。因體型巨大、皮膚極脆弱且容易撞傷玻璃，全球能穩定飼養活體的水族館極少；在台灣海生館與博物館多以等比例模型或標本展示為主。</li><li><strong>深海三腳架（Spiderfish）：</strong>Spiderfish（三腳架魚）住在數千公尺深海，會張開三根細長僵硬的魚鰭像相機腳架一樣「站立」在海床泥沙上等獵物游過。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_3" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="squid" data-lang="en-US" title="點擊發音：squid">squid</button> / <button type="button" class="speak-word speak-phonics" data-speak="did" data-lang="en-US" title="點擊發音：did">did</button>（押韻尾音：-id）；<button type="button" class="speak-word speak-phonics" data-speak="dace" data-lang="en-US" title="點擊發音：dace">dace</button> / <button type="button" class="speak-word speak-phonics" data-speak="plaice" data-lang="en-US" title="點擊發音：plaice">plaice</button>（押韻尾音：-ace / -aice）；<button type="button" class="speak-word speak-phonics" data-speak="seal" data-lang="en-US" title="點擊發音：seal">seal</button> / <button type="button" class="speak-word speak-phonics" data-speak="eel" data-lang="en-US" title="點擊發音：eel">eel</button>（押韻尾音：-eal / -eel）。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[sp-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="spiderfish" data-lang="en-US" title="點擊發音：spiderfish">spiderfish</button>，搭配 Sunfish 練習 [s] 頭韻）、<span class="blend-tag">[sq-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="squid" data-lang="en-US" title="點擊發音：squid">squid</button>）、<span class="blend-tag">[wr-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="wriggled" data-lang="en-US" title="點擊發音：wriggled">wriggled</button>，字首 w 不發音）、<span class="blend-tag">[st-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="starfish" data-lang="en-US" title="點擊發音：starfish">starfish</button>, <button type="button" class="speak-word speak-phonics" data-speak="struggled" data-lang="en-US" title="點擊發音：struggled">struggled</button>）；多音節與複合字切分：<button type="button" class="speak-word speak-phonics" data-speak="spiderfish" data-lang="en-US" title="點擊發音：spiderfish">spi-der-fish</button>、<button type="button" class="speak-word speak-phonics" data-speak="sunfish" data-lang="en-US" title="點擊發音：sunfish">sun-fish</button>、<button type="button" class="speak-word speak-phonics" data-speak="devilfish" data-lang="en-US" title="點擊發音：devilfish">dev-il-fish</button>、<button type="button" class="speak-word speak-phonics" data-speak="starfish" data-lang="en-US" title="點擊發音：starfish">star-fish</button>、<button type="button" class="speak-word speak-phonics" data-speak="lobster" data-lang="en-US" title="點擊發音：lobster">lob-ster</button>。</li><li><strong>語氣與手勢提示：</strong>唸到 wriggled and struggled 時扭動肩膀演出被魷魚抱住的樣子；傳話鏈（plaice → starfish → seal → lobster → eel）可以一邊比手勢、一邊逐漸加快語速！</li></ul></div></section><section class="unit-card" id="unit_4"><h2 class="unit-title">Unit 4｜週三被捕與迷失深海 [00:02:43]</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_4" data-tab="vocab" onclick="switchTab('unit_4', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_4" data-tab="science" onclick="switchTab('unit_4', 'science')">科普與在地</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_4" data-tab="phonics" onclick="switchTab('unit_4', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_4" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="dawdling" data-lang="en-US" title="點擊發音：dawdling">dawdling</button> /ˈdɔː.dlɪŋ/ (v.)：</strong>磨蹭、拖拖拉拉、浪費時間（影片自動字幕常誤辨為 daddl）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="hauling in" data-lang="en-US" title="點擊發音：hauling in">hauling in</button> /ˈhɔː.lɪŋ ɪn/ (v. phr.)：</strong>用力拉起、收網（常用於沉重的漁網或船纜）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="glimmered" data-lang="en-US" title="點擊發音：glimmered">glimmered</button> /ˈɡlɪm.əd/ (v.)；<button type="button" class="speak-word speak-vocab" data-speak="shivered" data-lang="en-US" title="點擊發音：shivered">shivered</button> /ˈʃɪv.əd/ (v.)：</strong>閃爍微弱的光（glimmer 過去式）；因寒冷或害怕而發抖、打顫（shiver 過去式）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="leopardfish" data-lang="en-US" title="點擊發音：leopardfish">leopardfish</button> /ˈlep.əd.fɪʃ/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="leaf fish" data-lang="en-US" title="點擊發音：leaf fish">leaf fish</button> /ˈliːf fɪʃ/ (n.)：</strong>【班上同學】豹紋魚（具豹紋斑點的小魚）；葉魚（擬態成枯葉的葉鮋或淡水枯葉魚）。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_4" data-panel="science"><div class="print-panel-title title-science">科普知識與在地生活連結</div><ul class="note-list"><li><strong>深海微光區（生物發光 Bioluminescence）：</strong>文中「strange lights glimmered」對應水族館最迷人的深海生物發光展區——許多深海魚（如鮟鱇魚、燈籠魚）與深海水母會自己發出藍綠色微光，用來吸引獵物或嚇退天敵。</li><li><strong>擬態大師（Leaf Fish 葉魚）：</strong>淡水水族箱常見南美枯葉魚；海水水族館（如 Xpark、屏東海生館）則常展示擬態成一片隨波搖晃枯葉的「葉鮋（三棘帶鮋）」或外形像海草的葉海龍。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_4" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="hid" data-lang="en-US" title="點擊發音：hid">hid</button> / <button type="button" class="speak-word speak-phonics" data-speak="did" data-lang="en-US" title="點擊發音：did">did</button>（押韻尾音：-id）。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[gl-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="glimmered" data-lang="en-US" title="點擊發音：glimmered">glimmered</button>）、<span class="blend-tag">[sh-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="shivered" data-lang="en-US" title="點擊發音：shivered">shivered</button>，對比 seaweed 的 [s] 氣音）；多音節與複合字切分：<button type="button" class="speak-word speak-phonics" data-speak="dawdling" data-lang="en-US" title="點擊發音：dawdling">daw-dling</button>、<button type="button" class="speak-word speak-phonics" data-speak="leopardfish" data-lang="en-US" title="點擊發音：leopardfish">leop-ard-fish</button>、<button type="button" class="speak-word speak-phonics" data-speak="glimmered" data-lang="en-US" title="點擊發音：glimmered">glim-mered</button>、<button type="button" class="speak-word speak-phonics" data-speak="shivered" data-lang="en-US" title="點擊發音：shivered">shiv-ered</button>、<button type="button" class="speak-word speak-phonics" data-speak="seaweed" data-lang="en-US" title="點擊發音：seaweed">sea-weed</button>。</li><li><strong>語氣與手勢提示：</strong>唸到「10 o&#x27;clock, 11 o&#x27;clock... still no Tiddler」時刻意放慢語速、壓低音量營造緊張感；唸 shivered in the seaweed 時抱緊雙臂輕輕發抖，並練習 Leopardfish &amp; Leaf Fish 的 <span class="blend-tag">[l]</span> 舌邊音頭韻。</li></ul></div></section><section class="unit-card" id="unit_5"><h2 class="unit-title">Unit 5｜循著故事回家與結局 [00:03:59]</h2><div class="tabs-bar no-print"><button type="button" class="tab-btn tab-vocab sec-vocab active" data-unit="unit_5" data-tab="vocab" onclick="switchTab('unit_5', 'vocab')">語彙與文化</button><button type="button" class="tab-btn tab-science sec-science" data-unit="unit_5" data-tab="science" onclick="switchTab('unit_5', 'science')">科普與在地</button><button type="button" class="tab-btn tab-phonics sec-phonics" data-unit="unit_5" data-tab="phonics" onclick="switchTab('unit_5', 'phonics')">音韻與帶讀</button></div><div class="tab-panel panel-vocab sec-vocab active" data-unit="unit_5" data-panel="vocab"><div class="print-panel-title title-vocab">英文語彙與文化解析</div><ul class="note-list"><li><strong><button type="button" class="speak-word speak-vocab" data-speak="shoal" data-lang="en-GB" title="點擊發音：shoal">shoal</button> /ʃəʊl/ (n.)：</strong>【英式】一群魚（美式多用 school——school 同時是「學校」與「魚群」，正是整本書最巧妙的雙關！）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="half past three" data-lang="en-GB" title="點擊發音：half past three">half past three</button> /ˌhɑːf pɑːst ˈθriː/ (n. phr.)：</strong>【英式】時間說法「三點半」（美式多說 three thirty）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="tracking down" data-lang="en-US" title="點擊發音：tracking down">tracking down</button> /ˌtræk.ɪŋ ˈdaʊn/ (v. phr.)：</strong>追蹤、循線追查（某人、某物或線索）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="anchovies" data-lang="en-US" title="點擊發音：anchovies">anchovies</button> /ˈæn.tʃə.viz/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="herring" data-lang="en-US" title="點擊發音：herring">herring</button> /ˈher.ɪŋ/ (n.)：</strong>【本單元魚群】鯷魚（複數，單數為 anchovy）；鯡魚（影片自動字幕常誤辨為 Heron 蒼鷺）。</li><li><strong><button type="button" class="speak-word speak-vocab" data-speak="shrimp" data-lang="en-US" title="點擊發音：shrimp">shrimp</button> /ʃrɪmp/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="whale" data-lang="en-US" title="點擊發音：whale">whale</button> /weɪl/ (n.)；<button type="button" class="speak-word speak-vocab" data-speak="butterfish" data-lang="en-US" title="點擊發音：butterfish">butterfish</button> /ˈbʌt.ə.fɪʃ/ (n.)：</strong>【本單元生物】蝦子；鯨魚；奶油魚（銀鯧／錦䲁，書中與藍色小魚 Blue 配 [b] 頭韻，並讓 Blue 與最後一字 YOU 押韻！）。</li></ul></div><div class="tab-panel panel-science sec-science" data-unit="unit_5" data-panel="science"><div class="print-panel-title title-science">科普知識與在地生活連結</div><ul class="note-list"><li><strong>鯷魚（Anchovies）與魚群防禦（Shoal / School）：</strong>鯷魚就是台灣俗稱「魩仔魚」（部分幼魚）或「丁香魚」的近親。在海生館大洋池裡，常能看見成千上萬隻銀白色小魚排成緊密魚球同步轉彎，這就是 shoal / school 用來混淆大型掠食者視線的防禦本能！</li><li><strong>Butterfish 與 Blue 的押韻巧思：</strong>Butterfish 指鯧魚類或錦䲁（台灣市場常見的銀鯧就是代表）；Blue 並無單一魚種（水族館可找人氣明星「藍倒吊」），作者特別取名 Blue 主要是為了和 Butterfish 配 [b] 頭韻，並與全書最後一字 YOU 完美押韻收尾。</li></ul></div><div class="tab-panel panel-phonics sec-phonics" data-unit="unit_5" data-panel="phonics"><div class="print-panel-title title-phonics">音韻與自然拼讀帶讀（純字母拆解，不含 IPA）</div><ul class="note-list"><li><strong>押韻配對：</strong><button type="button" class="speak-word speak-phonics" data-speak="Blue" data-lang="en-US" title="點擊發音：Blue">Blue</button> / <button type="button" class="speak-word speak-phonics" data-speak="you" data-lang="en-US" title="點擊發音：you">you</button>（押韻尾音：-ue / -ou）。</li><li><strong>基礎 CVC、子音群與音節：</strong>子音群 <span class="blend-tag">[sh-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="shoal" data-lang="en-US" title="點擊發音：shoal">shoal</button>）、<span class="blend-tag">[shr-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="shrimp" data-lang="en-US" title="點擊發音：shrimp">shrimp</button>，三字母子音群，先捲舌再發 r）、<span class="blend-tag">[wh-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="whale" data-lang="en-US" title="點擊發音：whale">whale</button>）、<span class="blend-tag">[tr-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="tracking" data-lang="en-US" title="點擊發音：tracking">tracking</button>）、<span class="blend-tag">[bl-]</span>（<button type="button" class="speak-word speak-phonics" data-speak="Blue" data-lang="en-US" title="點擊發音：Blue">Blue</button>，搭配 Butterfish 練習 [b] 頭韻）；多音節與複合字切分：<button type="button" class="speak-word speak-phonics" data-speak="anchovies" data-lang="en-US" title="點擊發音：anchovies">an-cho-vies</button>、<button type="button" class="speak-word speak-phonics" data-speak="herring" data-lang="en-US" title="點擊發音：herring">her-ring</button>、<button type="button" class="speak-word speak-phonics" data-speak="butterfish" data-lang="en-US" title="點擊發音：butterfish">but-ter-fish</button>。</li><li><strong>語氣與手勢提示：</strong>倒帶大挑戰：把傳話路線一口氣倒帶唸回去（anchovies → shrimp → whale → herring → eel → lobster → seal → starfish → plaice），唸到最後一句「WHO WROTE IT DOWN FOR YOU!」時笑著指著孩子！</li></ul></div></section>
@@ -1564,10 +1687,11 @@
       
       
       <div class="callout callout-science outing-callout no-print"><div class="outing-head"><div class="callout-title" style="margin:0;">帶《Tiddler》去逛水族館！開啟 30 種海洋生物實景圖鑑</div><span class="outing-badge">逛展小幫手｜雙向串聯</span></div><p class="outing-desc">全書 15 位魚類師生 ＋ 15 種海洋生物一次收齊：內建真實生態照、繪本畫法 vs. 真魚破梗、BBC 官方影片秒數定點回看、台灣海生館展區攻略，以及「找到了」親子尋魚打勾紀錄！</p><div class="yt-actions" style="margin-bottom:0;"><a class="outing-cta-btn" href="./aquarium.html?book=JD_Tiddler">前往逛水族館小幫手（Tiddler 30 種）→</a></div></div>
+      
 
       <section class="summary-section refs-section">
         <h2>資料來源</h2>
-        <ul class="refs-list"><li>原著與分級：Scholastic UK 官方商品頁 (Tiddler, ISBN 9781407170756, AR Book Level 2.2)；Open Library (Tiddler, 2007 首刷 ISBN 9780439943772)。</li><li>授權影片：CBeebies 官方頻道 (Bedtime Stories with Jason Momoa | Tiddler) — https://www.youtube.com/watch?v=NKsZR-sNuUI。</li><li>詞彙與發音：Cambridge Dictionary (UK/US IPA 音標與 CEFR 參考分級)。</li><li>魚類與生態事實：FishBase；臺灣魚類資料庫（Zeus faber 日本的鯛／多利魚／海魴俗名對照）；衛生福利部（魴魚／多利魚品名標示說明）；農業部農業知識入口網（〈會築巢的刺背魚〉）。</li><li>課綱對照：US Common Core State Standards (ELA Language L.2.1.d / L.3.1.d)；台灣十二年國民基本教育課程綱要（英語文領域，108 課綱）。</li><li>延伸實景圖鑑：本站〈逛水族館小幫手〉（aquarium.html?book=JD_Tiddler），收錄全書 30 種海洋與淡水生物之 Wikimedia Commons 開放授權生態攝影。</li></ul>
+        <ul class="refs-list"><li>原著與分級：Scholastic UK 官方商品頁 (Tiddler, ISBN 9781407170756, AR Book Level 2.2)；Open Library (Tiddler, 2007 首刷 ISBN 9780439943772)。</li><li>授權影片：CBeebies 官方頻道 (Bedtime Stories with Jason Momoa | Tiddler) — https://www.youtube.com/watch?v=NKsZR-sNuUI。</li><li>詞彙與發音：Cambridge Dictionary (UK/US IPA 音標與 CEFR 參考分級)。</li><li>魚類與生態事實：FishBase；臺灣魚類資料庫（Zeus faber 日本的鯛／多利魚／海魴俗名對照）；衛生福利部（魴魚／多利魚品名標示說明）；農業部農業知識入口網（〈會築巢的刺背魚〉）。</li><li>課綱對照：US Common Core State Standards (ELA Language L.2.1.d / L.3.1.d)；台灣十二年國民基本教育課程綱要（英語文領域，108 課綱）。</li><li>延伸實景圖鑑：本站〈逛水族館小幫手〉（aquarium.html?book=JD_Tiddler），收錄全書 30 種海洋與淡水生物之 Wikimedia Commons 開放授權生態攝影。</li><li>延伸觀影：MyVideo《小魚兒夢游記》（Tiddler，https://www.myvideo.net.tw/details/0/421777/）。</li></ul>
       </section>
     </main>
 
@@ -1587,7 +1711,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・把繪本變成好吸收的知識餐盤</span>
       </div>
-      <div>Last Updated: 2026-12-28 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
+      <div>Last Updated: 2026-12-29 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>

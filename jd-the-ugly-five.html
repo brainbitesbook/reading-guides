@@ -38,7 +38,7 @@
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "dateModified": "2026-12-28",
+  "dateModified": "2026-12-29",
   "learningResourceType": "Reading Guide",
   "educationalUse": "Parent-child shared reading & classroom teaching",
   "author": {
@@ -1184,6 +1184,128 @@
       margin-bottom: 5px;
     }
 
+    .attractions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .attraction-card {
+      background: #FFFFFF;
+      border: 1px solid #D9E5DF;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 8px rgba(27, 58, 75, 0.06);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .attraction-photo-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #EEF3F0;
+    }
+    .attraction-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .attraction-photo-credit {
+      padding: 4px 10px;
+      font-size: 11px;
+      color: var(--color-muted);
+      background: #F6F9F7;
+      border-bottom: 1px solid #E6EEE9;
+      line-height: 1.35;
+    }
+    .attraction-body {
+      padding: 14px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 6px;
+    }
+    .attraction-badge {
+      align-self: flex-start;
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #E4F2EC;
+      color: #165B43;
+      border: 1px solid #B7D9C9;
+    }
+    .attraction-title {
+      margin: 2px 0 0;
+      font-size: 16px;
+      line-height: 1.35;
+      color: var(--brand-navy);
+    }
+    .attraction-en {
+      font-family: var(--font-en);
+      font-size: 12.5px;
+      color: var(--color-muted);
+      margin-top: -2px;
+    }
+    .attraction-desc {
+      margin: 4px 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--color-text);
+    }
+    .attraction-meta,
+    .attraction-tip {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #4A5560;
+      background: #F9FBF9;
+      border-left: 3px solid var(--color-science);
+      padding: 5px 8px;
+      border-radius: 0 6px 6px 0;
+    }
+    .attraction-actions {
+      margin-top: auto;
+      padding-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .attraction-map-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: var(--color-science);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 7px;
+      transition: opacity 0.15s;
+    }
+    .attraction-map-btn:hover { opacity: 0.9; }
+    .attraction-off-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      background: #FFFFFF;
+      color: var(--color-lang);
+      border: 1px solid #C8D7E4;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 7px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .attraction-off-btn:hover {
+      background: var(--color-lang);
+      color: #FFFFFF;
+      border-color: var(--color-lang);
+    }
+
     .refs-list {
       font-size: 13.5px;
       color: var(--color-muted);
@@ -1425,6 +1547,7 @@
       body.print-only-printables #summary-vocab,
       body.print-only-printables #summary-reflection,
       body.print-only-printables #summary-games,
+      body.print-only-printables #summary-attractions,
       body.print-only-printables .refs-section,
       body.print-only-printables .site-footer {
         display: none !important;
@@ -1518,7 +1641,7 @@
         <div class="hero-info">
           <div class="hero-top-row">
             <div class="hero-eyebrow">BRAINBITES PANTRY｜繪本共讀備料單</div>
-            <div class="hero-update-pill">Last Updated: 2026-12-28</div>
+            <div class="hero-update-pill">Last Updated: 2026-12-29</div>
           </div>
           <h1>The Ugly Five 醜醜動物團</h1>
           <p class="hero-meta">作者：Julia Donaldson（朱麗亞・唐娜森）｜繪者：Axel Scheffler（阿克塞爾・薛弗勒）</p>
@@ -1564,6 +1687,7 @@
       
       
       
+      
 
       <section class="summary-section refs-section">
         <h2>資料來源</h2>
@@ -1587,7 +1711,7 @@
         <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram @brainbites.book" title="前往 Instagram @brainbites.book"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
         <span>｜腦袋嚼嚼・把繪本變成好吸收的知識餐盤</span>
       </div>
-      <div>Last Updated: 2026-12-28 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
+      <div>Last Updated: 2026-12-29 ｜ 支援手機分頁瀏覽與 A4 分頁列印</div>
       <div class="footer-cc">
         免費共讀與教學資源｜<a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a>（歡迎非商業分享，請保留出處）（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" rel="license noopener noreferrer" target="_blank">CC BY-NC</a>）
       </div>
