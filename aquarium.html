@@ -1586,7 +1586,7 @@
 
     <footer class="site-footer">
       <a class="brand-link" href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer"><img src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
-      <div>你的逛展打勾紀錄僅存於本機瀏覽器，不回傳任何個人資料｜<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>｜更新：2026-12-30</div>
+      <div>你的逛展打勾紀錄僅存於本機瀏覽器，不回傳任何個人資料｜<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>｜更新：2026-12-31</div>
       <div style="font-size:12px; opacity:0.8;">本網站使用 Google Analytics 匿名瀏覽統計，以協助改善內容。</div>
     </footer>
   </div>
@@ -2265,6 +2265,27 @@
       }
     } catch (e) {}
     renderCatalog();
+    try {
+      var _spParams = new URLSearchParams(window.location.search);
+      var qSpecies = _spParams.get('species') || (window.location.hash && window.location.hash.indexOf('#sp-card-') === 0 ? window.location.hash.slice(9) : '');
+      if (qSpecies) {
+        var safeSp = String(qSpecies).replace(/[^a-zA-Z0-9_-]/g, '');
+        var targetEl = document.getElementById('sp-card-' + safeSp);
+        if (!targetEl && currentBook !== 'ALL') {
+          setBook('ALL');
+          renderCatalog();
+          targetEl = document.getElementById('sp-card-' + safeSp);
+        }
+        if (targetEl) {
+          targetEl.classList.remove('flash-target');
+          void targetEl.offsetWidth;
+          targetEl.classList.add('flash-target');
+          setTimeout(function() {
+            try { targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
+          }, 80);
+        }
+      }
+    } catch (e) {}
   </script>
 </body>
 </html>
