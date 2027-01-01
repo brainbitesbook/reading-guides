@@ -73,6 +73,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://brainbitesbook.github.io/reading-guides/yoga-adventure.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://brainbitesbook.github.io/reading-guides/amazing-machines.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -135,12 +141,6 @@
   <url>
     <loc>https://brainbitesbook.github.io/reading-guides/thunder-cake.html</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://brainbitesbook.github.io/reading-guides/yoga-adventure.html</loc>
-    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

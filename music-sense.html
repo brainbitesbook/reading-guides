@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Sounds Do You Love?｜聊聊音樂和繪本 | brainbites.book</title>
+  <meta name="description" content="《What Sounds Do You Love?》聊聊音樂和繪本：兒童音樂鑑賞力與音感發展的分齡材料規劃、實作對照表與發展科學參考資料。">
+  <meta property="og:title" content="《What Sounds Do You Love?》聊聊音樂和繪本">
+  <meta property="og:description" content="兒童音樂鑑賞力與音感發展的分齡材料規劃、實作對照與科學文獻整理（專業名詞中英對照）。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://brainbitesbook.github.io/reading-guides/music-sense.html">
+  <link rel="icon" type="image/png" href="./assets/brand/apple_touch_icon.png">
+  <link rel="apple-touch-icon" href="./assets/brand/apple_touch_icon.png">
+  <link rel="stylesheet" href="./assets/brand/site_nav.css">
+  <style>
+    :root {
+      --navy: #142F56;
+      --forest: #1B4D3E;
+      --brick: #8C2D19;
+      --amber: #B45309;
+      --body: #1A1A1A;
+      --muted: #475569;
+      --paper: #FFFDF8;
+      --cream: #F6F1E6;
+      --cream-deep: #ECE5D5;
+      --box-blue: #EEF3F8;
+      --box-green: #EDF5F0;
+      --box-amber: #FDF6E7;
+      --box-red: #FDF2F2;
+      --grid: #CBD5E1;
+      --row-alt: #F8FAFC;
+      --line: #E2DACB;
+      --radius: 14px;
+      --radius-sm: 10px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--cream);
+      color: var(--body);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-shell {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    .top-brand-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 15px;
+    }
+    .brand-logo { height: 28px; width: auto; display: block; }
+    .special-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FFF3DB;
+      color: #8A4B08;
+      border: 1px solid #E9C788;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 26px 26px 24px;
+      box-shadow: 0 6px 22px rgba(20, 47, 86, 0.06);
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      margin-bottom: 18px;
+    }
+    .hero-text { flex: 1; min-width: 0; }
+    .hero-eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--forest);
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+    }
+    .hero-card h1 {
+      margin: 0 0 8px;
+      font-size: clamp(23px, 4vw, 30px);
+      line-height: 1.3;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .hero-book-ref {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 12px;
+      font-style: italic;
+    }
+    .hero-lead {
+      margin: 0 0 14px;
+      font-size: 15.8px;
+      color: var(--body);
+    }
+    .hero-note {
+      display: block;
+      background: var(--box-green);
+      border-left: 3.5px solid var(--forest);
+      padding: 9px 14px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14px;
+      color: #1F3E32;
+      margin: 0;
+    }
+    .hero-cover-wrap {
+      display: none;
+      width: 146px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 18px rgba(20, 47, 86, 0.14);
+      background: #fff;
+    }
+    .hero-cover-wrap.is-loaded { display: block; }
+    .hero-cover-img { width: 100%; height: auto; display: block; }
+
+    .mode-switcher-wrap {
+      position: sticky;
+      top: 58px;
+      z-index: 40;
+      margin: 0 0 22px;
+      padding: 6px;
+      background: rgba(255, 253, 248, 0.96);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 4px 16px rgba(20, 47, 86, 0.08);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .mode-tab {
+      appearance: none;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 12px;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.3;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      text-align: center;
+    }
+    .mode-tab:hover { background: var(--cream); color: var(--navy); }
+    .mode-tab.is-active {
+      background: var(--navy);
+      color: #FFFDF8;
+      box-shadow: 0 3px 10px rgba(20, 47, 86, 0.22);
+    }
+    .mode-tab small {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.is-active { display: block; }
+
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 24px 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 3px 14px rgba(20, 47, 86, 0.04);
+    }
+    .card-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--forest);
+      background: var(--box-green);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .card-kicker.amber { color: #8A4B08; background: var(--box-amber); }
+    .card-kicker.blue { color: var(--navy); background: var(--box-blue); }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: clamp(20px, 3.2vw, 24px);
+      line-height: 1.32;
+      color: var(--navy);
+    }
+    .card p { margin: 0 0 12px; }
+    .card ul, .card ol { margin: 0 0 12px; padding-left: 20px; }
+    .card li { margin-bottom: 7px; }
+
+    .term { font-weight: inherit; color: inherit; }
+    .en-sub { font-size: 0.92em; color: var(--muted); font-weight: 400; }
+    .speak-word {
+      appearance: none;
+      -webkit-appearance: none;
+      background: transparent;
+      border: none;
+      border-bottom: 1.5px dashed rgba(20, 47, 86, 0.35);
+      padding: 0 2px 1px;
+      margin: 0;
+      font: inherit;
+      color: var(--navy);
+      cursor: pointer;
+      display: inline;
+      text-align: left;
+      border-radius: 3px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: rgba(44, 71, 94, 0.14);
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .speak-word.speak-vocab {
+      font-weight: 500;
+      color: var(--navy);
+    }
+    .speak-word:hover,
+    .speak-word:focus-visible {
+      background: var(--box-blue);
+      border-bottom-style: solid;
+      border-bottom-color: var(--navy);
+      outline: none;
+    }
+    .speak-word.is-speaking {
+      background: var(--box-amber);
+      border-bottom-style: solid;
+      border-bottom-color: var(--amber);
+      color: #8C2D19;
+    }
+    @media print {
+      .speak-word { border-bottom: none; padding: 0; }
+    }
+    .age-section-title {
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--line);
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .age-panel.is-active + .age-panel.is-active {
+      margin-top: 22px;
+    }
+
+    .callout {
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      margin: 14px 0;
+      font-size: 14.8px;
+    }
+    .callout.green { background: var(--box-green); border-left: 4px solid var(--forest); }
+    .callout.blue { background: var(--box-blue); border-left: 4px solid var(--navy); }
+    .callout strong.callout-title {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--navy);
+      font-size: 15.2px;
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--grid);
+      border-radius: var(--radius-sm);
+      margin: 12px 0 8px;
+      background: #fff;
+    }
+    table.guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+    table.guide-table th {
+      background: var(--navy);
+      color: #FFFDF8;
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 700;
+      font-size: 13.8px;
+      vertical-align: top;
+    }
+    table.guide-table td {
+      padding: 11px 12px;
+      border-top: 1px solid var(--grid);
+      vertical-align: top;
+    }
+    table.guide-table tbody tr:nth-child(even) { background: var(--row-alt); }
+    .age-badge {
+      display: inline-block;
+      background: var(--box-blue);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 13px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      margin-bottom: 4px;
+    }
+    .cell-list { margin: 0; padding-left: 17px; }
+    .cell-list li { margin-bottom: 6px; }
+    .cell-list li:last-child { margin-bottom: 0; }
+
+    .age-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; }
+    .age-tab-btn {
+      appearance: none;
+      border: 1.5px solid var(--line);
+      background: var(--cream);
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .age-tab-btn:hover { border-color: var(--forest); background: var(--box-green); }
+    .age-tab-btn.is-active {
+      background: var(--forest);
+      color: #FFFDF8;
+      border-color: var(--forest);
+      box-shadow: 0 3px 8px rgba(27, 77, 62, 0.22);
+    }
+    .age-panel { display: none; }
+    .age-panel.is-active { display: block; }
+
+    .repertoire-group {
+      background: #FCF9F2;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .repertoire-group h4 {
+      margin: 0 0 8px;
+      font-size: 15.5px;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .repertoire-group ul { margin: 0; padding-left: 19px; font-size: 14.8px; }
+    .repertoire-group li { margin-bottom: 7px; }
+
+    .media-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 8px; }
+    .media-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #FFFDF8;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+    .media-pill.secondary {
+      background: var(--paper);
+      color: var(--navy);
+      border: 1.5px solid var(--navy);
+    }
+    .backup-kw {
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--cream);
+      border-radius: 8px;
+      padding: 6px 10px;
+      display: inline-block;
+      margin-top: 4px;
+    }
+    .backup-kw code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      color: var(--navy);
+    }
+
+    .blocks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .block-card {
+      background: #FCF9F2;
+      border: 1px solid var(--line);
+      border-top: 3.5px solid var(--forest);
+      border-radius: var(--radius-sm);
+      padding: 14px 15px;
+    }
+    .block-num { font-size: 12px; font-weight: 800; color: var(--forest); margin-bottom: 4px; }
+    .block-card h4 { margin: 0 0 6px; font-size: 15.5px; color: var(--navy); line-height: 1.35; }
+    .block-card p { margin: 0; font-size: 14px; color: var(--body); line-height: 1.65; }
+
+    .note-list { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 10px; }
+    .note-list li {
+      background: var(--box-amber);
+      border-left: 4px solid var(--amber);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 11px 14px;
+      margin: 0;
+      font-size: 14.8px;
+    }
+    .note-list strong { color: #8A4B08; display: block; margin-bottom: 2px; }
+
+    .faq-item {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      margin-bottom: 10px;
+      background: #FCF9F2;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      appearance: none;
+      background: transparent;
+      border: none;
+      padding: 13px 16px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 15.2px;
+      font-weight: 800;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-q:hover { background: var(--cream); }
+    .faq-chevron { font-size: 13px; color: var(--muted); transition: transform 0.2s ease; flex-shrink: 0; }
+    .faq-item.is-open .faq-chevron { transform: rotate(180deg); }
+    .faq-a {
+      display: none;
+      padding: 0 16px 15px;
+      font-size: 14.8px;
+      border-top: 1px dashed var(--line);
+      background: var(--paper);
+    }
+    .faq-item.is-open .faq-a { display: block; padding-top: 12px; }
+
+    a.yt-link {
+      color: var(--navy);
+      text-decoration: underline;
+      text-decoration-color: rgba(20, 47, 86, 0.35);
+      text-underline-offset: 2px;
+      font-weight: 600;
+    }
+    a.yt-link:hover {
+      color: var(--forest);
+      text-decoration-color: var(--forest);
+    }
+    .yt-src-tag {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--cream);
+      border-radius: 999px;
+      padding: 1px 8px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+    .yt-dir-group {
+      margin-bottom: 14px;
+    }
+    .yt-dir-group h3 {
+      margin: 0 0 8px;
+      font-size: 15.5px;
+      color: var(--forest);
+      border-bottom: 1px dashed var(--line);
+      padding-bottom: 4px;
+    }
+    .yt-dir-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14.5px;
+    }
+    .yt-dir-list li {
+      margin-bottom: 6px;
+    }
+
+    .page-footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.7;
+    }
+    .page-footer a { color: var(--navy); text-decoration: underline; }
+
+    @media (max-width: 640px) {
+      .hero-card { flex-direction: column; padding: 20px 18px; }
+      .hero-cover-wrap { width: 120px; }
+      .card { padding: 18px 16px; }
+      .mode-tab { font-size: 13.8px; padding: 9px 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="bb-site-nav no-print" id="bb-site-nav" role="banner">
+    <nav class="bb-site-nav-inner has-jump" aria-label="全站主導覽">
+      <a class="bb-nav-btn bb-nav-home" href="./index.html">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><img class="bb-nav-badge" src="./assets/brand/badge_round_navy.png" alt=""></span>
+        <span class="bb-nav-label">首頁</span>
+      </a>
+      <button type="button" class="bb-nav-btn bb-nav-jump-btn" data-bb-jump-btn aria-expanded="false" aria-controls="bb-nav-jump-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="14" y2="12"></line><line x1="4" y1="18" x2="14" y2="18"></line><polyline points="17 14 20 17 17 20"></polyline></svg></span>
+        <span class="bb-nav-label">章節跳轉</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-top-btn" data-bb-top>
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg></span>
+        <span class="bb-nav-label">回頂端</span>
+      </button>
+      <button type="button" class="bb-nav-btn bb-nav-more-btn" data-bb-more-btn aria-expanded="false" aria-controls="bb-nav-more-panel">
+        <span class="bb-nav-icon-wrap" aria-hidden="true"><svg class="bb-nav-svg" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></span>
+        <span class="bb-nav-label">更多</span>
+      </button>
+    </nav>
+    <div class="bb-nav-panel" id="bb-nav-jump-panel" role="region" aria-label="本頁章節跳轉">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>本頁章節跳轉</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <div class="bb-nav-jump-list">
+          <a class="bb-nav-jump-pill" href="#top-overview">總覽</a>
+          <a class="bb-nav-jump-pill" href="#practice-table">分齡實作對照表</a>
+          <a class="bb-nav-jump-pill" href="#repertoire-lookup">推薦音樂</a>
+          <a class="bb-nav-jump-pill" href="#doremi-box">《真善美》Do-Re-Mi</a>
+          <a class="bb-nav-jump-pill" href="#notes-list">日常注意事項</a>
+          <a class="bb-nav-jump-pill" href="#why-blocks">科學根據：五個聽覺面向</a>
+          <a class="bb-nav-jump-pill" href="#why-stages">科學根據：神經發展分期</a>
+          <a class="bb-nav-jump-pill" href="#why-appreciation">科學根據：鑑賞力分齡參數</a>
+          <a class="bb-nav-jump-pill" href="#why-faq">常見問題</a>
+          <a class="bb-nav-jump-pill" href="#why-refs">參考文獻</a>
+          <a class="bb-nav-jump-pill" href="#youtube-directory">官方 YouTube 曲目總表</a>
+        </div>
+      </div>
+    </div>
+    <div class="bb-nav-panel" id="bb-nav-more-panel" role="region" aria-label="更多頁面選單">
+      <div class="bb-nav-panel-inner">
+        <div class="bb-nav-panel-head">
+          <span>快速前往</span>
+          <button type="button" class="bb-nav-panel-close" data-bb-panel-close>收合</button>
+        </div>
+        <ul class="bb-nav-menu-list">
+          <li><a class="bb-nav-menu-link" href="./ladder.html#footprint"><span>共讀日常與足跡（打卡）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./ladder.html"><span>聽讀分階備料箱</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./guide.html"><span>分階說明與日常做法</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./phonics.html"><span>Phonics 拼讀索引</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./games.html"><span>親子小遊戲</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./vocab.html"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./outing.html"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./number-sense.html"><span>聊聊數感和繪本（小兔子數一數）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link is-current" href="./music-sense.html" aria-current="page"><span>聊聊音樂和繪本（你喜歡什麼聲音）</span><span class="bb-nav-menu-arrow" aria-hidden="true">目前頁面</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="bb-nav-backdrop no-print" id="bb-nav-backdrop" aria-hidden="true"></div>
+  <script src="./assets/brand/site_nav.js" defer></script>
+  <main class="page-shell">
+    <div class="top-brand-bar">
+      <a class="brand-link" href="./index.html"><img class="brand-logo" src="./assets/brand/logo_horiz_amber.png" alt="brainbites.book"></a>
+      <span class="special-pill">聊聊音樂和繪本</span>
+    </div>
+
+    <header class="hero-card" id="top-overview">
+      <div class="hero-text">
+        <div class="hero-eyebrow">Gülşah Yemen · Illustrated by Çağrı Odabaşı · 音樂與繪本整理</div>
+        <h1>《What Sounds Do You Love?》</h1>
+        <p class="hero-book-ref" style="font-style:normal;color:#1B4D3E;font-weight:700;font-size:17px;">聊聊音樂和繪本</p>
+        <p class="hero-lead">
+          讀繪本的時候忽然有一個問題，小孩的<span class="term">音感</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Musical Sense" data-lang="en-US" title="點擊發音：Musical Sense">Musical Sense</button>）</span>和<span class="term">音樂鑑賞力</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Music Appreciation" data-lang="en-US" title="點擊發音：Music Appreciation">Music Appreciation</button>）</span>到底是怎麼發展的呀？在這邊分享找到的一些資料。
+        </p>
+        <p class="hero-note">
+          本頁分為兩個分頁：<strong>【實作】</strong>整理日常做法與推薦音樂；<strong>【理論】</strong>整理聽覺發展研究與常見疑問。所有英文名詞與曲名均可點擊發音。
+        </p>
+      </div>
+      <div class="hero-cover-wrap" data-isbns="9782898022548" aria-hidden="true">
+        <img class="hero-cover-img" alt="What Sounds Do You Love? 原版封面" loading="lazy">
+      </div>
+    </header>
+
+    <div class="mode-switcher-wrap" role="tablist" aria-label="分頁切換">
+      <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" aria-controls="panel-how" id="tab-how" data-main-tab="how">
+        實作
+        <small>分齡實作對照 · 推薦音樂 · 日常注意事項</small>
+      </button>
+      <button type="button" class="mode-tab" role="tab" aria-selected="false" aria-controls="panel-why" id="tab-why" data-main-tab="why">
+        理論
+        <small>五個聽覺面向 · 神經發展分期 · FAQ 與文獻</small>
+      </button>
+    </div>
+
+    <!-- TAB 1: PRACTICAL LOOKUP -->
+    <section id="panel-how" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-how">
+
+      <article class="card" id="practice-table">
+        <span class="card-kicker">實作對照</span>
+        <h2>分齡「鑑賞力實作 × 音感實作」對照表</h2>
+        <p>以下實作項目均不需樂理知識或音準判定，可直接搭配日常繪本與音樂播放進行：</p>
+        <div class="table-scroll">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th style="width: 14%;">年齡段</th>
+                <th style="width: 43%;">鑑賞力實作（感受、敘事、情緒出口）</th>
+                <th style="width: 43%;">音感實作（節奏、音高、音色互動）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="age-badge">0–1 歲</span><br><span class="en-sub">嬰兒期</span></td>
+                <td><ul class="cell-list"><li>在睡前、洗澡、換尿布等固定時段播放不同氣氛的音樂，建立日常情緒轉換連結。</li><li>可用聽多種語言與曲風，累積豐富的語言與節奏樣本。</li></ul></td>
+                <td><ul class="cell-list"><li><strong>身體律動：</strong>懷抱時隨音樂輕搖或輕拍背部，透過身體傳遞<span class="term">穩定拍</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Steady Beat" data-lang="en-US" title="點擊發音：Steady Beat">Steady Beat</button>）</span>。</li><li><strong>人聲哼唱：</strong>直接以自然人聲哼唱，作為最早期的發聲示範。</li></ul></td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">2–4 歲</span><br><span class="en-sub">幼兒期</span></td>
+                <td><ul class="cell-list"><li><strong>繪本與有聲書觸發：</strong>可用和音樂有關的繪本例如《What Sounds Do You Love?》、<a class="yt-link" href="https://www.youtube.com/watch?v=gxvyaapBcq4" target="_blank" rel="noopener noreferrer">《魔笛》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Magic Flute" data-lang="en-US" title="點擊發音：The Magic Flute">The Magic Flute</button></em>）、<em><button type="button" class="speak-word speak-vocab" data-speak="The Story Orchestra" data-lang="en-US" title="點擊發音：The Story Orchestra">The Story Orchestra</button></em>；每週挑選 1–2 首曲目改播真實管弦樂錄音。</li><li><strong>情緒與畫面連結：</strong>播放<a class="yt-link" href="https://www.youtube.com/watch?v=6NgWa2CnoZk" target="_blank" rel="noopener noreferrer">《動物狂歡節》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Carnival of the Animals" data-lang="en-US" title="點擊發音：The Carnival of the Animals">The Carnival of the Animals</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=0FP9N2SbWn4" target="_blank" rel="noopener noreferrer">《四季》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Four Seasons" data-lang="en-US" title="點擊發音：The Four Seasons">The Four Seasons</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">《在山魔王的宮殿裡》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="In the Hall of the Mountain King" data-lang="en-US" title="點擊發音：In the Hall of the Mountain King">In the Hall of the Mountain King</button></em>），討論音樂帶來的氣氛（開心、緊張、偷偷摸摸）。</li><li><strong>《真善美》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Sound of Music" data-lang="en-US" title="點擊發音：The Sound of Music">The Sound of Music</button></em>）<a class="yt-link" href="https://www.youtube.com/watch?v=ENOqIAWcjJg" target="_blank" rel="noopener noreferrer">〈Do-Re-Mi〉</a>：</strong>如果不介意給孩子一點螢幕時間，可以觀看瑪莉亞帶孩子跑跳與爬階梯的經典片段，感受<span class="term">音樂劇</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Musical" data-lang="en-US" title="點擊發音：Musical">Musical</button>）</span>的節奏與氣氛。</li></ul></td>
+                <td><ul class="cell-list"><li><strong>身體演繹對比：</strong>播放<a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">《在山魔王的宮殿裡》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="In the Hall of the Mountain King" data-lang="en-US" title="點擊發音：In the Hall of the Mountain King">In the Hall of the Mountain King</button></em>）從踮腳尖走到小跑步；高音舉手、低音蹲下，練習<span class="term">音高輪廓</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Pitch Contour" data-lang="en-US" title="點擊發音：Pitch Contour">Pitch Contour</button>）</span>與強弱快慢。</li><li><strong>句尾留白接唱：</strong>唱熟悉的兒歌或有聲書時，最後一字留白讓孩子接唱，練習<span class="term">回家感</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Resting Tone" data-lang="en-US" title="點擊發音：Resting Tone">Resting Tone</button>）</span>與<span class="term">主動發聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Production" data-lang="en-US" title="點擊發音：Production">Production</button>）</span>。</li><li><strong>小鋼琴爬樓梯：</strong>依序按白鍵 <code>1 2 3 4 5 6 7</code> 上行感受音高變化。若家長有在琴鍵上貼音名或數字貼紙幫助初學，平常也可以偶爾玩「不看貼紙，直接找出兩顆一組的黑鍵，再找它左邊的白鍵（C／Do）」，讓孩子靠黑白鍵的排列記住位置，避免只依賴貼紙。</li></ul></td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">5–6 歲</span><br><span class="en-sub">大班～小一</span></td>
+                <td><ul class="cell-list"><li><strong>完整敘事與動畫：</strong>解鎖《幻想曲 2000》（<em><button type="button" class="speak-word speak-vocab" data-speak="Fantasia 2000" data-lang="en-US" title="點擊發音：Fantasia 2000">Fantasia 2000</button></em>，特別是<a class="yt-link" href="https://www.youtube.com/watch?v=zAZo8pdG8ds" target="_blank" rel="noopener noreferrer">《藍色狂想曲》</a><em><button type="button" class="speak-word speak-vocab" data-speak="Rhapsody in Blue" data-lang="en-US" title="點擊發音：Rhapsody in Blue">Rhapsody in Blue</button></em>）、《湯姆貓與傑利鼠》古典集數（<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer"><em>The Cat Concerto</em></a>、<a class="yt-link" href="https://www.youtube.com/watch?v=hx76uPpiaOk" target="_blank" rel="noopener noreferrer"><em>Johann Mouse</em></a>、<a class="yt-link" href="https://www.youtube.com/watch?v=07vhWgZg89w" target="_blank" rel="noopener noreferrer"><em>Tom and Jerry in the Hollywood Bowl</em></a>）、<a class="yt-link" href="https://www.youtube.com/watch?v=o36k8upu3Ks" target="_blank" rel="noopener noreferrer">《聖誕夜驚魂》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Nightmare Before Christmas" data-lang="en-US" title="點擊發音：The Nightmare Before Christmas">The Nightmare Before Christmas</button></em>，視耐受度）、<a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">《彼得與狼》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Peter and the Wolf" data-lang="en-US" title="點擊發音：Peter and the Wolf">Peter and the Wolf</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=KAIjlRl5Al4" target="_blank" rel="noopener noreferrer">《孩子與魔法》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="L&#x27;Enfant et les sortilèges" data-lang="fr-FR" title="點擊發音（法語）：L&#x27;Enfant et les sortilèges">L&#x27;Enfant et les sortilèges</button></em>）。</li><li><strong>曲風辨識：</strong>播放雷鬼、爵士、搖滾、民謠時，討論不同曲風的場景聯想與節奏特徵。</li></ul></td>
+                <td><ul class="cell-list"><li><strong>辨認樂器角色：</strong>聽<a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">《彼得與狼》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Peter and the Wolf" data-lang="en-US" title="點擊發音：Peter and the Wolf">Peter and the Wolf</button></em>）或<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer">《湯姆貓與傑利鼠》</a>，指出對應角色與音效，練習<span class="term">音色</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Timbre" data-lang="en-US" title="點擊發音：Timbre">Timbre</button>）</span>辨識。</li><li><strong>音樂暫停遊戲（<button type="button" class="speak-word speak-vocab" data-speak="Freeze Dance" data-lang="en-US" title="點擊發音：Freeze Dance">Freeze Dance</button>）：</strong>播放不同速度的歌曲自由移動，暫停即定格，練習<span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>。</li><li><strong>找重拍：</strong>在節奏鮮明的流行歌中一起點頭或拍腿找重拍位置。</li></ul></td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">7–9 歲</span><br><span class="en-sub">國小低～中</span></td>
+                <td><ul class="cell-list"><li><strong>脫離旁白的聯想：</strong>純聽<a class="yt-link" href="https://www.youtube.com/watch?v=EPW7bd8aEwk" target="_blank" rel="noopener noreferrer">《莫爾道河》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Moldau" data-lang="en-US" title="點擊發音：The Moldau">The Moldau</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=gexw3NUTVxk" target="_blank" rel="noopener noreferrer">《展覽會之畫》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Pictures at an Exhibition" data-lang="en-US" title="點擊發音：Pictures at an Exhibition">Pictures at an Exhibition</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=An6Sac7g5Ow" target="_blank" rel="noopener noreferrer">《青少年管弦樂入門》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Young Person&#x27;s Guide to the Orchestra" data-lang="en-US" title="點擊發音：The Young Person&#x27;s Guide to the Orchestra">The Young Person&#x27;s Guide to the Orchestra</button></em>），描述腦中浮現的畫面。</li><li><strong>複雜與悲劇情緒：</strong>觀賞<a class="yt-link" href="https://www.youtube.com/watch?v=0GsajWIF3ws" target="_blank" rel="noopener noreferrer">《天鵝湖》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Swan Lake" data-lang="en-US" title="點擊發音：Swan Lake">Swan Lake</button></em>）完整版、<a class="yt-link" href="https://www.youtube.com/watch?v=FHJVO3IpKus" target="_blank" rel="noopener noreferrer">《荒山之夜》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Night on Bald Mountain" data-lang="en-US" title="點擊發音：Night on Bald Mountain">Night on Bald Mountain</button></em>），討論悲傷、緊張等多元情緒在音樂中的表現。</li></ul></td>
+                <td><ul class="cell-list"><li><strong>情緒轉折辨識：</strong>不報曲名播放陌生段落，猜測氣氛與開始變緊張的時間點，體會<span class="term">隱含和聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implied Harmony" data-lang="en-US" title="點擊發音：Implied Harmony">Implied Harmony</button>）</span>與大小調色彩。</li><li><strong>追蹤主題變奏：</strong>在〈漫步〉或變奏曲中辨認重複出現的旋律如何改變速度與樂器。</li><li><strong>單一聲部聆聽：</strong>在流行歌中挑 30 秒不聽主唱，專注聽鼓點或低音，練習<span class="term">音樂層次</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Texture" data-lang="en-US" title="點擊發音：Texture">Texture</button>）</span>。</li></ul></td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">10 歲以上</span><br><span class="en-sub">國小高～</span></td>
+                <td><ul class="cell-list"><li><strong>進入<span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>：</strong>欣賞不帶故事旁白的純器樂結構，如<a class="yt-link" href="https://www.youtube.com/watch?v=9aDEq3u5huA" target="_blank" rel="noopener noreferrer">貝多芬《命運》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Symphony No. 5" data-lang="en-US" title="點擊發音：Symphony No. 5">Symphony No. 5</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=N6sUlZa-IrU" target="_blank" rel="noopener noreferrer">巴哈《賦格的藝術》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Art of Fugue" data-lang="en-US" title="點擊發音：The Art of Fugue">The Art of Fugue</button></em>）。</li><li><strong>情緒歌單與跨界對照：</strong>分類整理不同心情想聽的歌曲作為情緒出口，也可將 Danny Elfman、John Williams、Hans Zimmer 等電影配樂對照古典交響曲。</li></ul></td>
+                <td><ul class="cell-list"><li><strong>配樂消音實驗：</strong>電影片段先靜音觀看再配樂觀看，觀察和聲與配器對情緒的影響。</li><li><strong>結構觀察：</strong>討論流行歌的主歌、副歌、過門與留白，認識<span class="term">曲式結構</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Musical Form" data-lang="en-US" title="點擊發音：Musical Form">Musical Form</button>）</span>。</li></ul></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout blue" style="margin-top: 16px;">
+          <strong class="callout-title">名詞簡介：標題音樂與絕對音樂</strong>
+          <ul class="cell-list" style="margin-top: 6px;">
+            <li><strong><span class="term">標題音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Program Music" data-lang="en-US" title="點擊發音：Program Music">Program Music</button>）</span>：</strong>帶有明確「故事、畫面或描繪對象」（如動物、季節、河流、童話）的純音樂，作曲家透過樂器音色與旋律描繪場景（如《動物狂歡節》、《四季》、《莫爾道河》），對幼兒來說較容易抓到聆聽線索。</li>
+            <li><strong><span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>：</strong>不以具體故事或畫面為目的，純粹欣賞旋律發展、曲式結構與樂器對話（如貝多芬《命運》、巴哈《賦格的藝術》），通常適合聽覺與抽象理解較成熟的 10 歲以上階段。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card" id="repertoire-lookup">
+        <span class="card-kicker amber">分齡推薦</span>
+        <h2>推薦音樂</h2>
+
+        <div class="age-tabs" role="tablist" aria-label="推薦音樂年齡篩選">
+          <button type="button" class="age-tab-btn is-active" data-age-tab="all">全部</button>
+          <button type="button" class="age-tab-btn" data-age-tab="age-3-4">3–4 歲</button>
+          <button type="button" class="age-tab-btn" data-age-tab="age-5-6">5–6 歲</button>
+          <button type="button" class="age-tab-btn" data-age-tab="age-7-9">7–9 歲</button>
+          <button type="button" class="age-tab-btn" data-age-tab="age-10">10 歲以上</button>
+        </div>
+
+        <div class="age-panel is-active" id="age-3-4">
+          <h3 class="age-section-title"><span class="age-badge">3–4 歲</span>對比與日常多聽</h3>
+          <div class="repertoire-group" id="doremi-box">
+            <ul>
+              <li><strong>《真善美》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Sound of Music" data-lang="en-US" title="點擊發音：The Sound of Music">The Sound of Music</button></em>）〈Do-Re-Mi〉</strong>：調性差異提醒——1965 電影原聲帶為降 B 大調（<button type="button" class="speak-word speak-vocab" data-speak="B-flat Major" data-lang="en-US" title="點擊發音：B-flat Major">B-flat Major</button>），與白鍵 <code>C D E</code> 相差一個<span class="term">全音</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Whole Step" data-lang="en-US" title="點擊發音：Whole Step">Whole Step</button>）</span>。看電影時純唱跳，若要搭配小鋼琴白鍵彈奏請使用下列 C 大調（<button type="button" class="speak-word speak-vocab" data-speak="C Major" data-lang="en-US" title="點擊發音：C Major">C Major</button>）版本：<a class="yt-link" href="https://www.youtube.com/watch?v=ENOqIAWcjJg" target="_blank" rel="noopener noreferrer">C 大調官方歌唱版（1959 百老匯 Mary Martin）</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=4Zti-rYa9mo" target="_blank" rel="noopener noreferrer">C 大調鋼琴伴奏＋歌詞版</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=qSH5Ta4DYTY" target="_blank" rel="noopener noreferrer">C 大調 48 BPM 超慢速白鍵示範</a>。</li>
+              <li><strong>《萬花嬉春》（<em><button type="button" class="speak-word speak-vocab" data-speak="Singin&#x27; in the Rain" data-lang="en-US" title="點擊發音：Singin&#x27; in the Rain">Singin&#x27; in the Rain</button></em>）</strong>：3–6 歲可先看 3–5 分鐘歌舞短片，感受踢踏舞的穩定拍與肢體喜劇——<a class="yt-link" href="https://www.youtube.com/watch?v=gAI6hhsDNxc" target="_blank" rel="noopener noreferrer">〈Singin' in the Rain〉</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=pyMU8O2B2Vs" target="_blank" rel="noopener noreferrer">〈Good Morning〉</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=TklrBmHo7Do" target="_blank" rel="noopener noreferrer">〈Make 'Em Laugh〉</a>（全片對話較多，適合 6–7 歲以上完整觀看）。</li>
+              <li><strong>《魔笛》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Magic Flute" data-lang="en-US" title="點擊發音：The Magic Flute">The Magic Flute</button></em>）</strong>：<a class="yt-link" href="https://www.youtube.com/watch?v=gxvyaapBcq4" target="_blank" rel="noopener noreferrer">BBC 30 分鐘動畫／歌劇精簡版</a>（威爾斯國家歌劇院演奏，非官方頻道、備援關鍵字見文末），或播皇家歌劇院官方單曲（<a class="yt-link" href="https://www.youtube.com/watch?v=YuBeBjqKSGQ" target="_blank" rel="noopener noreferrer">夜后詠嘆調</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=9Q0ZDZB-AnM" target="_blank" rel="noopener noreferrer">Pa-Pa-Pa 二重唱</a>）。</li>
+              <li><strong>《動物狂歡節》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Carnival of the Animals" data-lang="en-US" title="點擊發音：The Carnival of the Animals">The Carnival of the Animals</button></em>）</strong>：<a class="yt-link" href="https://www.youtube.com/watch?v=6NgWa2CnoZk" target="_blank" rel="noopener noreferrer">獅王進行曲</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=cQxru4dLRkc" target="_blank" rel="noopener noreferrer">天鵝</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=d3Vz258u3Ss" target="_blank" rel="noopener noreferrer">《幻想曲 2000》終曲官方原聲帶</a>（紅鶴玩溜溜球動畫片段請於 Disney+ 觀看），適合玩肢體模仿。</li>
+              <li><strong>《四季》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Four Seasons" data-lang="en-US" title="點擊發音：The Four Seasons">The Four Seasons</button></em>）</strong>：<a class="yt-link" href="https://www.youtube.com/watch?v=0FP9N2SbWn4" target="_blank" rel="noopener noreferrer">〈春〉</a>與<a class="yt-link" href="https://www.youtube.com/watch?v=lLM1Lk5YsaY" target="_blank" rel="noopener noreferrer">〈冬〉</a>，感受對比強烈的季節氣氛。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">《在山魔王的宮殿裡》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="In the Hall of the Mountain King" data-lang="en-US" title="點擊發音：In the Hall of the Mountain King">In the Hall of the Mountain King</button></em>）</strong>：不到 3 分鐘，練習「漸快、漸強」的聽覺教材。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=d3O-gIqJ0Tc" target="_blank" rel="noopener noreferrer">莫札特《小星星變奏曲》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Twelve Variations on &quot;Ah vous dirai-je, Maman&quot;" data-lang="en-US" title="點擊發音：Twelve Variations on &quot;Ah vous dirai-je, Maman&quot;">Twelve Variations on &quot;Ah vous dirai-je, Maman&quot;</button></em>）</strong>：用最熟悉的〈一閃一閃亮晶晶〉感受<span class="term">變奏</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Variation" data-lang="en-US" title="點擊發音：Variation">Variation</button>）</span>，從 3–4 歲可一路聽到國小。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=OAtFmLA1vK0" target="_blank" rel="noopener noreferrer">《大黃蜂的飛行》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Flight of the Bumblebee" data-lang="en-US" title="點擊發音：Flight of the Bumblebee">Flight of the Bumblebee</button></em>）</strong>：不到 2 分鐘，極速音階模仿蜜蜂亂飛，適合肢體模仿。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=2Kq2fV1kH-s" target="_blank" rel="noopener noreferrer">《拉德茨基進行曲》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Radetzky March" data-lang="en-US" title="點擊發音：Radetzky March">Radetzky March</button></em>）</strong>：維也納新年音樂會定番曲，跟著指揮指示拍手並控制大小聲，練習<span class="term">穩定拍</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Steady Beat" data-lang="en-US" title="點擊發音：Steady Beat">Steady Beat</button>）</span>與強弱對比。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=r3_7ud0rsbc" target="_blank" rel="noopener noreferrer">奧芬巴哈《地獄中的奧菲歐》康康舞</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Orpheus in the Underworld: Can-Can" data-lang="en-US" title="點擊發音：Orpheus in the Underworld: Can-Can">Orpheus in the Underworld: Can-Can</button></em>）</strong>：交響樂團純演奏版，節奏彈跳感強、速度明快，適合跑跳與快慢對比。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=40xhyXscddY" target="_blank" rel="noopener noreferrer">《魔法師的學徒》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Sorcerer&#x27;s Apprentice" data-lang="en-US" title="點擊發音：The Sorcerer&#x27;s Apprentice">The Sorcerer&#x27;s Apprentice</button></em>）</strong>：搭配《幻想曲》動畫片段（Disney+），或純聽音樂配繪本。</li>
+              <li><strong>《聖誕夜驚魂》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Nightmare Before Christmas" data-lang="en-US" title="點擊發音：The Nightmare Before Christmas">The Nightmare Before Christmas</button></em>）</strong>：此階段可先純聽單曲<a class="yt-link" href="https://www.youtube.com/watch?v=o36k8upu3Ks" target="_blank" rel="noopener noreferrer">〈What's This?〉</a>（DisneyMusicVEVO 官方動畫片段，純聽時可只播聲音），完整停格動畫電影留待 5–6 歲後再看。</li>
+              <li><strong>《胡桃鉗》（<a class="yt-link" href="https://www.youtube.com/watch?v=zV1qLYukTH8" target="_blank" rel="noopener noreferrer">糖梅仙子之舞</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=6ie0NBxmZxY" target="_blank" rel="noopener noreferrer">花之圓舞曲</a>）、<a class="yt-link" href="https://www.youtube.com/watch?v=ZuxQvjp8ZeY" target="_blank" rel="noopener noreferrer">《柯佩莉亞》圓舞曲</a>、《天鵝湖》（<a class="yt-link" href="https://www.youtube.com/watch?v=0GsajWIF3ws" target="_blank" rel="noopener noreferrer">四小天鵝舞</a>）</strong>：2–3 分鐘的單段舞碼切入。</li>
+              <li><strong>流行與多元曲風</strong>：照常播放各年代流行歌與雷鬼、民謠、輕快流行，在無壓力環境下吸收多元節奏。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="age-panel is-active" id="age-5-6">
+          <h3 class="age-section-title"><span class="age-badge">5–6 歲</span>音色與解鎖動畫</h3>
+          <div class="repertoire-group">
+            <ul>
+              <li><strong>《幻想曲 2000》（<em><button type="button" class="speak-word speak-vocab" data-speak="Fantasia 2000" data-lang="en-US" title="點擊發音：Fantasia 2000">Fantasia 2000</button></em>）＆《藍色狂想曲》（<em><button type="button" class="speak-word speak-vocab" data-speak="Rhapsody in Blue" data-lang="en-US" title="點擊發音：Rhapsody in Blue">Rhapsody in Blue</button></em>）</strong>：動畫全片請於 Disney+ 觀看（YouTube 無迪士尼官方完整動畫）；純聽可播<a class="yt-link" href="https://www.youtube.com/watch?v=zAZo8pdG8ds" target="_blank" rel="noopener noreferrer">《幻想曲 2000》官方原聲帶版</a>或<a class="yt-link" href="https://www.youtube.com/watch?v=VR8X26YpUbQ" target="_blank" rel="noopener noreferrer">交響樂團現場版</a>，感受古典管弦樂與爵士樂的融合。</li>
+              <li><strong>迪士尼／皮克斯經典動畫配樂</strong>：如《睡美人》（改編自柴可夫斯基芭蕾配樂）、《愛麗絲夢遊仙境》、《獅子王》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Lion King" data-lang="en-US" title="點擊發音：The Lion King">The Lion King</button></em>，<a class="yt-link" href="https://www.youtube.com/watch?v=GibiNy4d4gc" target="_blank" rel="noopener noreferrer">〈Circle of Life〉</a>官方動畫片段）、《可可夜總會》（墨西哥街頭樂隊）等，依音樂劇與世界音樂風格自由挑選。</li>
+              <li><strong>久石讓／宮崎駿配樂</strong>：如<a class="yt-link" href="https://www.youtube.com/watch?v=Dyf4Rd44Uxs" target="_blank" rel="noopener noreferrer">《龍貓》交響樂現場版</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="My Neighbor Totoro" data-lang="en-US" title="點擊發音：My Neighbor Totoro">My Neighbor Totoro</button></em>）、《神隱少女》、《天空之城》，旋律記憶點高，適合感受電影配樂如何用主題旋律說故事。</li>
+              <li><strong>《聖誕夜驚魂》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Nightmare Before Christmas" data-lang="en-US" title="點擊發音：The Nightmare Before Christmas">The Nightmare Before Christmas</button></em>）</strong>：視對怪物與反派（<button type="button" class="speak-word speak-vocab" data-speak="Oogie Boogie" data-lang="en-US" title="點擊發音：Oogie Boogie">Oogie Boogie</button>）的耐受度，於 Disney+ 觀看完整停格動畫電影，或先看 DisneyMusicVEVO 官方動畫片段：<a class="yt-link" href="https://www.youtube.com/watch?v=o36k8upu3Ks" target="_blank" rel="noopener noreferrer">〈What's This?〉</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=ZVuToMilP0A" target="_blank" rel="noopener noreferrer">〈This Is Halloween〉</a>。</li>
+              <li><strong>《貓》（<em><button type="button" class="speak-word speak-vocab" data-speak="Cats" data-lang="en-US" title="點擊發音：Cats">Cats</button></em>，建議 1998 官方舞台劇錄影版）</strong>：以不同貓角色串起多元曲風，可從明亮歡快的<a class="yt-link" href="https://www.youtube.com/watch?v=5GopStZ8_Xo" target="_blank" rel="noopener noreferrer">〈Skimbleshanks: The Railway Cat〉（火車貓）</a>與<a class="yt-link" href="https://www.youtube.com/watch?v=9Cou1WoNe0Y" target="_blank" rel="noopener noreferrer">〈Mr. Mistoffelees〉（魔術貓）</a>切入（較不建議 2019 年 CG 電影版）。</li>
+              <li><strong>《湯姆貓與傑利鼠》經典古典樂集數</strong>：<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer"><em>The Cat Concerto</em></a>（貓咪協奏曲，配李斯特《匈牙利狂想曲第二號》）、<a class="yt-link" href="https://www.youtube.com/watch?v=hx76uPpiaOk" target="_blank" rel="noopener noreferrer"><em>Johann Mouse</em></a>（音樂老鼠，配史特勞斯圓舞曲）、<a class="yt-link" href="https://www.youtube.com/watch?v=07vhWgZg89w" target="_blank" rel="noopener noreferrer"><em>Tom and Jerry in the Hollywood Bowl</em></a>（好萊塢露天劇場，配史特勞斯《蝙蝠》序曲），觀察<span class="term">米老鼠配樂法</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Mickey Mousing" data-lang="en-US" title="點擊發音：Mickey Mousing">Mickey Mousing</button>）</span>的對拍效果。</li>
+              <li><strong>《真善美》延伸曲目</strong>：<a class="yt-link" href="https://www.youtube.com/watch?v=AapdN2UFEbU" target="_blank" rel="noopener noreferrer">〈My Favorite Things〉</a>，感受<span class="term">三拍子</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Triple Meter" data-lang="en-US" title="點擊發音：Triple Meter">Triple Meter</button>）</span>圓舞曲感；<a class="yt-link" href="https://www.youtube.com/watch?v=TMt1qBrlIR8" target="_blank" rel="noopener noreferrer">〈The Lonely Goatherd〉</a>，偶戲與<span class="term">約德爾唱法</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Yodeling" data-lang="en-US" title="點擊發音：Yodeling">Yodeling</button>）</span>。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">《彼得與狼》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Peter and the Wolf" data-lang="en-US" title="點擊發音：Peter and the Wolf">Peter and the Wolf</button></em>）</strong>（另有<a class="yt-link" href="https://www.youtube.com/watch?v=AbkUVUaqZY8" target="_blank" rel="noopener noreferrer">Sting 旁白版</a>）：辨認 7 種角色與對應樂器音色，建立<span class="term">主導動機</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Leitmotif" data-lang="en-US" title="點擊發音：Leitmotif">Leitmotif</button>）</span>。</li>
+              <li><strong>《孩子與魔法》（<em><button type="button" class="speak-word speak-vocab" data-speak="L&#x27;Enfant et les sortilèges" data-lang="fr-FR" title="點擊發音（法語）：L&#x27;Enfant et les sortilèges">L&#x27;Enfant et les sortilèges</button></em>）</strong>：全長約 45 分鐘，適合作為第一部完整觀賞的歌劇（<a class="yt-link" href="https://www.youtube.com/watch?v=KAIjlRl5Al4" target="_blank" rel="noopener noreferrer">火之詠嘆調片段</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=JVqKaehFle4" target="_blank" rel="noopener noreferrer">柏林愛樂開場選段</a>）。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=S_ekCzIZQkM" target="_blank" rel="noopener noreferrer">《糖果屋》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Hänsel und Gretel" data-lang="de-DE" title="點擊發音（德語）：Hänsel und Gretel">Hänsel und Gretel</button></em>）</strong>：可先從精選演出片段或兒童英語改編版入門。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=u5G8TvHzgOA" target="_blank" rel="noopener noreferrer">《塞維亞的理髮師》序曲</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Barber of Seville" data-lang="en-US" title="點擊發音：The Barber of Seville">The Barber of Seville</button></em>）</strong>：聽序曲與〈費加洛之歌〉。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=VmfaVK_w2hM" target="_blank" rel="noopener noreferrer">《骷髏之舞》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Danse Macabre" data-lang="fr-FR" title="點擊發音（法語）：Danse Macabre">Danse Macabre</button></em>）</strong>：聽木琴模擬骨頭碰撞、小提琴模擬調音。</li>
+              <li><strong>芭蕾與多元曲風</strong>：<a class="yt-link" href="https://www.youtube.com/watch?v=nusHjVjugh4" target="_blank" rel="noopener noreferrer">《睡美人》婚禮雙人舞</a>、《胡桃鉗》完整版錄影或現場兒童演出；聽流行歌時偶爾聊鼓點是重拍還是反拍，以及爵士、搖滾、雷鬼、民謠的曲風差異。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="age-panel is-active" id="age-7-9">
+          <h3 class="age-section-title"><span class="age-badge">7–9 歲</span>抽象聯想與完整演出</h3>
+          <div class="repertoire-group">
+            <ul>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=An6Sac7g5Ow" target="_blank" rel="noopener noreferrer">《青少年管弦樂入門》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Young Person&#x27;s Guide to the Orchestra" data-lang="en-US" title="點擊發音：The Young Person&#x27;s Guide to the Orchestra">The Young Person&#x27;s Guide to the Orchestra</button></em>）</strong>：認識弦樂、木管、銅管、打擊四大樂器家族與<span class="term">變奏</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Variation" data-lang="en-US" title="點擊發音：Variation">Variation</button>）</span>手法。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=nIfeQm-mrt8" target="_blank" rel="noopener noreferrer">拉威爾《波麗露》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Boléro" data-lang="fr-FR" title="點擊發音（法語）：Boléro">Boléro</button></em>）</strong>：從極小聲的小鼓與獨奏樂器開始，同一段旋律反覆疊加配器直到全團大爆發，觀察音色層次與漸強設計（5–6 歲也可先聽片段）。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=EPW7bd8aEwk" target="_blank" rel="noopener noreferrer">《莫爾道河》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Moldau" data-lang="en-US" title="點擊發音：The Moldau">The Moldau</button></em>）</strong>：不看旁白，純靠音樂想像河流風景與情緒變化。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=gexw3NUTVxk" target="_blank" rel="noopener noreferrer">《展覽會之畫》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Pictures at an Exhibition" data-lang="en-US" title="點擊發音：Pictures at an Exhibition">Pictures at an Exhibition</button></em>）</strong>：觀察〈漫步〉主題如何隨情緒改變速度與音色。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=FHJVO3IpKus" target="_blank" rel="noopener noreferrer">《荒山之夜》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Night on Bald Mountain" data-lang="en-US" title="點擊發音：Night on Bald Mountain">Night on Bald Mountain</button></em>）</strong>：對暗黑畫面耐受度較高，可搭配 1940 年《幻想曲》版對照聆聽。</li>
+              <li><strong>《真善美》<a class="yt-link" href="https://www.youtube.com/watch?v=ENOqIAWcjJg" target="_blank" rel="noopener noreferrer">〈Do-Re-Mi〉</a>進階聆聽</strong>：觀察後半段音符重組與<span class="term">輪唱／和聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Round" data-lang="en-US" title="點擊發音：Round">Round</button> / <button type="button" class="speak-word speak-vocab" data-speak="Harmony" data-lang="en-US" title="點擊發音：Harmony">Harmony</button>）</span>層次。</li>
+              <li><strong>《魔笛》或《灰姑娘》（<em><button type="button" class="speak-word speak-vocab" data-speak="La Cenerentola" data-lang="it-IT" title="點擊發音（義大利語）：La Cenerentola">La Cenerentola</button></em>）歌劇</strong>（<a class="yt-link" href="https://www.youtube.com/watch?v=_-qNaXvWmwE" target="_blank" rel="noopener noreferrer">灰姑娘序曲</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=VkPJeZo4qE8" target="_blank" rel="noopener noreferrer">Glyndebourne 演出片段</a>）：回頭看現場錄影，焦點轉移到舞台設計與人聲技巧（花腔女高音、男低音）。</li>
+              <li><strong><a class="yt-link" href="https://www.youtube.com/watch?v=0GsajWIF3ws" target="_blank" rel="noopener noreferrer">《天鵝湖》</a>完整版與年代音色</strong>：討論白天鵝與黑天鵝的音樂對比，以及悲劇與快樂結局的差異；流行與多元曲風可辨認不同年代的標誌性音色（80 年代合成器、90 年代吉他搖滾、現代電子編曲）。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="age-panel is-active" id="age-10">
+          <h3 class="age-section-title"><span class="age-badge">10 歲以上</span><span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>與跨界</h3>
+          <div class="repertoire-group">
+            <ul>
+              <li><strong><span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>交響曲</strong>：<a class="yt-link" href="https://www.youtube.com/watch?v=9aDEq3u5huA" target="_blank" rel="noopener noreferrer">貝多芬《命運》（第 5 號交響曲）</a>（聽四音動機貫穿全曲）、<a class="yt-link" href="https://www.youtube.com/watch?v=Zv4PIFRpYcw" target="_blank" rel="noopener noreferrer">貝多芬《田園》（第 6 號）</a>、<a class="yt-link" href="https://www.youtube.com/watch?v=1V0uZ-1_3ic" target="_blank" rel="noopener noreferrer">德弗札克《新世界》（第 9 號，第四樂章）</a>，體驗不靠故事旁白的大型純器樂結構。</li>
+              <li><strong><span class="term">絕對音樂</span>與<span class="term">對位法</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Counterpoint" data-lang="en-US" title="點擊發音：Counterpoint">Counterpoint</button>）</span></strong>：巴哈<a class="yt-link" href="https://www.youtube.com/watch?v=N6sUlZa-IrU" target="_blank" rel="noopener noreferrer">《賦格的藝術》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Art of Fugue" data-lang="en-US" title="點擊發音：The Art of Fugue">The Art of Fugue</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=t8rYzpC-d44" target="_blank" rel="noopener noreferrer">《布蘭登堡協奏曲》第 2 號</a>，以及<a class="yt-link" href="https://www.youtube.com/watch?v=h7XiujPyW38" target="_blank" rel="noopener noreferrer">莫札特第 21 號鋼琴協奏曲</a>，感受多聲部交織與獨奏對話。</li>
+              <li><strong>電影配樂與流行結構</strong>：將 Danny Elfman（《聖誕夜驚魂》）、John Williams、Hans Zimmer 對照華格納、柴可夫斯基、聖桑；流行歌可分析<span class="term">和弦進行</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Chord Progression" data-lang="en-US" title="點擊發音：Chord Progression">Chord Progression</button>）</span>、詞曲結構與文化背景。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="notes-list">
+        <span class="card-kicker">日常備忘</span>
+        <h2>日常共聽的五個注意事項</h2>
+        <ul class="note-list">
+          <li><strong>不糾正走音：</strong>幼兒的聽覺發展早於聲帶肌肉控制，唱歪屬正常現象；維持敢開口唱的意願比音準更重要。</li>
+          <li><strong>不把聆聽變成抽考：</strong>少問「這是什麼樂器／什麼音」，改聊「像什麼畫面、什麼心情」。</li>
+          <li><strong>不要求 2–4 歲靜坐聽古典樂：</strong>幼兒常透過身體動作理解音樂，隨音樂移動屬於正常的<span class="term">聽覺—動作耦合</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Auditory-Motor Coupling" data-lang="en-US" title="點擊發音：Auditory-Motor Coupling">Auditory-Motor Coupling</button>）</span>。</li>
+          <li><strong>不區分曲風高低：</strong>古典樂、流行歌、台語兒歌、動畫配樂皆具節奏與情緒素材價值。</li>
+          <li><strong>彈奏旋律的玩具琴須留意音準：</strong>若要搭配貼紙練習彈奏兒歌，建議使用音準正確的數位迷你鍵盤或正牌迷你琴，避免輸入偏差的<span class="term">音程</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Intervals" data-lang="en-US" title="點擊發音：Intervals">Intervals</button>）</span>。</li>
+        </ul>
+
+        <div class="callout blue" style="margin-top: 16px;">
+          <strong class="callout-title">查看背後的發展科學依據與常見問題</strong>
+          切換分頁：<a href="#why-blocks" data-switch-tab="why" style="font-weight:700;color:var(--navy);">【理論】&rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- TAB 2: SCIENCE & FAQ -->
+    <section id="panel-why" class="tab-panel" role="tabpanel" aria-labelledby="tab-why">
+
+      <article class="card" id="why-blocks">
+        <span class="card-kicker blue">核心概念</span>
+        <h2>音感的五個底層聽覺面向</h2>
+        <p>
+          在音樂認知科學中，日常音樂欣賞所仰賴的能力並非<span class="term">絕對音高</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Pitch" data-lang="en-US" title="點擊發音：Absolute Pitch, AP">Absolute Pitch, AP</button>）</span>，而是 Edwin Gordon 所稱的<span class="term">內在聽覺</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Audiation" data-lang="en-US" title="點擊發音：Audiation">Audiation</button>）</span>與<span class="term">相對音高</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Relative Pitch" data-lang="en-US" title="點擊發音：Relative Pitch, RP">Relative Pitch, RP</button>）</span>——即感知音高關係、節奏結構與和聲張力的能力，可拆分為以下五個面向：
+        </p>
+
+        <div class="blocks-grid">
+          <div class="block-card">
+            <div class="block-num">01</div>
+            <h4>穩定拍與節奏型<br><span class="en-sub"><button type="button" class="speak-word speak-vocab" data-speak="Steady Beat &amp; Rhythm Patterns" data-lang="en-US" title="點擊發音：Steady Beat &amp; Rhythm Patterns">Steady Beat &amp; Rhythm Patterns</button></span></h4>
+            <p>先建立穩定的底拍感，再分辨長短組合；動作速度由<span class="term">自發性動作速度</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Spontaneous Motor Tempo" data-lang="en-US" title="點擊發音：Spontaneous Motor Tempo, SMT">Spontaneous Motor Tempo, SMT</button>）</span>逐步發展到配合外部多變速度的<span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>。</p>
+          </div>
+          <div class="block-card">
+            <div class="block-num">02</div>
+            <h4>音高輪廓與相對音高<br><span class="en-sub"><button type="button" class="speak-word speak-vocab" data-speak="Pitch Contour &amp; Relative Pitch" data-lang="en-US" title="點擊發音：Pitch Contour &amp; Relative Pitch">Pitch Contour &amp; Relative Pitch</button></span></h4>
+            <p>先辨認旋律上升或下降的輪廓，再逐步分辨音與音之間的距離（<span class="term">音程</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Intervals" data-lang="en-US" title="點擊發音：Intervals">Intervals</button>）</span>）。</p>
+          </div>
+          <div class="block-card">
+            <div class="block-num">03</div>
+            <h4>調性歸屬與回家感<br><span class="en-sub"><button type="button" class="speak-word speak-vocab" data-speak="Tonality &amp; Resting Tone" data-lang="en-US" title="點擊發音：Tonality &amp; Resting Tone">Tonality &amp; Resting Tone</button></span></h4>
+            <p>感知哪些音屬於同一個調，以及旋律停在主音時的結束感，為 4 歲<span class="term">調性歸屬</span>與 7 歲<span class="term">隱含和聲</span>的基礎。</p>
+          </div>
+          <div class="block-card">
+            <div class="block-num">04</div>
+            <h4>音色與層次辨識<br><span class="en-sub"><button type="button" class="speak-word speak-vocab" data-speak="Timbre &amp; Musical Texture" data-lang="en-US" title="點擊發音：Timbre &amp; Musical Texture">Timbre &amp; Musical Texture</button></span></h4>
+            <p>辨認不同樂器與人聲的音色特徵，並從主旋律延伸到聽見伴奏、鼓點與低音聲部。</p>
+          </div>
+          <div class="block-card">
+            <div class="block-num">05</div>
+            <h4>聽覺與發聲耦合<br><span class="en-sub"><button type="button" class="speak-word speak-vocab" data-speak="Perception vs. Production" data-lang="en-US" title="點擊發音：Perception vs. Production">Perception vs. Production</button></span></h4>
+            <p>聽覺辨識（<button type="button" class="speak-word speak-vocab" data-speak="Perception" data-lang="en-US" title="點擊發音：Perception">Perception</button>）與發聲／動作產出（<button type="button" class="speak-word speak-vocab" data-speak="Production" data-lang="en-US" title="點擊發音：Production">Production</button>）為兩條不同步的發展路徑，幼兒聽得準但唱不準屬正常現象。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="why-stages">
+        <span class="card-kicker">科學分期</span>
+        <h2>兒童音樂發展的神經與知覺分期總表</h2>
+        <div class="table-scroll">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th style="width: 14%;">年齡段</th>
+                <th style="width: 30%;">核心神經與知覺發展</th>
+                <th style="width: 32%;">關鍵實證表現與參考來源</th>
+                <th style="width: 24%;">此階段不急於要求的事</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="age-badge">0–1 歲</span><br><span class="en-sub">嬰兒期</span></td>
+                <td><span class="term">知覺窄化</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Perceptual Narrowing" data-lang="en-US" title="點擊發音：Perceptual Narrowing">Perceptual Narrowing</button>）</span>與早期<span class="term">聽覺—動作連結</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Auditory-Motor Coupling" data-lang="en-US" title="點擊發音：Auditory-Motor Coupling">Auditory-Motor Coupling</button>）</span></td>
+                <td>6 個月大能分辨母文化（均勻拍）與外來文化（如巴爾幹不均勻拍）節奏變化，12 個月大窄化並專精於母文化（Hannon &amp; Trehub, 2005）。約 12 個月大隨背側聽覺路徑成熟出現自發搖擺，但尚未能精準跟拍。</td>
+                <td>不要求跟拍，亦不侷限於單一古典曲風；以廣泛累積語言與音樂樣本為主。</td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">2–4 歲</span><br><span class="en-sub">幼兒期</span></td>
+                <td><span class="term">自發性動作速度</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Spontaneous Motor Tempo" data-lang="en-US" title="點擊發音：Spontaneous Motor Tempo, SMT">Spontaneous Motor Tempo, SMT</button>）</span>與<span class="term">調性歸屬</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Key Membership" data-lang="en-US" title="點擊發音：Key Membership">Key Membership</button>）</span>萌芽</td>
+                <td>幼兒拍打傾向維持在偏好的狹窄偏快速度（約 300–500 ms/拍），較難靈活配合外部節拍器（McAuley et al., 2006）；但與真人面對面打鼓的<span class="term">社會同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Social Entrainment" data-lang="en-US" title="點擊發音：Social Entrainment">Social Entrainment</button>）</span>在 2.5 歲即明顯出現（Kirschner &amp; Tomasello, 2009）。約 4 歲萌芽內隱調性歸屬感。</td>
+                <td>不糾正唱歌走音；跟不上慢速節拍器屬於正常的 SMT 發展限制。</td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">5–6 歲</span><br><span class="en-sub">大班～小一</span></td>
+                <td><span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>躍進與<span class="term">內隱和聲語法</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implicit Harmonic Syntax" data-lang="en-US" title="點擊發音：Implicit Harmonic Syntax">Implicit Harmonic Syntax</button>）</span></td>
+                <td>配合外部不同快慢速度的能力顯著躍進。腦波（ERP）顯示 5 歲聽到違反和聲規則的和弦已能誘發類似成人的 ERAN 與 N5 反應（Koelsch et al., 2003），但外顯判斷仍只能抓出<span class="term">走音</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Out-of-Key" data-lang="en-US" title="點擊發音：Out-of-Key">Out-of-Key</button>）</span>，尚抓不出違反隱含和聲（Trainor &amp; Trehub, 1994）。</td>
+                <td>不急於讀五線譜或聽音辨位；尚無法口頭指出複雜和聲錯誤屬正常現象。</td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">7–11 歲</span><br><span class="en-sub">國小階段</span></td>
+                <td><span class="term">隱含和聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implied Harmony" data-lang="en-US" title="點擊發音：Implied Harmony">Implied Harmony</button>）</span>成熟與同步穩定化</td>
+                <td>約 7 歲時，即使在沒有伴奏的單旋律中，也能察覺某個音是否違反背後隱含的和聲進行（Trainor &amp; Trehub, 1994）。6–11 歲間跟拍精準度與穩定度大幅進步，微調能力一路發展至成年期。</td>
+                <td>除非孩子主動學習樂器，否則不需將欣賞轉為樂理分析課。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card" id="why-appreciation">
+        <span class="card-kicker amber">鑑賞力參數</span>
+        <h2>分齡鑑賞力發展總表</h2>
+        <div class="table-scroll">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th>年齡段</th>
+                <th>核心培養目標</th>
+                <th>單次建議長度</th>
+                <th>優先類型（有故事／人聲／動作）</th>
+                <th>次要類型（純器樂／畫面）</th>
+                <th>流行／多元曲風角色</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="age-badge">3–4 歲</span></td>
+                <td>感知明顯對比（快慢、大小聲、高低音）、身體聯動</td>
+                <td>3–10 分鐘</td>
+                <td>動作歌、標題音樂短曲、歌劇單曲、兒歌、〈Do-Re-Mi〉</td>
+                <td>芭蕾精華短片</td>
+                <td>日常背景與自由律動，累積多樣音色與節奏</td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">5–6 歲</span></td>
+                <td>辨認樂器音色、建立<span class="term">主導動機</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Leitmotif" data-lang="en-US" title="點擊發音：Leitmotif">Leitmotif</button>）</span>、完整敘事</td>
+                <td>20–45 分鐘</td>
+                <td>交響童話、短篇完整歌劇、跨界動畫音樂劇</td>
+                <td>童話芭蕾（片段或全劇）、經典配樂卡通</td>
+                <td>引導聽出不同曲風的節奏與鼓點差異</td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">7–9 歲</span></td>
+                <td>樂器家族分組、抽離童話的畫面聯想、理解<span class="term">變奏</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Variation" data-lang="en-US" title="點擊發音：Variation">Variation</button>）</span></td>
+                <td>45–60 分鐘</td>
+                <td>管弦樂導覽、交響詩、完整歌劇演出</td>
+                <td>完整悲劇／古典芭蕾</td>
+                <td>辨認不同年代的編曲與樂器音色特徵</td>
+              </tr>
+              <tr>
+                <td><span class="age-badge">10 歲以上</span></td>
+                <td><span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>、曲式結構、歷史脈絡與品味</td>
+                <td>不限</td>
+                <td>交響曲、協奏曲、現代電影配樂對照</td>
+                <td>依個人興趣自由延伸</td>
+                <td>分析流行歌和弦進行、詞曲結構與文化背景</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card" id="why-faq">
+        <span class="card-kicker">常見問題</span>
+        <h2>常見疑問與研究說明（點擊展開）</h2>
+
+        <div class="faq-item is-open">
+          <button type="button" class="faq-q">
+            <span>Q1：感覺運動同步（SMS）在 5–6 歲才躍進，為什麼 0–5 歲仍有許多 Music Together 課程？</span>
+            <span class="faq-chevron">&#9660;</span>
+          </button>
+          <div class="faq-a">
+            <p>實驗室中的<span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>定義較嚴格，指能精準配合外部不同快慢的節拍器並動態微調。幼兒因受限於<span class="term">自發性動作速度</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Spontaneous Motor Tempo" data-lang="en-US" title="點擊發音：Spontaneous Motor Tempo, SMT">Spontaneous Motor Tempo, SMT</button>）</span>，對機器節拍器較難跟上慢拍；但 Kirschner &amp; Tomasello (2009) 指出，透過真人面對面的<span class="term">共同行動</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Joint Action" data-lang="en-US" title="點擊發音：Joint Action">Joint Action</button>）</span>與<span class="term">社會同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Social Entrainment" data-lang="en-US" title="點擊發音：Social Entrainment">Social Entrainment</button>）</span>，2.5 歲即能明顯調整速度配合大人。</p>
+            <p>Music Together 基於 Edwin Gordon 的<span class="term">音樂學習理論</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Music Learning Theory" data-lang="en-US" title="點擊發音：Music Learning Theory, MLT">Music Learning Theory, MLT</button>）</span>，將 0–5 歲定位於<span class="term">音樂涵化期</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Acculturation" data-lang="en-US" title="點擊發音：Acculturation">Acculturation</button>）</span>與<span class="term">模仿期</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Imitation" data-lang="en-US" title="點擊發音：Imitation">Imitation</button>）</span>，核心在於透過多元<span class="term">調式</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Modes" data-lang="en-US" title="點擊發音：Modes">Modes</button>）</span>、<span class="term">拍號</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Meters" data-lang="en-US" title="點擊發音：Meters">Meters</button>）</span>與親子互動累積<span class="term">聽覺詞彙</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Listening Vocabulary" data-lang="en-US" title="點擊發音：Listening Vocabulary">Listening Vocabulary</button>）</span>，並非要求幼兒精準對拍。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>Q2：大人沒有絕對音高、也聽不出孩子是否走音，會影響音樂欣賞嗎？</span>
+            <span class="faq-chevron">&#9660;</span>
+          </button>
+          <div class="faq-a">
+            <p>不會。幼兒的<span class="term">聽覺感知</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Perception" data-lang="en-US" title="點擊發音：Perception">Perception</button>）</span>成熟得比<span class="term">發聲產出</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Production" data-lang="en-US" title="點擊發音：Production">Production</button>）</span>早，3–5 歲唱歌走音多與聲帶肌肉及呼吸控制尚未成熟有關。日常不刻意糾正音準有助於維持開口唱歌的意願，標準音高則可透過良好品質的音樂錄音自然輸入。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>Q3：幼幼鋼琴課尚未教音名，在小鋼琴上同時貼 ABCDEFG 與 1234567 會混淆嗎？</span>
+            <span class="faq-chevron">&#9660;</span>
+          </button>
+          <div class="faq-a">
+            <p>不會。幼幼鍵盤啟蒙通常先從<span class="term">聲音探索</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sound Exploration" data-lang="en-US" title="點擊發音：Sound Exploration">Sound Exploration</button>）</span>——<span class="term">力度</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Dynamics" data-lang="en-US" title="點擊發音：Dynamics">Dynamics</button>）</span>、<span class="term">速度</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Tempo" data-lang="en-US" title="點擊發音：Tempo">Tempo</button>）</span>、<span class="term">運音法</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Articulation" data-lang="en-US" title="點擊發音：Articulation">Articulation</button>）</span>與黑鍵群組開始。</p>
+            <ul>
+              <li>在<span class="term">C 大調</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="C Major" data-lang="en-US" title="點擊發音：C Major">C Major</button>）</span>下，<code>C D E F G A B</code>（<span class="term">音名</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Pitch Names" data-lang="en-US" title="點擊發音：Pitch Names">Pitch Names</button>）</span>）與 <code>1 2 3 4 5 6 7</code>（<span class="term">簡譜</span> / <span class="term">唱名</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Solfege" data-lang="en-US" title="點擊發音：Solfege">Solfege</button>）</span>）一對一對應，不致衝突；口頭引導時固定使用同一套即可。</li>
+              <li>日常可搭配不看貼紙尋找「兩顆黑鍵左邊白鍵」的遊戲，保留<span class="term">視覺空間錨點</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Visual-Spatial Anchors" data-lang="en-US" title="點擊發音：Visual-Spatial Anchors">Visual-Spatial Anchors</button>）</span>與<span class="term">觸覺空間記憶</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Tactile-Spatial Memory" data-lang="en-US" title="點擊發音：Tactile-Spatial Memory">Tactile-Spatial Memory</button>）</span>；待進入正規<span class="term">五線譜</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Staff Notation" data-lang="en-US" title="點擊發音：Staff Notation">Staff Notation</button>）</span>讀譜階段再撕除貼紙，以避免<span class="term">貼紙依賴</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sticker Dependency" data-lang="en-US" title="點擊發音：Sticker Dependency">Sticker Dependency</button>）</span>。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q">
+            <span>Q4：有聲書已經內建古典樂，為何仍建議定期播放真實管弦樂錄音？</span>
+            <span class="faq-chevron">&#9660;</span>
+          </button>
+          <div class="faq-a">
+            <p>有聲書的小型單體會壓縮<span class="term">動態範圍</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Dynamic Range" data-lang="en-US" title="點擊發音：Dynamic Range">Dynamic Range</button>）</span>並損失高低頻泛音。將有聲書作為曲目索引，每週挑選 1–2 首常用外接喇叭播放未壓縮的管弦樂錄音，有助於保留完整的<span class="term">音色頻寬</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Timbre Bandwidth" data-lang="en-US" title="點擊發音：Timbre Bandwidth">Timbre Bandwidth</button>）</span>與樂器層次。</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" id="why-refs">
+        <span class="card-kicker blue">參考文獻</span>
+        <h2>References</h2>
+        <ul style="font-size: 14px; color: var(--muted);">
+          <li>Gordon, E. E. (2003). <em>A Music Learning Theory for Newborn and Young Children</em>. GIA Publications.</li>
+          <li>Hannon, E. E., &amp; Trehub, S. E. (2005). Tuning in to musical rhythms: Infants learn more readily than adults. <em>Proceedings of the National Academy of Sciences (PNAS)</em>, 102(35), 12639–12643.</li>
+          <li>Kirschner, S., &amp; Tomasello, M. (2009). Joint drumming: Social context facilitates synchronization in preschool children. <em>Journal of Experimental Child Psychology</em>, 102(3), 299–314.</li>
+          <li>Koelsch, S., Grossmann, T., Gunter, T. C., Hahne, A., Schröger, E., &amp; Friederici, A. D. (2003). Children processing music: Electric brain responses reveal musical competence and gender differences. <em>Journal of Cognitive Neuroscience</em>, 15(5), 683–693.</li>
+          <li>McAuley, J. D., Jones, M. R., Holub, S., Johnston, H. M., &amp; Miller, N. S. (2006). The time of our lives: Life span development of timing and event tracking. <em>Journal of Experimental Psychology: General</em>, 135(3), 348–367.</li>
+          <li>Trainor, L. J., &amp; Trehub, S. E. (1994). Key membership and implied harmony in Western tonal music: Developmental perspectives. <em>Perception &amp; Psychophysics</em>, 56(2), 125–132.</li>
+        </ul>
+
+        <div class="callout green" style="margin-top: 14px;">
+          <strong class="callout-title">返回實作與曲目查詢</strong>
+          切換分頁：<a href="#practice-table" data-switch-tab="how" style="font-weight:700;color:var(--forest);">【實作】&rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- COMPLETE OFFICIAL YOUTUBE DIRECTORY AT PAGE BOTTOM -->
+    <section class="card" id="youtube-directory" style="margin-top: 22px;">
+      <span class="card-kicker blue">官方影音總表</span>
+      <h2>官方 YouTube 曲目連結總整理</h2>
+      <p style="font-size:14.5px;color:var(--muted);">以下均優先選用唱片公司官方音源（Universal Music / Deutsche Grammophon / Warner Classics）、官方交響樂團與歌劇院頻道（Royal Ballet and Opera、Berliner Philharmoniker、hr-Sinfonieorchester、Netherlands Bach Society）及片商官方頻道（DisneyMusicVEVO、WB Kids / Boomerang），下架風險極低。</p>
+
+      <div class="yt-dir-group">
+        <h3>3–4 歲</h3>
+        <ul class="yt-dir-list">
+          <li>《魔笛》30 分鐘動畫配樂（邊唸繪本背景音樂）：<a class="yt-link" href="https://www.youtube.com/watch?v=gxvyaapBcq4" target="_blank" rel="noopener noreferrer">The Magic Flute BBC Animation (30 mins, Welsh National Opera)</a><span class="yt-src-tag">非官方搬運・備援關鍵字：The Magic Flute BBC Animation Welsh National Opera</span></li>
+          <li>《魔笛》官方單曲備援：<a class="yt-link" href="https://www.youtube.com/watch?v=YuBeBjqKSGQ" target="_blank" rel="noopener noreferrer">夜后詠嘆調 Queen of the Night (Diana Damrau)</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=9Q0ZDZB-AnM" target="_blank" rel="noopener noreferrer">Pa-pa-pa-Papageno 二重唱</a><span class="yt-src-tag">Royal Ballet and Opera</span></li>
+          <li>《真善美》〈Do-Re-Mi〉C 大調歌唱版：<a class="yt-link" href="https://www.youtube.com/watch?v=ENOqIAWcjJg" target="_blank" rel="noopener noreferrer">Do-Re-Mi (1959 Mary Martin)</a><span class="yt-src-tag">Universal Music 官方</span></li>
+          <li>《真善美》〈Do-Re-Mi〉C 大調伴奏／慢速示範：<a class="yt-link" href="https://www.youtube.com/watch?v=4Zti-rYa9mo" target="_blank" rel="noopener noreferrer">鋼琴伴奏＋歌詞</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=qSH5Ta4DYTY" target="_blank" rel="noopener noreferrer">48 BPM 超慢速白鍵示範</a></li>
+          <li>《萬花嬉春》（Singin' in the Rain）：<a class="yt-link" href="https://www.youtube.com/watch?v=gAI6hhsDNxc" target="_blank" rel="noopener noreferrer">Singin' in the Rain</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=pyMU8O2B2Vs" target="_blank" rel="noopener noreferrer">Good Morning</a><span class="yt-src-tag">Warner Bros. Entertainment</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=TklrBmHo7Do" target="_blank" rel="noopener noreferrer">Make 'Em Laugh</a><span class="yt-src-tag">Movieclips 官方</span></li>
+          <li>《動物狂歡節》：<a class="yt-link" href="https://www.youtube.com/watch?v=6NgWa2CnoZk" target="_blank" rel="noopener noreferrer">獅王進行曲</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=cQxru4dLRkc" target="_blank" rel="noopener noreferrer">天鵝 (Jacqueline du Pré)</a><span class="yt-src-tag">Warner Classics</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=d3Vz258u3Ss" target="_blank" rel="noopener noreferrer">《幻想曲 2000》終曲原聲帶</a><span class="yt-src-tag">Walt Disney Records・動畫請見 Disney+</span></li>
+          <li>《四季》：<a class="yt-link" href="https://www.youtube.com/watch?v=0FP9N2SbWn4" target="_blank" rel="noopener noreferrer">〈春〉完整版</a><span class="yt-src-tag">Netherlands Bach Society</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=lLM1Lk5YsaY" target="_blank" rel="noopener noreferrer">〈冬〉第三樂章</a><span class="yt-src-tag">Warner Classics</span></li>
+          <li>《在山魔王的宮殿裡》：<a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">Grieg: Peer Gynt (Neeme Järvi)</a><span class="yt-src-tag">Berliner Philharmoniker</span></li>
+          <li>莫札特《小星星變奏曲》：<a class="yt-link" href="https://www.youtube.com/watch?v=d3O-gIqJ0Tc" target="_blank" rel="noopener noreferrer">12 Variations on "Ah, vous dirai-je Maman", K. 265 (Clara Haskil)</a><span class="yt-src-tag">Universal Music 官方</span></li>
+          <li>《大黃蜂的飛行》：<a class="yt-link" href="https://www.youtube.com/watch?v=OAtFmLA1vK0" target="_blank" rel="noopener noreferrer">Rimsky-Korsakov: Flight of the Bumblebee (Zubin Mehta)</a><span class="yt-src-tag">Deutsche Grammophon / 柏林愛樂</span></li>
+          <li>《拉德茨基進行曲》：<a class="yt-link" href="https://www.youtube.com/watch?v=2Kq2fV1kH-s" target="_blank" rel="noopener noreferrer">Strauss: Radetzky March (Vienna Philharmonic)</a><span class="yt-src-tag">Vienna Philharmonic</span></li>
+          <li>奧芬巴哈《地獄中的奧菲歐》康康舞：<a class="yt-link" href="https://www.youtube.com/watch?v=r3_7ud0rsbc" target="_blank" rel="noopener noreferrer">Offenbach: Orpheus in the Underworld: Can-Can (Live)</a><span class="yt-src-tag">Deutsche Grammophon</span></li>
+          <li>《魔法師的學徒》：<a class="yt-link" href="https://www.youtube.com/watch?v=40xhyXscddY" target="_blank" rel="noopener noreferrer">Dukas: L'Apprenti sorcier</a><span class="yt-src-tag">hr-Sinfonieorchester・動畫請見 Disney+</span></li>
+          <li>《聖誕夜驚魂》〈What's This?〉（官方動畫片段，3–4 歲可先純聽聲音）：<a class="yt-link" href="https://www.youtube.com/watch?v=o36k8upu3Ks" target="_blank" rel="noopener noreferrer">Danny Elfman - What's This?</a><span class="yt-src-tag">DisneyMusicVEVO</span></li>
+          <li>《胡桃鉗》芭蕾：<a class="yt-link" href="https://www.youtube.com/watch?v=zV1qLYukTH8" target="_blank" rel="noopener noreferrer">糖梅仙子之舞</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=6ie0NBxmZxY" target="_blank" rel="noopener noreferrer">花之圓舞曲</a><span class="yt-src-tag">Royal Ballet and Opera</span></li>
+          <li>《柯佩莉亞》芭蕾：<a class="yt-link" href="https://www.youtube.com/watch?v=ZuxQvjp8ZeY" target="_blank" rel="noopener noreferrer">Coppélia, Act 1: No. 1, Valse</a><span class="yt-src-tag">Warner Classics</span></li>
+          <li>《天鵝湖》芭蕾：<a class="yt-link" href="https://www.youtube.com/watch?v=0GsajWIF3ws" target="_blank" rel="noopener noreferrer">四小天鵝舞 (Dance of the Cygnets)</a><span class="yt-src-tag">Royal Ballet and Opera</span></li>
+        </ul>
+      </div>
+
+      <div class="yt-dir-group">
+        <h3>5–6 歲</h3>
+        <ul class="yt-dir-list">
+          <li>《幻想曲 2000》＆《藍色狂想曲》：<a class="yt-link" href="https://www.youtube.com/watch?v=zAZo8pdG8ds" target="_blank" rel="noopener noreferrer">《幻想曲 2000》官方原聲帶版</a><span class="yt-src-tag">Walt Disney Records・完整動畫請見 Disney+</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=VR8X26YpUbQ" target="_blank" rel="noopener noreferrer">Gershwin: Rhapsody in Blue 現場版</a><span class="yt-src-tag">hr-Sinfonieorchester</span></li>
+          <li>《獅子王》（The Lion King）：<a class="yt-link" href="https://www.youtube.com/watch?v=GibiNy4d4gc" target="_blank" rel="noopener noreferrer">Carmen Twillie, Lebo M. - Circle of Life</a><span class="yt-src-tag">DisneyMusicVEVO</span></li>
+          <li>久石讓／宮崎駿《龍貓》：<a class="yt-link" href="https://www.youtube.com/watch?v=Dyf4Rd44Uxs" target="_blank" rel="noopener noreferrer">Joe Hisaishi: My Neighbor Totoro (Royal Concertgebouw Orchestra)</a><span class="yt-src-tag">交響樂團官方現場</span></li>
+          <li>《聖誕夜驚魂》官方動畫片段：<a class="yt-link" href="https://www.youtube.com/watch?v=o36k8upu3Ks" target="_blank" rel="noopener noreferrer">What's This?</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=ZVuToMilP0A" target="_blank" rel="noopener noreferrer">This Is Halloween</a><span class="yt-src-tag">DisneyMusicVEVO・完整停格動畫請見 Disney+</span></li>
+          <li>《貓》（Cats，1998 官方舞台劇版）：<a class="yt-link" href="https://www.youtube.com/watch?v=5GopStZ8_Xo" target="_blank" rel="noopener noreferrer">Skimbleshanks The Railway Cat（火車貓）</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=9Cou1WoNe0Y" target="_blank" rel="noopener noreferrer">Mr. Mistoffelees（魔術貓）</a><span class="yt-src-tag">The Shows Must Go On! 官方</span></li>
+          <li>《湯姆貓與傑利鼠》古典集數：<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer">The Cat Concerto（貓咪協奏曲）</a><span class="yt-src-tag">Boomerang Official</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=hx76uPpiaOk" target="_blank" rel="noopener noreferrer">Johann Mouse（音樂老鼠）</a><span class="yt-src-tag">Warner Classics</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=07vhWgZg89w" target="_blank" rel="noopener noreferrer">Tom and Jerry in the Hollywood Bowl（好萊塢露天劇場）</a><span class="yt-src-tag">Warner Classics</span></li>
+          <li>《真善美》延伸曲目：<a class="yt-link" href="https://www.youtube.com/watch?v=AapdN2UFEbU" target="_blank" rel="noopener noreferrer">My Favorite Things</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=TMt1qBrlIR8" target="_blank" rel="noopener noreferrer">The Lonely Goatherd</a><span class="yt-src-tag">Universal Music 官方</span></li>
+          <li>《彼得與狼》：<a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">倫敦交響樂團版</a><span class="yt-src-tag">Universal Music 官方</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=AbkUVUaqZY8" target="_blank" rel="noopener noreferrer">Sting 旁白版</a><span class="yt-src-tag">Deutsche Grammophon</span></li>
+          <li>《孩子與魔法》：<a class="yt-link" href="https://www.youtube.com/watch?v=KAIjlRl5Al4" target="_blank" rel="noopener noreferrer">Air de feu (Sabine Devieilhe)</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=JVqKaehFle4" target="_blank" rel="noopener noreferrer">柏林愛樂選段 (Simon Rattle)</a><span class="yt-src-tag">Warner Classics</span></li>
+          <li>《糖果屋》：<a class="yt-link" href="https://www.youtube.com/watch?v=S_ekCzIZQkM" target="_blank" rel="noopener noreferrer">Humperdinck: Hansel and Gretel</a><span class="yt-src-tag">Royal Ballet and Opera</span></li>
+          <li>《塞維亞的理髮師》：<a class="yt-link" href="https://www.youtube.com/watch?v=u5G8TvHzgOA" target="_blank" rel="noopener noreferrer">序曲 Overture (Riccardo Muti)</a><span class="yt-src-tag">Warner Classics</span></li>
+          <li>《骷髏之舞》：<a class="yt-link" href="https://www.youtube.com/watch?v=VmfaVK_w2hM" target="_blank" rel="noopener noreferrer">Saint-Saëns: Danse macabre, Op. 40</a><span class="yt-src-tag">Warner Classics</span></li>
+          <li>《睡美人》芭蕾：<a class="yt-link" href="https://www.youtube.com/watch?v=nusHjVjugh4" target="_blank" rel="noopener noreferrer">婚禮雙人舞 Wedding pas de deux</a><span class="yt-src-tag">Royal Ballet and Opera</span></li>
+        </ul>
+      </div>
+
+      <div class="yt-dir-group">
+        <h3>7–9 歲</h3>
+        <ul class="yt-dir-list">
+          <li>《青少年管弦樂入門》：<a class="yt-link" href="https://www.youtube.com/watch?v=An6Sac7g5Ow" target="_blank" rel="noopener noreferrer">Britten: The Young Person's Guide to the Orchestra</a><span class="yt-src-tag">Universal Music / LSO</span></li>
+          <li>拉威爾《波麗露》：<a class="yt-link" href="https://www.youtube.com/watch?v=nIfeQm-mrt8" target="_blank" rel="noopener noreferrer">Ravel: Boléro (Esa-Pekka Salonen)</a><span class="yt-src-tag">NDR Elbphilharmonie Orchestra</span></li>
+          <li>《莫爾道河》：<a class="yt-link" href="https://www.youtube.com/watch?v=EPW7bd8aEwk" target="_blank" rel="noopener noreferrer">Smetana: Die Moldau</a><span class="yt-src-tag">hr-Sinfonieorchester</span></li>
+          <li>《展覽會之畫》：<a class="yt-link" href="https://www.youtube.com/watch?v=gexw3NUTVxk" target="_blank" rel="noopener noreferrer">Mussorgsky: Pictures at an Exhibition (完整版)</a><span class="yt-src-tag">hr-Sinfonieorchester</span></li>
+          <li>《荒山之夜》：<a class="yt-link" href="https://www.youtube.com/watch?v=FHJVO3IpKus" target="_blank" rel="noopener noreferrer">Mussorgsky: Night on Bald Mountain (NY Phil)</a><span class="yt-src-tag">Deutsche Grammophon</span></li>
+          <li>《灰姑娘》（La Cenerentola）：<a class="yt-link" href="https://www.youtube.com/watch?v=_-qNaXvWmwE" target="_blank" rel="noopener noreferrer">序曲 Overture (Abbado)</a><span class="yt-src-tag">Deutsche Grammophon</span> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=VkPJeZo4qE8" target="_blank" rel="noopener noreferrer">Glyndebourne 演出片段</a><span class="yt-src-tag">Warner Classics</span></li>
+        </ul>
+      </div>
+
+      <div class="yt-dir-group" style="margin-bottom:0;">
+        <h3>10 歲以上</h3>
+        <ul class="yt-dir-list">
+          <li>貝多芬《命運》（第 5 號交響曲）：<a class="yt-link" href="https://www.youtube.com/watch?v=9aDEq3u5huA" target="_blank" rel="noopener noreferrer">Beethoven: Symphony No. 5 (Karajan)</a><span class="yt-src-tag">Berliner Philharmoniker</span></li>
+          <li>貝多芬《田園》（第 6 號交響曲）：<a class="yt-link" href="https://www.youtube.com/watch?v=Zv4PIFRpYcw" target="_blank" rel="noopener noreferrer">Beethoven: Symphony No. 6 "Pastoral"</a><span class="yt-src-tag">hr-Sinfonieorchester</span></li>
+          <li>德弗札克《新世界》（第 9 號交響曲）：<a class="yt-link" href="https://www.youtube.com/watch?v=1V0uZ-1_3ic" target="_blank" rel="noopener noreferrer">Dvořák: Symphony No. 9, IV. Allegro con fuoco</a><span class="yt-src-tag">Royal Philharmonic / eOne</span></li>
+          <li>巴哈對位法：<a class="yt-link" href="https://www.youtube.com/watch?v=N6sUlZa-IrU" target="_blank" rel="noopener noreferrer">《賦格的藝術》BWV 1080</a> ／ <a class="yt-link" href="https://www.youtube.com/watch?v=t8rYzpC-d44" target="_blank" rel="noopener noreferrer">《布蘭登堡協奏曲》第 2 號</a><span class="yt-src-tag">Netherlands Bach Society</span></li>
+          <li>莫札特鋼琴協奏曲：<a class="yt-link" href="https://www.youtube.com/watch?v=h7XiujPyW38" target="_blank" rel="noopener noreferrer">Piano Concerto No. 21, K. 467: II. Andante (Jan Lisiecki)</a><span class="yt-src-tag">Deutsche Grammophon</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <div>最後更新：2027-01-01 ｜ <a href="./index.html">回到首頁</a> ｜ <a href="./number-sense.html">聊聊數感和繪本</a> ｜ <a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a></div>
+      <div>本頁採 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 非商業分享。</div>
+    </footer>
+  </main>
+
+  <script>
+  (function() {
+    var mainTabs = document.querySelectorAll('[data-main-tab]');
+    var panels = {
+      how: document.getElementById('panel-how'),
+      why: document.getElementById('panel-why')
+    };
+
+    function activateMainTab(tabKey, scrollTargetId) {
+      if (!panels[tabKey]) return;
+      mainTabs.forEach(function(btn) {
+        var active = btn.getAttribute('data-main-tab') === tabKey;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      Object.keys(panels).forEach(function(k) {
+        panels[k].classList.toggle('is-active', k === tabKey);
+      });
+      if (scrollTargetId) {
+        var el = document.getElementById(scrollTargetId);
+        if (el) {
+          setTimeout(function() { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 40);
+        }
+      }
+    }
+
+    mainTabs.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        activateMainTab(btn.getAttribute('data-main-tab'));
+      });
+    });
+
+    document.querySelectorAll('[data-switch-tab]').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        var targetTab = link.getAttribute('data-switch-tab');
+        var href = (link.getAttribute('href') || '').replace(/^#/, '');
+        activateMainTab(targetTab, href);
+      });
+    });
+
+    function syncHashToTab() {
+      var h = (window.location.hash || '').replace(/^#/, '');
+      if (!h) return;
+      if (h.indexOf('why-') === 0) {
+        activateMainTab('why', h);
+      } else if (h === 'practice-table' || h === 'repertoire-lookup' || h === 'doremi-box' || h === 'notes-list') {
+        activateMainTab('how', h);
+      }
+    }
+    window.addEventListener('hashchange', syncHashToTab);
+    syncHashToTab();
+
+    var ageBtns = document.querySelectorAll('[data-age-tab]');
+    var agePanels = document.querySelectorAll('.age-panel');
+    ageBtns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var targetId = btn.getAttribute('data-age-tab');
+        ageBtns.forEach(function(b) { b.classList.toggle('is-active', b === btn); });
+        agePanels.forEach(function(p) { p.classList.toggle('is-active', targetId === 'all' || p.id === targetId); });
+      });
+    });
+
+    document.querySelectorAll('.faq-item .faq-q').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        btn.closest('.faq-item').classList.toggle('is-open');
+      });
+    });
+
+    // Click-to-pronounce (Web Speech API, matching site-wide .speak-word behavior)
+    (function initSpeakButtons() {
+      var cachedVoices = [];
+      var activeBtn = null;
+      var clearTimer = null;
+      var PRIORITY_EN = ['Samantha', 'Google US English', 'Ava', 'Allison', 'Karen', 'Daniel', 'Alex', 'Zira', 'David'];
+
+      function refreshVoices() {
+        if (!('speechSynthesis' in window)) return;
+        cachedVoices = window.speechSynthesis.getVoices() || [];
+      }
+      if ('speechSynthesis' in window) {
+        refreshVoices();
+        if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+          window.speechSynthesis.onvoiceschanged = refreshVoices;
+        }
+        setTimeout(refreshVoices, 400);
+      }
+
+      function pickVoice(targetLang) {
+        var norm = (targetLang || 'en-US').toLowerCase().replace('_', '-');
+        var all = cachedVoices.length ? cachedVoices : (('speechSynthesis' in window && window.speechSynthesis.getVoices()) || []);
+        if (!all.length) return null;
+        var prefix = norm.split('-')[0];
+        var matched = all.filter(function(v) {
+          var vl = (v.lang || '').toLowerCase().replace('_', '-');
+          return vl === norm || vl.indexOf(prefix + '-') === 0;
+        });
+        if (!matched.length) return null;
+        var best = matched[0];
+        var bestScore = -1;
+        matched.forEach(function(v) {
+          var name = (v.name || '').toLowerCase();
+          var s = 0;
+          if ((v.lang || '').toLowerCase().replace('_', '-') === norm) s += 15;
+          if (name.indexOf('enhanced') !== -1 || name.indexOf('premium') !== -1 || name.indexOf('natural') !== -1) s += 30;
+          if (name.indexOf('google') !== -1) s += 20;
+          if (prefix === 'en') {
+            for (var i = 0; i < PRIORITY_EN.length; i++) {
+              if (name.indexOf(PRIORITY_EN[i].toLowerCase()) !== -1) {
+                s += (100 - i * 8);
+                break;
+              }
+            }
+          }
+          if (v.localService) s += 4;
+          if (s > bestScore) {
+            bestScore = s;
+            best = v;
+          }
+        });
+        return best;
+      }
+
+      function clearSpeakingState(btn) {
+        if (clearTimer) {
+          clearTimeout(clearTimer);
+          clearTimer = null;
+        }
+        if (btn) btn.classList.remove('is-speaking');
+        if (activeBtn && activeBtn !== btn) activeBtn.classList.remove('is-speaking');
+        activeBtn = null;
+      }
+
+      document.addEventListener('click', function(e) {
+        var btn = e.target.closest ? e.target.closest('.speak-word') : null;
+        if (!btn) return;
+        var text = (btn.dataset.speak || '').trim();
+        if (!text) return;
+        if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+
+        var synth = window.speechSynthesis;
+        clearSpeakingState(activeBtn);
+        if (synth.speaking || synth.pending) synth.cancel();
+
+        var targetLang = btn.dataset.lang || 'en-US';
+        var utter = new SpeechSynthesisUtterance(text);
+        var chosen = pickVoice(targetLang);
+        utter.lang = (chosen && chosen.lang) ? chosen.lang : targetLang;
+        utter.rate = 0.96;
+        if (chosen) utter.voice = chosen;
+
+        activeBtn = btn;
+        btn.classList.add('is-speaking');
+        clearTimer = setTimeout(function() { clearSpeakingState(btn); }, 6000);
+        utter.onend = function() { clearSpeakingState(btn); };
+        utter.onerror = function() { clearSpeakingState(btn); };
+        synth.speak(utter);
+      });
+    })();
+  })();
+  (function loadCoverByISBN() {
+    var wrap = document.querySelector('.hero-cover-wrap[data-isbns]');
+    if (!wrap) return;
+    var img = wrap.querySelector('.hero-cover-img');
+    var raw = (wrap.getAttribute('data-isbns') || '').split(',').map(function(s){ return s.trim(); }).filter(Boolean);
+    if (!raw.length || !img) return;
+
+    var candidates = [];
+    raw.forEach(function(isbn) {
+      candidates.push('https://covers.openlibrary.org/b/isbn/' + isbn + '-L.jpg?default=false');
+    });
+    raw.forEach(function(isbn) {
+      candidates.push('https://books.google.com/books/content?vid=ISBN' + isbn + '&printsec=frontcover&img=1&zoom=2&source=gbs_api');
+    });
+
+    var idx = 0;
+    function isBadSize(w, h) {
+      return (w < 80 || h < 100) || (w === 575 && h === 750) || (w === 300 && h === 391) || (w === 128 && h === 170);
+    }
+    function tryNext() {
+      if (idx >= candidates.length) {
+        wrap.style.display = 'none';
+        return;
+      }
+      var url = candidates[idx++];
+      var probe = new Image();
+      var done = false;
+      var timer = setTimeout(function() {
+        if (done) return;
+        done = true;
+        probe.onload = probe.onerror = null;
+        tryNext();
+      }, 4500);
+      probe.onload = function() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        if (isBadSize(probe.naturalWidth, probe.naturalHeight)) {
+          tryNext();
+          return;
+        }
+        img.src = url;
+        wrap.classList.add('is-loaded');
+        wrap.removeAttribute('aria-hidden');
+      };
+      probe.onerror = function() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        tryNext();
+      };
+      probe.src = url;
+    }
+    tryNext();
+  })();
+  </script>
+</body>
+</html>

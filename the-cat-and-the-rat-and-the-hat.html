@@ -1256,6 +1256,98 @@
       color: var(--brand-sage);
       margin-bottom: 5px;
     }
+    .sel-dl-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin: 0 0 16px;
+    }
+    .sel-dl-btn {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 12px 15px;
+      border-radius: 11px;
+      text-decoration: none;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
+    }
+    .sel-dl-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(27, 58, 75, 0.12);
+    }
+    .sel-dl-btn-primary {
+      background: var(--brand-sage);
+      color: #FFFFFF;
+      border: 1.5px solid var(--brand-sage);
+    }
+    .sel-dl-btn-primary .sel-dl-sub { color: rgba(255, 255, 255, 0.88); }
+    .sel-dl-btn-secondary {
+      background: #F4F8F6;
+      color: var(--brand-sage);
+      border: 1.5px solid var(--brand-sage);
+    }
+    .sel-dl-btn-secondary .sel-dl-sub { color: var(--color-muted); }
+    .sel-dl-icon {
+      font-size: 22px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .sel-dl-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .sel-dl-label {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .sel-dl-sub {
+      font-size: 12.5px;
+      line-height: 1.35;
+    }
+    .sel-preview-wrap {
+      margin: 0 0 16px;
+    }
+    .sel-preview-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-science);
+      margin-bottom: 8px;
+    }
+    .sel-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .sel-preview-card {
+      margin: 0;
+      background: #FFFFFF;
+      border: 1px solid #D9E5DF;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 1px 5px rgba(27, 58, 75, 0.05);
+    }
+    .sel-preview-card a {
+      display: block;
+      background: #F9FBF9;
+    }
+    .sel-preview-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1000 / 706;
+      object-fit: cover;
+    }
+    .sel-preview-card figcaption {
+      padding: 7px 10px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--color-muted);
+      border-top: 1px solid #EBF1EE;
+      background: #FFFFFF;
+    }
 
     .attractions-grid {
       display: grid;
@@ -1690,7 +1782,8 @@
           <li><a class="bb-nav-menu-link" href="./index.html#shared-help-guide" data-bb-help-link="1"><span>使用與備份指南</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
           <li><a class="bb-nav-menu-link" href="./vocab.html"><span>單字野餐籃</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
           <li><a class="bb-nav-menu-link" href="./outing.html"><span>逛展小幫手</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
-          <li><a class="bb-nav-menu-link" href="./number-sense.html"><span>數感特別版（小兔子數一數）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./number-sense.html"><span>聊聊數感和繪本（小兔子數一數）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="bb-nav-menu-link" href="./music-sense.html"><span>聊聊音樂和繪本（你喜歡什麼聲音）</span><span class="bb-nav-menu-arrow" aria-hidden="true">&rarr;</span></a></li>
         </ul>
       </div>
     </div>
