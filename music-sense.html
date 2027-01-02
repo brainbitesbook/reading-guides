@@ -531,6 +531,70 @@
     }
     .page-footer a { color: var(--navy); text-decoration: underline; }
 
+    @media (max-width: 720px) {
+      .mode-switcher-wrap {
+        position: static;
+        top: auto;
+        box-shadow: 0 3px 10px rgba(20, 47, 86, 0.06);
+      }
+      .table-scroll {
+        overflow-x: visible;
+        border: none;
+        background: transparent;
+      }
+      table.guide-table,
+      table.guide-table tbody,
+      table.guide-table tr,
+      table.guide-table td {
+        display: block;
+        width: 100%;
+        min-width: 0;
+      }
+      table.guide-table thead { display: none; }
+      table.guide-table tbody tr {
+        background: #FFFDF8;
+        border: 1px solid var(--line);
+        border-top: 3.5px solid var(--navy);
+        border-radius: var(--radius-sm);
+        margin-bottom: 14px;
+        padding: 12px 14px;
+        box-shadow: 0 3px 10px rgba(20, 47, 86, 0.05);
+      }
+      table.guide-table tbody tr:nth-child(even) { background: #FFFDF8; }
+      table.guide-table tbody tr:last-child { margin-bottom: 0; }
+      table.guide-table td {
+        border-top: none;
+        padding: 8px 0;
+      }
+      table.guide-table td:first-child {
+        padding: 0 0 10px;
+        margin-bottom: 8px;
+        border-bottom: 1px dashed var(--line);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      table.guide-table td:first-child br { display: none; }
+      table.guide-table td:first-child .age-badge { margin-bottom: 0; }
+      table.guide-table td:not(:first-child) {
+        padding: 9px 11px;
+        margin-bottom: 8px;
+        background: #FCF9F2;
+        border-radius: 8px;
+        border: 1px solid var(--grid);
+      }
+      table.guide-table td:not(:first-child):last-child { margin-bottom: 0; }
+      table.guide-table td:not(:first-child)::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 12.5px;
+        font-weight: 800;
+        color: var(--forest);
+        margin-bottom: 4px;
+        letter-spacing: 0.02em;
+      }
+    }
+
     @media (max-width: 640px) {
       .hero-card { flex-direction: column; padding: 20px 18px; }
       .hero-cover-wrap { width: 120px; }
@@ -655,29 +719,29 @@
             </thead>
             <tbody>
               <tr>
-                <td><span class="age-badge">0–1 歲</span><br><span class="en-sub">嬰兒期</span></td>
-                <td><ul class="cell-list"><li>在睡前、洗澡、換尿布等固定時段播放不同氣氛的音樂，建立日常情緒轉換連結。</li><li>可用聽多種語言與曲風，累積豐富的語言與節奏樣本。</li></ul></td>
-                <td><ul class="cell-list"><li><strong>身體律動：</strong>懷抱時隨音樂輕搖或輕拍背部，透過身體傳遞<span class="term">穩定拍</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Steady Beat" data-lang="en-US" title="點擊發音：Steady Beat">Steady Beat</button>）</span>。</li><li><strong>人聲哼唱：</strong>直接以自然人聲哼唱，作為最早期的發聲示範。</li></ul></td>
+                <td data-label="年齡段"><span class="age-badge">0–1 歲</span><br><span class="en-sub">嬰兒期</span></td>
+                <td data-label="鑑賞力實作（感受、敘事、情緒出口）"><ul class="cell-list"><li>在睡前、洗澡、換尿布等固定時段播放不同氣氛的音樂，建立日常情緒轉換連結。</li><li>可用聽多種語言與曲風，累積豐富的語言與節奏樣本。</li></ul></td>
+                <td data-label="音感實作（節奏、音高、音色互動）"><ul class="cell-list"><li><strong>身體律動：</strong>懷抱時隨音樂輕搖或輕拍背部，透過身體傳遞<span class="term">穩定拍</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Steady Beat" data-lang="en-US" title="點擊發音：Steady Beat">Steady Beat</button>）</span>。</li><li><strong>人聲哼唱：</strong>直接以自然人聲哼唱，作為最早期的發聲示範。</li></ul></td>
               </tr>
               <tr>
-                <td><span class="age-badge">2–4 歲</span><br><span class="en-sub">幼兒期</span></td>
-                <td><ul class="cell-list"><li><strong>繪本與有聲書觸發：</strong>可用和音樂有關的繪本例如《What Sounds Do You Love?》、<a class="yt-link" href="https://www.youtube.com/watch?v=gxvyaapBcq4" target="_blank" rel="noopener noreferrer">《魔笛》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Magic Flute" data-lang="en-US" title="點擊發音：The Magic Flute">The Magic Flute</button></em>）、<em><button type="button" class="speak-word speak-vocab" data-speak="The Story Orchestra" data-lang="en-US" title="點擊發音：The Story Orchestra">The Story Orchestra</button></em>；每週挑選 1–2 首曲目改播真實管弦樂錄音。</li><li><strong>情緒與畫面連結：</strong>播放<a class="yt-link" href="https://www.youtube.com/watch?v=6NgWa2CnoZk" target="_blank" rel="noopener noreferrer">《動物狂歡節》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Carnival of the Animals" data-lang="en-US" title="點擊發音：The Carnival of the Animals">The Carnival of the Animals</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=0FP9N2SbWn4" target="_blank" rel="noopener noreferrer">《四季》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Four Seasons" data-lang="en-US" title="點擊發音：The Four Seasons">The Four Seasons</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">《在山魔王的宮殿裡》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="In the Hall of the Mountain King" data-lang="en-US" title="點擊發音：In the Hall of the Mountain King">In the Hall of the Mountain King</button></em>），討論音樂帶來的氣氛（開心、緊張、偷偷摸摸）。</li><li><strong>《真善美》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Sound of Music" data-lang="en-US" title="點擊發音：The Sound of Music">The Sound of Music</button></em>）<a class="yt-link" href="https://www.youtube.com/watch?v=ENOqIAWcjJg" target="_blank" rel="noopener noreferrer">〈Do-Re-Mi〉</a>：</strong>如果不介意給孩子一點螢幕時間，可以觀看瑪莉亞帶孩子跑跳與爬階梯的經典片段，感受<span class="term">音樂劇</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Musical" data-lang="en-US" title="點擊發音：Musical">Musical</button>）</span>的節奏與氣氛。</li></ul></td>
-                <td><ul class="cell-list"><li><strong>身體演繹對比：</strong>播放<a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">《在山魔王的宮殿裡》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="In the Hall of the Mountain King" data-lang="en-US" title="點擊發音：In the Hall of the Mountain King">In the Hall of the Mountain King</button></em>）從踮腳尖走到小跑步；高音舉手、低音蹲下，練習<span class="term">音高輪廓</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Pitch Contour" data-lang="en-US" title="點擊發音：Pitch Contour">Pitch Contour</button>）</span>與強弱快慢。</li><li><strong>句尾留白接唱：</strong>唱熟悉的兒歌或有聲書時，最後一字留白讓孩子接唱，練習<span class="term">回家感</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Resting Tone" data-lang="en-US" title="點擊發音：Resting Tone">Resting Tone</button>）</span>與<span class="term">主動發聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Production" data-lang="en-US" title="點擊發音：Production">Production</button>）</span>。</li><li><strong>小鋼琴爬樓梯：</strong>依序按白鍵 <code>1 2 3 4 5 6 7</code> 上行感受音高變化。若家長有在琴鍵上貼音名或數字貼紙幫助初學，平常也可以偶爾玩「不看貼紙，直接找出兩顆一組的黑鍵，再找它左邊的白鍵（C／Do）」，讓孩子靠黑白鍵的排列記住位置，避免只依賴貼紙。</li></ul></td>
+                <td data-label="年齡段"><span class="age-badge">2–4 歲</span><br><span class="en-sub">幼兒期</span></td>
+                <td data-label="鑑賞力實作（感受、敘事、情緒出口）"><ul class="cell-list"><li><strong>繪本與有聲書觸發：</strong>可用和音樂有關的繪本例如《What Sounds Do You Love?》、<a class="yt-link" href="https://www.youtube.com/watch?v=gxvyaapBcq4" target="_blank" rel="noopener noreferrer">《魔笛》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Magic Flute" data-lang="en-US" title="點擊發音：The Magic Flute">The Magic Flute</button></em>）、<em><button type="button" class="speak-word speak-vocab" data-speak="The Story Orchestra" data-lang="en-US" title="點擊發音：The Story Orchestra">The Story Orchestra</button></em>；每週挑選 1–2 首曲目改播真實管弦樂錄音。</li><li><strong>情緒與畫面連結：</strong>播放<a class="yt-link" href="https://www.youtube.com/watch?v=6NgWa2CnoZk" target="_blank" rel="noopener noreferrer">《動物狂歡節》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Carnival of the Animals" data-lang="en-US" title="點擊發音：The Carnival of the Animals">The Carnival of the Animals</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=0FP9N2SbWn4" target="_blank" rel="noopener noreferrer">《四季》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Four Seasons" data-lang="en-US" title="點擊發音：The Four Seasons">The Four Seasons</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">《在山魔王的宮殿裡》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="In the Hall of the Mountain King" data-lang="en-US" title="點擊發音：In the Hall of the Mountain King">In the Hall of the Mountain King</button></em>），討論音樂帶來的氣氛（開心、緊張、偷偷摸摸）。</li><li><strong>《真善美》（<em><button type="button" class="speak-word speak-vocab" data-speak="The Sound of Music" data-lang="en-US" title="點擊發音：The Sound of Music">The Sound of Music</button></em>）<a class="yt-link" href="https://www.youtube.com/watch?v=ENOqIAWcjJg" target="_blank" rel="noopener noreferrer">〈Do-Re-Mi〉</a>：</strong>如果不介意給孩子一點螢幕時間，可以觀看瑪莉亞帶孩子跑跳與爬階梯的經典片段，感受<span class="term">音樂劇</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Musical" data-lang="en-US" title="點擊發音：Musical">Musical</button>）</span>的節奏與氣氛。</li></ul></td>
+                <td data-label="音感實作（節奏、音高、音色互動）"><ul class="cell-list"><li><strong>身體演繹對比：</strong>播放<a class="yt-link" href="https://www.youtube.com/watch?v=pPLXNmKvLBQ" target="_blank" rel="noopener noreferrer">《在山魔王的宮殿裡》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="In the Hall of the Mountain King" data-lang="en-US" title="點擊發音：In the Hall of the Mountain King">In the Hall of the Mountain King</button></em>）從踮腳尖走到小跑步；高音舉手、低音蹲下，練習<span class="term">音高輪廓</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Pitch Contour" data-lang="en-US" title="點擊發音：Pitch Contour">Pitch Contour</button>）</span>與強弱快慢。</li><li><strong>句尾留白接唱：</strong>唱熟悉的兒歌或有聲書時，最後一字留白讓孩子接唱，練習<span class="term">回家感</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Resting Tone" data-lang="en-US" title="點擊發音：Resting Tone">Resting Tone</button>）</span>與<span class="term">主動發聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Production" data-lang="en-US" title="點擊發音：Production">Production</button>）</span>。</li><li><strong>小鋼琴爬樓梯：</strong>依序按白鍵 <code>1 2 3 4 5 6 7</code> 上行感受音高變化。若家長有在琴鍵上貼音名或數字貼紙幫助初學，平常也可以偶爾玩「不看貼紙，直接找出兩顆一組的黑鍵，再找它左邊的白鍵（C／Do）」，讓孩子靠黑白鍵的排列記住位置，避免只依賴貼紙。</li></ul></td>
               </tr>
               <tr>
-                <td><span class="age-badge">5–6 歲</span><br><span class="en-sub">大班～小一</span></td>
-                <td><ul class="cell-list"><li><strong>完整敘事與動畫：</strong>解鎖《幻想曲 2000》（<em><button type="button" class="speak-word speak-vocab" data-speak="Fantasia 2000" data-lang="en-US" title="點擊發音：Fantasia 2000">Fantasia 2000</button></em>，特別是<a class="yt-link" href="https://www.youtube.com/watch?v=zAZo8pdG8ds" target="_blank" rel="noopener noreferrer">《藍色狂想曲》</a><em><button type="button" class="speak-word speak-vocab" data-speak="Rhapsody in Blue" data-lang="en-US" title="點擊發音：Rhapsody in Blue">Rhapsody in Blue</button></em>）、《湯姆貓與傑利鼠》古典集數（<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer"><em>The Cat Concerto</em></a>、<a class="yt-link" href="https://www.youtube.com/watch?v=hx76uPpiaOk" target="_blank" rel="noopener noreferrer"><em>Johann Mouse</em></a>、<a class="yt-link" href="https://www.youtube.com/watch?v=07vhWgZg89w" target="_blank" rel="noopener noreferrer"><em>Tom and Jerry in the Hollywood Bowl</em></a>）、<a class="yt-link" href="https://www.youtube.com/watch?v=o36k8upu3Ks" target="_blank" rel="noopener noreferrer">《聖誕夜驚魂》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Nightmare Before Christmas" data-lang="en-US" title="點擊發音：The Nightmare Before Christmas">The Nightmare Before Christmas</button></em>，視耐受度）、<a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">《彼得與狼》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Peter and the Wolf" data-lang="en-US" title="點擊發音：Peter and the Wolf">Peter and the Wolf</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=KAIjlRl5Al4" target="_blank" rel="noopener noreferrer">《孩子與魔法》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="L&#x27;Enfant et les sortilèges" data-lang="fr-FR" title="點擊發音（法語）：L&#x27;Enfant et les sortilèges">L&#x27;Enfant et les sortilèges</button></em>）。</li><li><strong>曲風辨識：</strong>播放雷鬼、爵士、搖滾、民謠時，討論不同曲風的場景聯想與節奏特徵。</li></ul></td>
-                <td><ul class="cell-list"><li><strong>辨認樂器角色：</strong>聽<a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">《彼得與狼》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Peter and the Wolf" data-lang="en-US" title="點擊發音：Peter and the Wolf">Peter and the Wolf</button></em>）或<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer">《湯姆貓與傑利鼠》</a>，指出對應角色與音效，練習<span class="term">音色</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Timbre" data-lang="en-US" title="點擊發音：Timbre">Timbre</button>）</span>辨識。</li><li><strong>音樂暫停遊戲（<button type="button" class="speak-word speak-vocab" data-speak="Freeze Dance" data-lang="en-US" title="點擊發音：Freeze Dance">Freeze Dance</button>）：</strong>播放不同速度的歌曲自由移動，暫停即定格，練習<span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>。</li><li><strong>找重拍：</strong>在節奏鮮明的流行歌中一起點頭或拍腿找重拍位置。</li></ul></td>
+                <td data-label="年齡段"><span class="age-badge">5–6 歲</span><br><span class="en-sub">大班～小一</span></td>
+                <td data-label="鑑賞力實作（感受、敘事、情緒出口）"><ul class="cell-list"><li><strong>完整敘事與動畫：</strong>解鎖《幻想曲 2000》（<em><button type="button" class="speak-word speak-vocab" data-speak="Fantasia 2000" data-lang="en-US" title="點擊發音：Fantasia 2000">Fantasia 2000</button></em>，特別是<a class="yt-link" href="https://www.youtube.com/watch?v=zAZo8pdG8ds" target="_blank" rel="noopener noreferrer">《藍色狂想曲》</a><em><button type="button" class="speak-word speak-vocab" data-speak="Rhapsody in Blue" data-lang="en-US" title="點擊發音：Rhapsody in Blue">Rhapsody in Blue</button></em>）、《湯姆貓與傑利鼠》古典集數（<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer"><em>The Cat Concerto</em></a>、<a class="yt-link" href="https://www.youtube.com/watch?v=hx76uPpiaOk" target="_blank" rel="noopener noreferrer"><em>Johann Mouse</em></a>、<a class="yt-link" href="https://www.youtube.com/watch?v=07vhWgZg89w" target="_blank" rel="noopener noreferrer"><em>Tom and Jerry in the Hollywood Bowl</em></a>）、<a class="yt-link" href="https://www.youtube.com/watch?v=o36k8upu3Ks" target="_blank" rel="noopener noreferrer">《聖誕夜驚魂》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Nightmare Before Christmas" data-lang="en-US" title="點擊發音：The Nightmare Before Christmas">The Nightmare Before Christmas</button></em>，視耐受度）、<a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">《彼得與狼》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Peter and the Wolf" data-lang="en-US" title="點擊發音：Peter and the Wolf">Peter and the Wolf</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=KAIjlRl5Al4" target="_blank" rel="noopener noreferrer">《孩子與魔法》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="L&#x27;Enfant et les sortilèges" data-lang="fr-FR" title="點擊發音（法語）：L&#x27;Enfant et les sortilèges">L&#x27;Enfant et les sortilèges</button></em>）。</li><li><strong>曲風辨識：</strong>播放雷鬼、爵士、搖滾、民謠時，討論不同曲風的場景聯想與節奏特徵。</li></ul></td>
+                <td data-label="音感實作（節奏、音高、音色互動）"><ul class="cell-list"><li><strong>辨認樂器角色：</strong>聽<a class="yt-link" href="https://www.youtube.com/watch?v=-NSMidvLljI" target="_blank" rel="noopener noreferrer">《彼得與狼》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Peter and the Wolf" data-lang="en-US" title="點擊發音：Peter and the Wolf">Peter and the Wolf</button></em>）或<a class="yt-link" href="https://www.youtube.com/watch?v=CtLpv6huG3A" target="_blank" rel="noopener noreferrer">《湯姆貓與傑利鼠》</a>，指出對應角色與音效，練習<span class="term">音色</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Timbre" data-lang="en-US" title="點擊發音：Timbre">Timbre</button>）</span>辨識。</li><li><strong>音樂暫停遊戲（<button type="button" class="speak-word speak-vocab" data-speak="Freeze Dance" data-lang="en-US" title="點擊發音：Freeze Dance">Freeze Dance</button>）：</strong>播放不同速度的歌曲自由移動，暫停即定格，練習<span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>。</li><li><strong>找重拍：</strong>在節奏鮮明的流行歌中一起點頭或拍腿找重拍位置。</li></ul></td>
               </tr>
               <tr>
-                <td><span class="age-badge">7–9 歲</span><br><span class="en-sub">國小低～中</span></td>
-                <td><ul class="cell-list"><li><strong>脫離旁白的聯想：</strong>純聽<a class="yt-link" href="https://www.youtube.com/watch?v=EPW7bd8aEwk" target="_blank" rel="noopener noreferrer">《莫爾道河》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Moldau" data-lang="en-US" title="點擊發音：The Moldau">The Moldau</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=gexw3NUTVxk" target="_blank" rel="noopener noreferrer">《展覽會之畫》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Pictures at an Exhibition" data-lang="en-US" title="點擊發音：Pictures at an Exhibition">Pictures at an Exhibition</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=An6Sac7g5Ow" target="_blank" rel="noopener noreferrer">《青少年管弦樂入門》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Young Person&#x27;s Guide to the Orchestra" data-lang="en-US" title="點擊發音：The Young Person&#x27;s Guide to the Orchestra">The Young Person&#x27;s Guide to the Orchestra</button></em>），描述腦中浮現的畫面。</li><li><strong>複雜與悲劇情緒：</strong>觀賞<a class="yt-link" href="https://www.youtube.com/watch?v=0GsajWIF3ws" target="_blank" rel="noopener noreferrer">《天鵝湖》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Swan Lake" data-lang="en-US" title="點擊發音：Swan Lake">Swan Lake</button></em>）完整版、<a class="yt-link" href="https://www.youtube.com/watch?v=FHJVO3IpKus" target="_blank" rel="noopener noreferrer">《荒山之夜》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Night on Bald Mountain" data-lang="en-US" title="點擊發音：Night on Bald Mountain">Night on Bald Mountain</button></em>），討論悲傷、緊張等多元情緒在音樂中的表現。</li></ul></td>
-                <td><ul class="cell-list"><li><strong>情緒轉折辨識：</strong>不報曲名播放陌生段落，猜測氣氛與開始變緊張的時間點，體會<span class="term">隱含和聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implied Harmony" data-lang="en-US" title="點擊發音：Implied Harmony">Implied Harmony</button>）</span>與大小調色彩。</li><li><strong>追蹤主題變奏：</strong>在〈漫步〉或變奏曲中辨認重複出現的旋律如何改變速度與樂器。</li><li><strong>單一聲部聆聽：</strong>在流行歌中挑 30 秒不聽主唱，專注聽鼓點或低音，練習<span class="term">音樂層次</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Texture" data-lang="en-US" title="點擊發音：Texture">Texture</button>）</span>。</li></ul></td>
+                <td data-label="年齡段"><span class="age-badge">7–9 歲</span><br><span class="en-sub">國小低～中</span></td>
+                <td data-label="鑑賞力實作（感受、敘事、情緒出口）"><ul class="cell-list"><li><strong>脫離旁白的聯想：</strong>純聽<a class="yt-link" href="https://www.youtube.com/watch?v=EPW7bd8aEwk" target="_blank" rel="noopener noreferrer">《莫爾道河》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Moldau" data-lang="en-US" title="點擊發音：The Moldau">The Moldau</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=gexw3NUTVxk" target="_blank" rel="noopener noreferrer">《展覽會之畫》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Pictures at an Exhibition" data-lang="en-US" title="點擊發音：Pictures at an Exhibition">Pictures at an Exhibition</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=An6Sac7g5Ow" target="_blank" rel="noopener noreferrer">《青少年管弦樂入門》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Young Person&#x27;s Guide to the Orchestra" data-lang="en-US" title="點擊發音：The Young Person&#x27;s Guide to the Orchestra">The Young Person&#x27;s Guide to the Orchestra</button></em>），描述腦中浮現的畫面。</li><li><strong>複雜與悲劇情緒：</strong>觀賞<a class="yt-link" href="https://www.youtube.com/watch?v=0GsajWIF3ws" target="_blank" rel="noopener noreferrer">《天鵝湖》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Swan Lake" data-lang="en-US" title="點擊發音：Swan Lake">Swan Lake</button></em>）完整版、<a class="yt-link" href="https://www.youtube.com/watch?v=FHJVO3IpKus" target="_blank" rel="noopener noreferrer">《荒山之夜》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Night on Bald Mountain" data-lang="en-US" title="點擊發音：Night on Bald Mountain">Night on Bald Mountain</button></em>），討論悲傷、緊張等多元情緒在音樂中的表現。</li></ul></td>
+                <td data-label="音感實作（節奏、音高、音色互動）"><ul class="cell-list"><li><strong>情緒轉折辨識：</strong>不報曲名播放陌生段落，猜測氣氛與開始變緊張的時間點，體會<span class="term">隱含和聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implied Harmony" data-lang="en-US" title="點擊發音：Implied Harmony">Implied Harmony</button>）</span>與大小調色彩。</li><li><strong>追蹤主題變奏：</strong>在〈漫步〉或變奏曲中辨認重複出現的旋律如何改變速度與樂器。</li><li><strong>單一聲部聆聽：</strong>在流行歌中挑 30 秒不聽主唱，專注聽鼓點或低音，練習<span class="term">音樂層次</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Texture" data-lang="en-US" title="點擊發音：Texture">Texture</button>）</span>。</li></ul></td>
               </tr>
               <tr>
-                <td><span class="age-badge">10 歲以上</span><br><span class="en-sub">國小高～</span></td>
-                <td><ul class="cell-list"><li><strong>進入<span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>：</strong>欣賞不帶故事旁白的純器樂結構，如<a class="yt-link" href="https://www.youtube.com/watch?v=9aDEq3u5huA" target="_blank" rel="noopener noreferrer">貝多芬《命運》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Symphony No. 5" data-lang="en-US" title="點擊發音：Symphony No. 5">Symphony No. 5</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=N6sUlZa-IrU" target="_blank" rel="noopener noreferrer">巴哈《賦格的藝術》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Art of Fugue" data-lang="en-US" title="點擊發音：The Art of Fugue">The Art of Fugue</button></em>）。</li><li><strong>情緒歌單與跨界對照：</strong>分類整理不同心情想聽的歌曲作為情緒出口，也可將 Danny Elfman、John Williams、Hans Zimmer 等電影配樂對照古典交響曲。</li></ul></td>
-                <td><ul class="cell-list"><li><strong>配樂消音實驗：</strong>電影片段先靜音觀看再配樂觀看，觀察和聲與配器對情緒的影響。</li><li><strong>結構觀察：</strong>討論流行歌的主歌、副歌、過門與留白，認識<span class="term">曲式結構</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Musical Form" data-lang="en-US" title="點擊發音：Musical Form">Musical Form</button>）</span>。</li></ul></td>
+                <td data-label="年齡段"><span class="age-badge">10 歲以上</span><br><span class="en-sub">國小高～</span></td>
+                <td data-label="鑑賞力實作（感受、敘事、情緒出口）"><ul class="cell-list"><li><strong>進入<span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>：</strong>欣賞不帶故事旁白的純器樂結構，如<a class="yt-link" href="https://www.youtube.com/watch?v=9aDEq3u5huA" target="_blank" rel="noopener noreferrer">貝多芬《命運》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="Symphony No. 5" data-lang="en-US" title="點擊發音：Symphony No. 5">Symphony No. 5</button></em>）、<a class="yt-link" href="https://www.youtube.com/watch?v=N6sUlZa-IrU" target="_blank" rel="noopener noreferrer">巴哈《賦格的藝術》</a>（<em><button type="button" class="speak-word speak-vocab" data-speak="The Art of Fugue" data-lang="en-US" title="點擊發音：The Art of Fugue">The Art of Fugue</button></em>）。</li><li><strong>情緒歌單與跨界對照：</strong>分類整理不同心情想聽的歌曲作為情緒出口，也可將 Danny Elfman、John Williams、Hans Zimmer 等電影配樂對照古典交響曲。</li></ul></td>
+                <td data-label="音感實作（節奏、音高、音色互動）"><ul class="cell-list"><li><strong>配樂消音實驗：</strong>電影片段先靜音觀看再配樂觀看，觀察和聲與配器對情緒的影響。</li><li><strong>結構觀察：</strong>討論流行歌的主歌、副歌、過門與留白，認識<span class="term">曲式結構</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Musical Form" data-lang="en-US" title="點擊發音：Musical Form">Musical Form</button>）</span>。</li></ul></td>
               </tr>
             </tbody>
           </table>
@@ -847,28 +911,28 @@
             </thead>
             <tbody>
               <tr>
-                <td><span class="age-badge">0–1 歲</span><br><span class="en-sub">嬰兒期</span></td>
-                <td><span class="term">知覺窄化</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Perceptual Narrowing" data-lang="en-US" title="點擊發音：Perceptual Narrowing">Perceptual Narrowing</button>）</span>與早期<span class="term">聽覺—動作連結</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Auditory-Motor Coupling" data-lang="en-US" title="點擊發音：Auditory-Motor Coupling">Auditory-Motor Coupling</button>）</span></td>
-                <td>6 個月大能分辨母文化（均勻拍）與外來文化（如巴爾幹不均勻拍）節奏變化，12 個月大窄化並專精於母文化（Hannon &amp; Trehub, 2005）。約 12 個月大隨背側聽覺路徑成熟出現自發搖擺，但尚未能精準跟拍。</td>
-                <td>不要求跟拍，亦不侷限於單一古典曲風；以廣泛累積語言與音樂樣本為主。</td>
+                <td data-label="年齡段"><span class="age-badge">0–1 歲</span><br><span class="en-sub">嬰兒期</span></td>
+                <td data-label="核心神經與知覺發展"><span class="term">知覺窄化</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Perceptual Narrowing" data-lang="en-US" title="點擊發音：Perceptual Narrowing">Perceptual Narrowing</button>）</span>與早期<span class="term">聽覺—動作連結</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Auditory-Motor Coupling" data-lang="en-US" title="點擊發音：Auditory-Motor Coupling">Auditory-Motor Coupling</button>）</span></td>
+                <td data-label="關鍵實證表現與參考來源">6 個月大能分辨母文化（均勻拍）與外來文化（如巴爾幹不均勻拍）節奏變化，12 個月大窄化並專精於母文化（Hannon &amp; Trehub, 2005）。約 12 個月大隨背側聽覺路徑成熟出現自發搖擺，但尚未能精準跟拍。</td>
+                <td data-label="此階段不急於要求的事">不要求跟拍，亦不侷限於單一古典曲風；以廣泛累積語言與音樂樣本為主。</td>
               </tr>
               <tr>
-                <td><span class="age-badge">2–4 歲</span><br><span class="en-sub">幼兒期</span></td>
-                <td><span class="term">自發性動作速度</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Spontaneous Motor Tempo" data-lang="en-US" title="點擊發音：Spontaneous Motor Tempo, SMT">Spontaneous Motor Tempo, SMT</button>）</span>與<span class="term">調性歸屬</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Key Membership" data-lang="en-US" title="點擊發音：Key Membership">Key Membership</button>）</span>萌芽</td>
-                <td>幼兒拍打傾向維持在偏好的狹窄偏快速度（約 300–500 ms/拍），較難靈活配合外部節拍器（McAuley et al., 2006）；但與真人面對面打鼓的<span class="term">社會同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Social Entrainment" data-lang="en-US" title="點擊發音：Social Entrainment">Social Entrainment</button>）</span>在 2.5 歲即明顯出現（Kirschner &amp; Tomasello, 2009）。約 4 歲萌芽內隱調性歸屬感。</td>
-                <td>不糾正唱歌走音；跟不上慢速節拍器屬於正常的 SMT 發展限制。</td>
+                <td data-label="年齡段"><span class="age-badge">2–4 歲</span><br><span class="en-sub">幼兒期</span></td>
+                <td data-label="核心神經與知覺發展"><span class="term">自發性動作速度</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Spontaneous Motor Tempo" data-lang="en-US" title="點擊發音：Spontaneous Motor Tempo, SMT">Spontaneous Motor Tempo, SMT</button>）</span>與<span class="term">調性歸屬</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Key Membership" data-lang="en-US" title="點擊發音：Key Membership">Key Membership</button>）</span>萌芽</td>
+                <td data-label="關鍵實證表現與參考來源">幼兒拍打傾向維持在偏好的狹窄偏快速度（約 300–500 ms/拍），較難靈活配合外部節拍器（McAuley et al., 2006）；但與真人面對面打鼓的<span class="term">社會同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Social Entrainment" data-lang="en-US" title="點擊發音：Social Entrainment">Social Entrainment</button>）</span>在 2.5 歲即明顯出現（Kirschner &amp; Tomasello, 2009）。約 4 歲萌芽內隱調性歸屬感。</td>
+                <td data-label="此階段不急於要求的事">不糾正唱歌走音；跟不上慢速節拍器屬於正常的 SMT 發展限制。</td>
               </tr>
               <tr>
-                <td><span class="age-badge">5–6 歲</span><br><span class="en-sub">大班～小一</span></td>
-                <td><span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>躍進與<span class="term">內隱和聲語法</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implicit Harmonic Syntax" data-lang="en-US" title="點擊發音：Implicit Harmonic Syntax">Implicit Harmonic Syntax</button>）</span></td>
-                <td>配合外部不同快慢速度的能力顯著躍進。腦波（ERP）顯示 5 歲聽到違反和聲規則的和弦已能誘發類似成人的 ERAN 與 N5 反應（Koelsch et al., 2003），但外顯判斷仍只能抓出<span class="term">走音</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Out-of-Key" data-lang="en-US" title="點擊發音：Out-of-Key">Out-of-Key</button>）</span>，尚抓不出違反隱含和聲（Trainor &amp; Trehub, 1994）。</td>
-                <td>不急於讀五線譜或聽音辨位；尚無法口頭指出複雜和聲錯誤屬正常現象。</td>
+                <td data-label="年齡段"><span class="age-badge">5–6 歲</span><br><span class="en-sub">大班～小一</span></td>
+                <td data-label="核心神經與知覺發展"><span class="term">感覺運動同步</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Sensorimotor Synchronization" data-lang="en-US" title="點擊發音：Sensorimotor Synchronization, SMS">Sensorimotor Synchronization, SMS</button>）</span>躍進與<span class="term">內隱和聲語法</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implicit Harmonic Syntax" data-lang="en-US" title="點擊發音：Implicit Harmonic Syntax">Implicit Harmonic Syntax</button>）</span></td>
+                <td data-label="關鍵實證表現與參考來源">配合外部不同快慢速度的能力顯著躍進。腦波（ERP）顯示 5 歲聽到違反和聲規則的和弦已能誘發類似成人的 ERAN 與 N5 反應（Koelsch et al., 2003），但外顯判斷仍只能抓出<span class="term">走音</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Out-of-Key" data-lang="en-US" title="點擊發音：Out-of-Key">Out-of-Key</button>）</span>，尚抓不出違反隱含和聲（Trainor &amp; Trehub, 1994）。</td>
+                <td data-label="此階段不急於要求的事">不急於讀五線譜或聽音辨位；尚無法口頭指出複雜和聲錯誤屬正常現象。</td>
               </tr>
               <tr>
-                <td><span class="age-badge">7–11 歲</span><br><span class="en-sub">國小階段</span></td>
-                <td><span class="term">隱含和聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implied Harmony" data-lang="en-US" title="點擊發音：Implied Harmony">Implied Harmony</button>）</span>成熟與同步穩定化</td>
-                <td>約 7 歲時，即使在沒有伴奏的單旋律中，也能察覺某個音是否違反背後隱含的和聲進行（Trainor &amp; Trehub, 1994）。6–11 歲間跟拍精準度與穩定度大幅進步，微調能力一路發展至成年期。</td>
-                <td>除非孩子主動學習樂器，否則不需將欣賞轉為樂理分析課。</td>
+                <td data-label="年齡段"><span class="age-badge">7–11 歲</span><br><span class="en-sub">國小階段</span></td>
+                <td data-label="核心神經與知覺發展"><span class="term">隱含和聲</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Implied Harmony" data-lang="en-US" title="點擊發音：Implied Harmony">Implied Harmony</button>）</span>成熟與同步穩定化</td>
+                <td data-label="關鍵實證表現與參考來源">約 7 歲時，即使在沒有伴奏的單旋律中，也能察覺某個音是否違反背後隱含的和聲進行（Trainor &amp; Trehub, 1994）。6–11 歲間跟拍精準度與穩定度大幅進步，微調能力一路發展至成年期。</td>
+                <td data-label="此階段不急於要求的事">除非孩子主動學習樂器，否則不需將欣賞轉為樂理分析課。</td>
               </tr>
             </tbody>
           </table>
@@ -892,36 +956,36 @@
             </thead>
             <tbody>
               <tr>
-                <td><span class="age-badge">3–4 歲</span></td>
-                <td>感知明顯對比（快慢、大小聲、高低音）、身體聯動</td>
-                <td>3–10 分鐘</td>
-                <td>動作歌、標題音樂短曲、歌劇單曲、兒歌、〈Do-Re-Mi〉</td>
-                <td>芭蕾精華短片</td>
-                <td>日常背景與自由律動，累積多樣音色與節奏</td>
+                <td data-label="年齡段"><span class="age-badge">3–4 歲</span></td>
+                <td data-label="核心培養目標">感知明顯對比（快慢、大小聲、高低音）、身體聯動</td>
+                <td data-label="單次建議長度">3–10 分鐘</td>
+                <td data-label="優先類型（有故事／人聲／動作）">動作歌、標題音樂短曲、歌劇單曲、兒歌、〈Do-Re-Mi〉</td>
+                <td data-label="次要類型（純器樂／畫面）">芭蕾精華短片</td>
+                <td data-label="流行／多元曲風角色">日常背景與自由律動，累積多樣音色與節奏</td>
               </tr>
               <tr>
-                <td><span class="age-badge">5–6 歲</span></td>
-                <td>辨認樂器音色、建立<span class="term">主導動機</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Leitmotif" data-lang="en-US" title="點擊發音：Leitmotif">Leitmotif</button>）</span>、完整敘事</td>
-                <td>20–45 分鐘</td>
-                <td>交響童話、短篇完整歌劇、跨界動畫音樂劇</td>
-                <td>童話芭蕾（片段或全劇）、經典配樂卡通</td>
-                <td>引導聽出不同曲風的節奏與鼓點差異</td>
+                <td data-label="年齡段"><span class="age-badge">5–6 歲</span></td>
+                <td data-label="核心培養目標">辨認樂器音色、建立<span class="term">主導動機</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Leitmotif" data-lang="en-US" title="點擊發音：Leitmotif">Leitmotif</button>）</span>、完整敘事</td>
+                <td data-label="單次建議長度">20–45 分鐘</td>
+                <td data-label="優先類型（有故事／人聲／動作）">交響童話、短篇完整歌劇、跨界動畫音樂劇</td>
+                <td data-label="次要類型（純器樂／畫面）">童話芭蕾（片段或全劇）、經典配樂卡通</td>
+                <td data-label="流行／多元曲風角色">引導聽出不同曲風的節奏與鼓點差異</td>
               </tr>
               <tr>
-                <td><span class="age-badge">7–9 歲</span></td>
-                <td>樂器家族分組、抽離童話的畫面聯想、理解<span class="term">變奏</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Variation" data-lang="en-US" title="點擊發音：Variation">Variation</button>）</span></td>
-                <td>45–60 分鐘</td>
-                <td>管弦樂導覽、交響詩、完整歌劇演出</td>
-                <td>完整悲劇／古典芭蕾</td>
-                <td>辨認不同年代的編曲與樂器音色特徵</td>
+                <td data-label="年齡段"><span class="age-badge">7–9 歲</span></td>
+                <td data-label="核心培養目標">樂器家族分組、抽離童話的畫面聯想、理解<span class="term">變奏</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Variation" data-lang="en-US" title="點擊發音：Variation">Variation</button>）</span></td>
+                <td data-label="單次建議長度">45–60 分鐘</td>
+                <td data-label="優先類型（有故事／人聲／動作）">管弦樂導覽、交響詩、完整歌劇演出</td>
+                <td data-label="次要類型（純器樂／畫面）">完整悲劇／古典芭蕾</td>
+                <td data-label="流行／多元曲風角色">辨認不同年代的編曲與樂器音色特徵</td>
               </tr>
               <tr>
-                <td><span class="age-badge">10 歲以上</span></td>
-                <td><span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>、曲式結構、歷史脈絡與品味</td>
-                <td>不限</td>
-                <td>交響曲、協奏曲、現代電影配樂對照</td>
-                <td>依個人興趣自由延伸</td>
-                <td>分析流行歌和弦進行、詞曲結構與文化背景</td>
+                <td data-label="年齡段"><span class="age-badge">10 歲以上</span></td>
+                <td data-label="核心培養目標"><span class="term">絕對音樂</span><span class="en-sub">（<button type="button" class="speak-word speak-vocab" data-speak="Absolute Music" data-lang="en-US" title="點擊發音：Absolute Music">Absolute Music</button>）</span>、曲式結構、歷史脈絡與品味</td>
+                <td data-label="單次建議長度">不限</td>
+                <td data-label="優先類型（有故事／人聲／動作）">交響曲、協奏曲、現代電影配樂對照</td>
+                <td data-label="次要類型（純器樂／畫面）">依個人興趣自由延伸</td>
+                <td data-label="流行／多元曲風角色">分析流行歌和弦進行、詞曲結構與文化背景</td>
               </tr>
             </tbody>
           </table>
@@ -1070,7 +1134,7 @@
     </section>
 
     <footer class="page-footer">
-      <div>最後更新：2027-01-01 ｜ <a href="./index.html">回到首頁</a> ｜ <a href="./number-sense.html">聊聊數感和繪本</a> ｜ <a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a></div>
+      <div>最後更新：2027-01-02 ｜ <a href="./index.html">回到首頁</a> ｜ <a href="./number-sense.html">聊聊數感和繪本</a> ｜ <a href="https://www.instagram.com/brainbites.book/" target="_blank" rel="noopener noreferrer">@brainbites.book</a></div>
       <div>本頁採 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a> 非商業分享。</div>
     </footer>
   </main>
